@@ -61,7 +61,9 @@ of tokens (`GE-Workshop#339`).
 Workshop's cards (`#395`, `#397`). **It does not claim the picture is complete**: the original description was richer or
 different in ways nobody can now check, and the page says so rather than reconstructing it.
 
-## What would test it
+## What would test it, and what has been done
 
-Show the picture to the Composer beside his own memory of it. Whether it is his picture is the only test that matters, and
-it has not been done.
+Show the picture to the Composer beside his own memory of it. **Done on 2026-11-29: he read the table and the three
+additions and confirmed the picture as written** (Composer, 2026-11-29, GE-KnowledgeCenter#272). The page keeps
+`status: draft`, because the level of a page is his to give and he gave none, and because the original wording is still
+lost: the confirmation is of this record and not of a recovered text.
