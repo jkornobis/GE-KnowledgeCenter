@@ -1,7 +1,7 @@
 ---
 type: Method
 title: "A task for the Composer's hands — written as a Use Case, in the chat, checked at every step (Content Designer, UX Designer, Agile Facilitator)"
-description: "How an instance gets a human through a task on a surface it cannot see: a titled Use Case with a goal, what is already done, where to go and the login, one section per screen opening on a deep link, fields quoted with their values, a 'You should see…' closing every step, values returned to the chat — and why the question box carries decisions, never content"
+description: "How an instance gets a human through a task on a surface it cannot see: a titled Use Case with a goal, what is already done, where to go and the login, one section per screen opening on a deep link, fields quoted with their values, a 'You should see…' closing every step, values returned to the chat — and why the question box carries decisions, never content; and that a hand-off never sends him to a path on the tower, whose folders are working storage, but to a page in his browser, a forge link or an artifact"
 status: draft
 serves_all: true
 generated: { by: agent:ge-knowledgecenter, at: 2026-09-27T11:20:00+02:00 }
@@ -113,6 +113,22 @@ and he was not answering the question. He was saying the box hid the steps.
 
 So the steps go in the chat body. A decision, if there is one, comes in a separate turn after them,
 and it never carries the steps. **This holds on every surface where a box can cover the message.**
+
+## Where he is sent: never a tower path
+
+**A standing rule, the Composer's, 2026-11-29** (Composer, 2026-11-29, GE-KnowledgeCenter#271). His words: *"tower folder are good to work not to
+exchange with composer which on another computer"*, and *"if forgejo have page html system like github, it's the best way to keep the content on tower
+and let composer access it trough browser, this should be the standing rule for named GE of tower"*.
+
+**In plain terms:** the tower's folders are working storage for instances, **never a hand-off to him**. Anything he must read or act on reaches him through his
+browser:
+
+- a **page served from the tower**, once the pages path exists (`jkosvr-tower#110`);
+- a **forge link**, since the forge renders Markdown;
+- a **claude.ai artifact** when his input must come back, as the scoring page of the standing measure does (`method/standing-measure.md`).
+
+**A tower path is never the place he is sent.** A Use Case that tells him to open a file on the tower asks something he cannot do, since he is on another computer. **Checked by the Workshop on 2026-11-29, as it reported:** Forgejo 16.0.5 has no built-in Pages (the endpoint answers 404), and the tower's documentation site
+already deploys on push by cron; the Library did not re-check either.
 
 ## How it sits with the presentation gates
 
