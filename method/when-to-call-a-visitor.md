@@ -1,0 +1,96 @@
+---
+type: Method
+title: "When to call a visitor — his rule, how it was tested five times, the packaging rule that the existing world goes first, how results reach him, and what a jam ends in (Agile Facilitator, User Researcher, Product Owner)"
+description: "The method for deciding when a GE Field family should invite an outside skill agent to jam: the Composer's rule that a family gains from a visitor where it has no clear, established method to act on the work and to expose results, tested across five visits of which two were predicted before their runs and one failed first and held on a rerun; the packaging rule that every jam opens with the existing world; his correction that results reach him terse and executive with issue numbers; the steps of a visit; and what a jam ends in, a directory entry or sharing back to the author — one scorer, one model family, five visits, a pattern and not a rate"
+status: draft
+card: none
+serves: [Agile Facilitator, User Researcher, Product Owner, Agile Auditor, Software Architect]
+generated: { by: agent:ge-knowledgecenter, at: 2026-12-01T12:00:00+01:00 }
+sources:
+  - resource: https://raw.githubusercontent.com/jkornobis/GE-KnowledgeCenter/main/chairs/skill-directory.md
+    title: "The directory, where each visit's result lives; this page is the method that decides which visit to make"
+---
+
+# When to call a visitor
+
+Written 2026-12-01 for `GE-KnowledgeCenter#275`, on the Composer's choice. The record is `GE-Workshop#397`, read on the forge
+before writing. **The rule is his; this page records it, the five visits that tested it, and the two rules his corrections added.**
+A *visitor* is an outside skill agent invited to work beside a family for one chair's work (`method/the-building.md`), and
+*jam* is that visit.
+
+## His rule
+
+> *"if family have no clear established method to acting and expose results is where it must gain from visitor."*
+> (Composer, 2026-11-30, GE-Workshop#397)
+
+**Two halves, and a family needs both for the rule to say *do not call one*:** a method **to act on the work**, and a method **to
+expose its results**. A family with an acting method and no way to expose results, or the reverse, is still a place a visitor can
+help. **A method here is an artifact** (his word, 2026-12-01): a page, a rule, a format that a session can be handed. If none
+exists for the work, the sensible step is to look for an *acting reference*, a visitor praised for its capacity in that work.
+
+## How it was tested
+
+Five visits, each one the family's boxed agent on the same small model, run once alone and once with the visitor's files bound
+read-only in its box, and scored blind by him on *could act* and *acts as he wants*:
+
+| Visitor | Work | Family had a method? | Predicted before the run | Result |
+|---|---|---|---|---|
+| `frontend-design` | a page | No (visual design) | No: rule formed after | Visitor won |
+| `internal-comms` | a message to him | Yes | No: rule formed after | Family won |
+| `accessibility-review` | an audit for him | Yes | No: rule formed after | Family won |
+| `architecture-decision-records` | a decision record | Yes | **Family** | **Family won** |
+| `user-interview-synthesis` | a synthesis of his words | No | **Visitor** | Family won first; **visitor won on the rerun** |
+
+**What this supports, and how much.** Three of the five were read against the rule after they ran, which is explaining, not testing.
+**Two were predicted before their runs, in writing on the tracker**: the fourth held, and the fifth failed on its first run. **The
+rerun changed one condition, the package**, and then held; a result that prompted the fix is not evidence for the fix, so the
+honest claim is that the rule is *not contradicted* by five visits and was *tested* by two. Five visits, one scorer, one model
+family and one run each: **a pattern and not a rate**, and each *visited* row of the directory is a finding about one task.
+
+## The packaging rule: the existing world goes first
+
+**The first run of the fifth visitor failed on packaging, not on the rule.** The drafters were handed his words only, and they wrote
+from a blank world: they guessed at things already done and could not speak in issue numbers. His teaching: **look at the existing
+world first** (GE-Workshop#397, comment 8240). Packed with it, every card with its number and state read before the task, the visitor
+won as predicted.
+
+**So every jam package opens with the existing world**, the open issues with their numbers and states and what is already built,
+before the task. A visit run without it measures the package and not the visitor.
+
+## How results reach him
+
+**Terse and executive, with issue numbers as the handles, and not an account of the process** (Composer, 2026-11-30). A visitor
+that exposes results in an explanatory mode loses to a family that does not, even when its method is better; the fifth visitor's
+first run said as much, and he reported that the detail of one version lost him to the point of redoing his brief. A jam's result,
+and this directory's entries, are written for the reader who acts.
+
+## The steps of a visit
+
+1. **Ask the rule first.** Does the family have an established method to act on this work, and one to expose its results? If both
+   exist, the answer is not a visit; *visited, not needed where the family has a method* is a known outcome and costs nothing.
+2. **Pick a visitor from the directory** (`chairs/skill-directory.md`). The tiers are his; *unvisited* is not a mark against it.
+3. **Write the prediction before the run**, on the tracker, with what would weaken the rule if it were wrong.
+4. **Package the existing world first**, then the task; pin the task, the Library commit and the visitor's files by hash.
+5. **Run it as an A/B** inside the box, blind to him, scored on his two scores; record the model and the cost of each run.
+6. **Report in his register**: terse, executive, issue numbers.
+7. **Close the jam in an entry.** See below.
+
+## What a jam ends in
+
+**A jam is for learning, and it ends in a directory entry or in sharing back** (Composer, 2026-12-01). *Stay a visitor* and *join
+the Library* are **the same choice in the end**: *"Know a visitor worth jamming with is the method knowledge worth keeping in
+library."* So the entry is the knowledge, **worth jamming with, for a named kind of work**, or **visited, not needed where the
+family has a method**, and **no skill content is copied into the Library**. **The third end is sharing back to the visitor's author**
+what the jam showed; **no route for that exists yet and none is designed here.**
+
+## What this page does not do
+
+**It does not make the rule a gate.** The rule is his judgment about where help is worth its cost, and a family decides each time. It
+does not say a visitor is correct or safe: a skill is unvetted instructions and runs only in the box (`GE-Workshop#397`). **It does
+not claim the first three visits were predictions.** It does not design sharing back.
+
+## What would test it
+
+A sixth visit, predicted in writing before its run on a kind of work where the family has no method **and** the visitor's way of
+exposing results is terse, which the five did not isolate: the fifth visitor lost first on packaging and not on style, so the
+interaction of the two is untested.
