@@ -1,7 +1,7 @@
 ---
 type: Method
 title: "The building — the Composer's picture of Ensemble Working: GE as roommates of one apartment, a floor neighbour who reviews, visitors who come to jam (Agile Facilitator, Agile Auditor, Software Architect)"
-description: "The picture the Composer gave of how the twelve chairs, an independent reviewer, the GE Field families and outside skill agents relate: one apartment where the chairs share a context, a floor neighbour with its own, other apartments for the Field families, visitors who come to jam on one chair's work, and a directory at the door; recorded from his words of 2026-11-29 because the earlier description exists nowhere the Library or this machine can find — the mapping to what exists is the Workshop's record and the Library's reading, and the picture is his to correct"
+description: "The picture the Composer gave of how the twelve chairs, an independent reviewer, the GE Field families and outside skill agents relate: one apartment where the chairs share a context, a floor neighbour with its own, other apartments for the Field families, visitors who come to jam on one chair's work, and a directory at the door, refined on 2026-11-29 into the GE Complex, whose permanent residents are the GE apartment and the Auditor's, with a few further apartments where other skills are kept as addresses only, never as stale copies; recorded from his words of 2026-11-29 because the earlier description exists nowhere the Library or this machine can find — the mapping to what exists is the Workshop's record and the Library's reading, and the picture is his to correct"
 status: draft
 card: none
 serves: [Agile Facilitator, Agile Auditor, Software Architect, Product Owner, User Researcher]
@@ -54,6 +54,25 @@ directory says *unvisited* until a visit has been scored.
 Watcher, the tower) are his private instances on the tower and are **not part of the public structure**; the public
 structure is the mandalas' families. The Field families are what the building offers publicly, when he allows it, because
 of tokens (`GE-Workshop#339`).
+
+## The refinement of 2026-11-29: the GE Complex
+
+**After the first scored visit he refined the building, in his words** (Composer, 2026-11-29, GE-Workshop#397, comment 8166):
+*"Some called agent can become part of the building structured, in the same place than private GE, and actually it's what worth
+illustrate: The GE Complex is GE appartment and Auditor appartement as permanent resident, then a couples of appartment where
+other skill can be stored (only address too reach them, not stale copy of them)."*
+
+**Read plainly, and checked against what exists:**
+
+- **The permanent residents are two apartments**: the GE apartment (the twelve chairs in one context) and the Auditor's (the
+  independent reviewer with its own).
+- **A few further apartments hold other skills as addresses only**, reaching the source at a pinned version and **never a stale
+  copy**. That is what `chairs/skill-directory.md` is: addresses and pinned versions, never the skills' files.
+- **The directory is therefore the Complex's register of apartments, not a catalogue of tools**, and a row earns more than
+  *unvisited* by a scored visit, not by a reputation.
+
+**The name.** In the same jam he ruled that *pool* was a working name and that **GE Field is the name to use**, because it tells him
+what it is and how to use it (`GE-Workshop#397`, comment 8220). This page says GE Field for the families.
 
 ## What this page does not do
 
