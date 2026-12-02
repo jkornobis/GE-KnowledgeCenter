@@ -1,7 +1,7 @@
 ---
 type: Tool
 title: "Tool: Vitest"
-description: "The highest Context7 benchmark in this library and the only one to rise sharply: 906 questions of which the top five are all config and module resolution, not a single assertion among them"
+description: "The highest Context7 benchmark in this library and the only one to rise sharply: 907 questions on 2026-12-02 of which the top five are all config and module resolution, not a single assertion among them"
 status: draft
 serves: [Software Engineer, QA Engineer]
 generated: { by: human:jkornobis, at: 2026-08-26T16:53:30+02:00 }
@@ -12,16 +12,34 @@ sources:
     title: "#4043"
   - resource: https://github.com/vitest-dev/vitest/issues/5883
     title: "#5883"
+  - resource: https://github.com/vitest-dev/vitest/releases
+    title: "Releases of vitest-dev/vitest, first-party: the address the audit of 2026-12-02 was made against"
+card: none
 ---
 
 # Tool: Vitest
 
-Audited 2026-08-26 by User Researcher. Library (test runner, Vite-native). Not MCP-mediated, no auth.
+Audited 2026-12-02 by User Researcher against https://github.com/vitest-dev/vitest/releases (re-audit, partial: Context7 not re-read; first pass 2026-08-26). Library (test runner, Vite-native). Not MCP-mediated, no auth.
 
-Re-audit: 10 days — measured, release cadence (n=7 intervals, PROVISIONAL, agile-watcher @ acaadb3, 2026-08-30)
+Re-audit: 74 days — **measured, feature-release cadence** (n=9 intervals between `x.y.0` releases of vitest-dev/vitest, GitHub release dates, median 74, read 2026-12-02: 60 · 175 · 141 · 142 · 63 · 74 · 126 · 66 · 66). Patch releases do not invalidate a page and are not counted; the earlier line counted every release (agile-watcher @ acaadb3, 2026-08-30).
 
 **Chair:** Software Engineer — `brain/engineer_references.md` names it Important: *Jest is no longer the default*. Also `Serves:` QA Engineer, whose `qa_engineer_references.md` lists it as the unit/component runner beneath the test-pyramid-to-honeycomb shift.
 **Lineage:** the QA Engineer's leap — **xUnit**, SUnit (Beck, 1989) → JUnit (1997) → TDD named (2002), against manual test scripts. Lag **20 years**. This is that lineage's current JavaScript expression, and — like [`playwright.md`](playwright.md) — one of several instruments that can carry it. `project/tools_lineage_full.md`
+
+## Re-audit 2026-12-02 (partial: Context7 not re-read)
+
+**Partial, and dated as such.** Read live on 2026-12-02: the GitHub API (counts, issue states and closing events, releases), npm and the Stack Overflow API. **Not read: Context7**, unavailable in this session, so the benchmark, the snippet count and the version list below stay those of 2026-08-26. The release notes of `v5.0.0` run to 58,402 characters and **only the first 2,600 were read**.
+
+| Claim of 2026-08-26 | Now, 2026-12-02 |
+|---|---|
+| Versions `v3_2_4`, `v4.0.7`, `v4.1.6`; **v3 to v4 a real boundary** | **`v5.0.0` shipped 2026-09-03; `v5.1.2` is the latest stable** (2026-11-25). The v5 notes list breaking changes, among them **Node.js 22 and Vite 6.4 required**, and the Context7 version list is out of date |
+| 319 open issues, no `bug` label | **393 open**, still no `bug` label |
+| #5277 (`cwd` in a sub-project) open | **Closed 2026-09-28 as completed**, then locked; its last comment (2026-09-24) reports it **still reproducing on 5.0.1**, and why it closed was not read |
+| #4043 (`Uint8Array` / `TextEncoder`) open | **Closed 2026-09-22 as not planned**, then locked |
+| #5883 (Browser Mode: Electron) open, 27 👍 | **Still open**, 27 👍, `p2-nice-to-have` |
+| 906 Stack Overflow questions, one top five | 907, **the same top five** |
+
+**Closed is not fixed.** One of the two closed issues was closed as not planned and the other as completed with a comment saying it still reproduced; the two *Limits* below are claims about the product that this pass did not re-test.
 
 ## Context7
 
@@ -44,6 +62,8 @@ Three `/websites/*` mirrors also resolve at 79.57, 80.68 and 82.23 — all below
 - **Software Engineer** — versions are pinnable and **v3 → v4 is a real boundary**; Context7 exposes three, which matters when an answer found online may predate the major.
 
 ## Known issues — defects and friction, from two records
+
+**Superseded 2026-12-02, see the re-audit section above:** #5277 and #4043 are closed, #5883 is open, and the open count is 393.
 
 ### Defects — the project's tracker, read 2026-08-26 via the GitHub API
 

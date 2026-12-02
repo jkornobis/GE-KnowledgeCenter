@@ -1,7 +1,7 @@
 ---
 type: Tool
 title: "Tool: Storybook"
-description: "The component workbench where a variant becomes a runnable story: 1,098 of 1,571 open issues carrying the bug label, three sampled and all three marked has-workaround, and friction that is all build pipeline rather than authoring"
+description: "The component workbench where a variant becomes a runnable story: 1,130 of 1,572 open issues carrying the bug label on 2026-12-02, three sampled and all three still open, and friction that is all build pipeline rather than authoring"
 status: draft
 serves: [Design Engineer, Software Engineer, QA Engineer]
 generated: { by: human:jkornobis, at: 2026-08-23T00:26:29+02:00 }
@@ -12,19 +12,37 @@ sources:
     title: "#15946"
   - resource: https://github.com/storybookjs/storybook/issues/24238
     title: "#24238"
+  - resource: https://github.com/storybookjs/storybook/releases
+    title: "Releases of storybookjs/storybook, first-party: the address the audit of 2026-12-02 was made against"
 card: none
 ---
 
 # Tool: Storybook
 
-Audited 2026-09-24 by User Researcher (re-audit; first pass 2026-08-23). Library (dev server + build tool), not MCP-mediated. No auth; runs against a project's own build pipeline.
+Audited 2026-12-02 by User Researcher against https://github.com/storybookjs/storybook/releases (re-audit, partial: Context7 not re-read; earlier passes 2026-09-24 and 2026-08-23). Library (dev server + build tool), not MCP-mediated. No auth; runs against a project's own build pipeline.
 
-Re-audit: 2 days — measured, release cadence (n=8 intervals, agile-watcher @ acaadb3, 2026-08-30)
+Re-audit: 57 days — **measured, feature-release cadence** (n=9 intervals between `x.y.0` releases of storybookjs/storybook, GitHub release dates, median 57, read 2026-12-02: 90 · 54 · 57 · 57 · 56 · 56 · 29 · 89 · 64). Patch releases do not invalidate a page and are not counted; the earlier line counted every release (agile-watcher @ acaadb3, 2026-08-30).
 
 **Re-audited 2026-09-24 ahead of the clock**, under the upkeep ratio (`protocols/library-conventions.md`). As the most overdue of seven tied pages, none of which any instance had read in 19 days, it went first. **What moved since 2026-08-23:** the bug count (1,102 → 1,098), Context7's numbers (below), and the release state. **The latest stable is `v10.6.0` (2026-09-02), with none since, while `v11.0.0-alpha.1` shipped 2026-09-19.** Stable releases came 2–7 days apart in July and August, then 13 days, then 22 days and counting. **The next event that can invalidate this page is v11, not the calendar.** Every issue, question and Critical fact below was re-read live on 2026-09-24.
 
 **Chair:** Design Engineer — `Serves:` the design↔code seam; also Software Engineer (the component workbench) and QA Engineer (`@storybook/addon-a11y` runs axe checks per story; Chromatic adds a visual-regression gate on the same stories). No lever in `register.md` names it directly.
 **Lineage:** it sits **under** the Design Engineer's row without being its leap. That row runs hand-written CSS (1996) → *design tokens* (2014) → Figma Variables + Code Connect, lag **15 years**. Storybook is not the token crossing; it is **where the crossing is checked** — the surface on which a component's variants and states become runnable, and therefore testable. Recorded as a mismatch rather than forced into the row: not every instrument is the leap of the chair it serves. `project/tools_lineage_full.md`
+
+## Re-audit 2026-12-02 (partial: Context7 not re-read)
+
+**Partial, and dated as such.** Read live on 2026-12-02: the GitHub API (counts, issue states, releases), npm (`npm view`) and the Stack Overflow API. **Not read: Context7**, which was not available in this session, so its figures below stay those of 2026-09-24. The release notes of `v11.0.0` run to 77,942 characters and **only the first 2,600 were read**: the rest of that window is not seen.
+
+**The forecast of 2026-09-24 resolved.** *The next event that can invalidate this page is v11, not the calendar.* **`v11.0.0` shipped 2026-12-01**, and `v10.6.10` the same day; `npm view storybook version` answers 11.0.0.
+
+| Claim of 2026-09-24 | Now, 2026-12-02 |
+|---|---|
+| Latest stable `v10.6.0` | **`v11.0.0`** (2026-12-01), a new major |
+| 1,571 open issues, 1,098 with `bug` | 1,572 open, **1,130** with `bug` |
+| The three sampled issues open with `has workaround` | All three **still open**: #11933 (27 comments), #15946 (29), #24238 (21) |
+| `@storybook/addon-a11y` depends on `axe-core ^4.2.0` | `@storybook/addon-a11y@11.0.0` still depends on `axe-core ^4.2.0` |
+| 2,133 Stack Overflow questions, one top five | 2,133, **the same top five** |
+
+**What v11 changes that this page holds is not known.** The headline reads agent-ready setup and upgrade, docgen, typesafe stories and component testing, and the page's pin-the-major advice now applies across a v10 to v11 boundary; whether Context7 exposes v11 ids is unread.
 
 ## Context7
 
@@ -44,6 +62,8 @@ Versions are pinnable here (`v10.2.9`, `v9.0.15`, `v8_6_14`, `v6_5_9`, the same 
 - **Software Engineer** — it is a **build-pipeline participant**, not a standalone viewer. That single fact predicts the friction below better than any feature list.
 
 ## Known issues — defects and friction, from two records
+
+**Re-read 2026-12-02: see the re-audit section above.** The issue states, counts and questions below are unchanged except the bug count (now 1,130).
 
 ### Defects — the project's tracker, read 2026-08-23 and re-read 2026-09-24 via the GitHub API
 

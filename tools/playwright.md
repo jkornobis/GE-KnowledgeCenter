@@ -1,7 +1,7 @@
 ---
 type: Tool
 title: "Tool: Playwright"
-description: "Cross-browser E2E on one API: what it verifies, 141 open issues and no bug label, and 3,506 Stack Overflow questions topped by something the API deliberately does not offer"
+description: "Cross-browser E2E on one API: what it verifies, 40 open issues on 2026-12-02 after a closing sweep (141 on 2026-08-23) and no bug label, and 3,501 Stack Overflow questions topped by something the API deliberately does not offer"
 status: draft
 serves: [QA Engineer, Accessibility Specialist, Design Engineer, UX Designer, Reliability Engineer]
 generated: { by: human:jkornobis, at: 2026-08-23T00:26:29+02:00 }
@@ -16,16 +16,38 @@ sources:
     title: "#1122"
   - resource: https://github.com/microsoft/playwright/issues/2497
     title: "#2497"
+  - resource: https://github.com/microsoft/playwright/releases
+    title: "Releases of microsoft/playwright, first-party: the address the audit of 2026-12-02 was made against"
+card: none
 ---
 
 # Tool: Playwright
 
-Audited 2026-08-23 by User Researcher. Library (test runner + browser automation); also available as an MCP connector (`@playwright/mcp`, a separate candidate in `register.md`). No auth for the library.
+Audited 2026-12-02 by User Researcher against https://github.com/microsoft/playwright/releases (re-audit, partial: Context7 not re-read; first pass 2026-08-23). Library (test runner + browser automation); also available as an MCP connector (`@playwright/mcp`, a separate candidate in `register.md`). No auth for the library.
 
-Re-audit: 11 days — measured, release cadence (n=9 intervals, agile-watcher @ acaadb3, 2026-08-30)
+Re-audit: 40 days — **measured, feature-release cadence** (n=9 intervals between `x.y.0` releases of microsoft/playwright, GitHub release dates, median 40, read 2026-12-02: 29 · 33 · 42 · 39 · 35 · 40 · 68 · 59 · 50). Patch releases do not invalidate a page and are not counted; the earlier line counted every release (agile-watcher @ acaadb3, 2026-08-30).
 
 **Chair:** QA Engineer — `Serves:` on the lever `reads-a-running-interface`, alongside Accessibility Specialist, Design Engineer, UX Designer and Reliability Engineer (`register.md`). Chair Review 2026-08-05 promoted that lever for **QA Engineer + Accessibility Specialist** as *required*; Playwright is one of several products that can satisfy it, not the requirement itself.
 **Lineage:** the QA Engineer's leap — *xUnit*, SUnit (Beck, 1989) → JUnit (1997) → TDD named (2002), against an origin of manual test scripts. Current best-in-class in that row is *CI harnesses*, and this is one. Lag **20 years**. `project/tools_lineage_full.md`
+
+## Re-audit 2026-12-02 (partial: Context7 not re-read)
+
+**Partial, and dated as such.** Read live on 2026-12-02: the GitHub API (counts, issue states and their closing comments, releases), npm and the Stack Overflow API. **Not read: Context7**, unavailable in this session, so its figures stay those of 2026-08-23. The release notes of `v1.65.0` are 7,632 characters and **only the first 2,600 were read**.
+
+| Claim of 2026-08-23 | Now, 2026-12-02 |
+|---|---|
+| 141 open issues, no `bug` label | **40 open**, still no `bug` label |
+| #14813 (videos, reused page) open | **Closed 2026-10-31**, not planned, label `archive` |
+| #20749 (`NS_BINDING_ABORTED`, Firefox) open | **Closed 2026-10-30** as completed; the bot's closing comment prepares a **documentation notice** and says browser behaviour is unchanged |
+| #13037 (`clipboard-read` on WebKit) open | **Closed 2026-10-31**, label `archive` |
+| #1122 (real mobile devices, 591 👍) open, `P3-collecting-feedback` | **Closed 2026-10-31**, not planned |
+| #2497 (browser zoom, 149 👍) open | **Closed 2026-10-31**, not planned |
+| 3,506 Stack Overflow questions | 3,501; the first four of the top five unchanged, the fifth now *Get current page url* (40 votes) |
+| Current release | **`v1.65.2`** (2026-12-01); `v1.65.0` (2026-11-05) adds running the test runner under Bun |
+
+**Why the issues closed, from the closing comments.** On 2026-10-31 the project closed **all `P3-collecting-feedback` issues and retired the label** (its #43813, not read), and said this "doesn't mean the request is wrong" and to open a new issue against the latest version. **So "a polite standing no" is now a closed, not-planned issue.** That explains the five issues followed here; **whether it explains the fall from 141 to 40 open is not shown**, since the drop is larger than the five.
+
+**The two Limits below are claims about the product, not re-read in its documentation.** Closing the issues that asked for real devices and zoom is not a change of capability.
 
 ## Context7
 
@@ -45,6 +67,8 @@ Related, and a distinct candidate: `/microsoft/playwright-mcp` — 585 snippets,
 - **QA Engineer** — it is CI-able and unattended, which is the **deferred reading surface** `agents/tools/README.md` argues for: a run nobody watched still leaves an artifact a human can read afterwards.
 
 ## Known issues — defects and friction, from two records
+
+**Superseded 2026-12-02, see the re-audit section above:** every issue below is now closed, and the open count is 40.
 
 ### Defects — the project's tracker, read 2026-08-23 via the GitHub API
 
