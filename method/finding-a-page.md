@@ -61,6 +61,8 @@ defect**, because two of the three are dead weight for whoever fetched it.
 
 **The index did not stop being the authority. It stopped being the first thing read.**
 
+**Moves 2 and 3 need the Library's own clone.** `node card.mjs` and `--structure` run only from a checkout of this repository, so a session in **any other repository, which is most of them, has moves 1 and 4**: the routing card it already fetched, and `index.md` fetched from the public copy at `https://raw.githubusercontent.com/jkornobis/GE-KnowledgeCenter/main/index.md`, read as a table and followed to the page. A 404 there means the path was wrong, not that the knowledge is absent. Found by a fresh reader: on the standing measure's first run an answer recommended `node card.mjs` to a session that could not run it, and the Composer scored it 0 (`GE-KnowledgeCenter#280`, `GE-Workshop#350`).
+
 ## The card, and what Germany added in 1951
 
 **The card is old.** Linnaeus cut slips for species; the Viennese Imperial Library held 300 000 by
