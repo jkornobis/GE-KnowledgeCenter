@@ -18,6 +18,10 @@ sources:
 
 # Finding a page
 
+Audited 2026-12-02 by Agile Auditor against https://www.ernestchiang.com/en/posts/2025/niklas-luhmann-original-zettelkasten-method/ (the history of the card, read in full the same day; the second cited page, https://multimediaman.blog/2016/09/30/how-the-index-card-launched-the-information-age/, supports the Linnaeus claim only).
+
+Re-audit: not applicable — the outside claims on this page are history (index cards, Luhmann's method), with no release surface upstream to invalidate them.
+
 **Nobody enters a library and reads the index file of the librarian.** The Composer, 2026-09-10, and
 it is the sentence this page exists to make operational.
 
@@ -63,11 +67,9 @@ defect**, because two of the three are dead weight for whoever fetched it.
 
 **Moves 2 and 3 need the Library's own clone.** `node card.mjs` and `--structure` run only from a checkout of this repository, so a session in **any other repository, which is most of them, has moves 1 and 4**: the routing card it already fetched, and `index.md` fetched from the public copy at `https://raw.githubusercontent.com/jkornobis/GE-KnowledgeCenter/main/index.md`, read as a table and followed to the page. A 404 there means the path was wrong, not that the knowledge is absent. Found by a fresh reader: on the standing measure's first run an answer recommended `node card.mjs` to a session that could not run it, and the Composer scored it 0 (`GE-KnowledgeCenter#280`, `GE-Workshop#350`).
 
-## The card, and what Germany added in 1951
+## The card, and what Luhmann added
 
-**The card is old.** Linnaeus cut slips for species; the Viennese Imperial Library held 300 000 by
-1780. **What Luhmann's Zettelkasten added was the address**: every card has a place, and
-cross-references that jump to other places.
+**The card is old.** Linnaeus used cards to organise and name the species of living things. ~~The Viennese Imperial Library held 300 000 by 1780.~~ **Struck 2026-12-02: the page cited for it does not state that figure, a Vienna library or the year 1780, and nothing else read here does; the claim is unverified.** **What Luhmann's Zettelkasten added was the address**: every card has a fixed number that does not change, and references to other cards' numbers that let a reader jump, as through hyperlinks. *(The heading earlier read "what Germany added in 1951": the page cited for Luhmann gives only "the 1950s" and warns that no primary source documents exact dates, so the year is struck.)*
 
 **A card that knows where it is and points at others is a graph node on paper.** So the corpus graph
 is the real index, and a card is one node rendered for a reader: what it is, what it is tagged, which
