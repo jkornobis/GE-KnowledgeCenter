@@ -59,6 +59,7 @@ result is judged.
 |---|---|
 | choosing between tools, or judging whether a project is alive | `method/software-selection.md` |
 | ranking work, or closing out a session | `method/ranking.md` |
+| closing a session, or checking one before it is archived or its transcript thrown away | `method/closing-a-session.md` |
 | handing the Composer a task only his hands can do | `method/hand-task-use-case.md` |
 | about to end a turn, or to close the day | `protocols/endings.md` |
 | about to publish, post or push, or to read a credential file | `method/screening.md` |
