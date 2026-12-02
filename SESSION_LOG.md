@@ -2929,3 +2929,7 @@ The Workshop asked on `#292`, for the Composer's request that every GE finish it
 ## 2026-12-02 — #281 routed; ruling 2 of 5 recorded
 
 **#281:** a routing-card row in `start.md` for the tuner and the thinker (PR `#296`). The rules were already in `protocols/orchestra-protocols.md`; the route was missing. The card stays open for a fresh-reader check, which waits for 2026-12-05. **Ruling 2 of 5 recorded on `#292`:** the labels *Proof* and *Silent failure* stand. Three rulings remain his.
+
+## 2026-12-02 — the five rulings landed; #292 closed
+
+Asked one at a time, as decisions and not tasks, and each recorded on `#292` in the trace form: **the 42 pages with no clock pay when a commit touches one** (the first, `method/finding-a-page.md`, has paid and lost two unsupported claims); **the labels *Proof* and *Silent failure* stand**; **the Workshop owns the whole path that leaves the estate end to end** (relayed to `GE-Workshop#339`, closing open question 3); **the second score keeps the bar of 4 of 5** (PR `#297`); **`method/tracing-a-ruling.md` stays draft.** `#292` closed. **Library cards still open on the milestone:** `#280` and `#281` written and waiting for a fresh-reader check after 2026-12-05; `#282`, `#283`, `#284` not yet written; `#286` with 18 non-library tool pages due. **Still his:** the token rotation (`#239`) and the Figma probes (`#231`). **For the next session:** the ruling on the 42 means the gate will teach the library page by page, each touch costing an audit of that page's outside claims.
