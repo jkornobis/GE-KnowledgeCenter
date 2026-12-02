@@ -46,6 +46,10 @@ lives in a sentence on a page that holds many, and a page-level field cannot say
 belongs to. A new bracket syntax was rejected: the existing parenthetical is the form already in use, so the
 change is one added word and nothing to relearn.
 
+## Where it goes: on a page, and in the log
+
+**On a page,** the parenthetical ends the sentence that records the ruling, as in the examples above. **In the log,** a new chapter that records a ruling carries the same parenthetical on the sentence that states it, from 2026-12-02; earlier chapters stay as written, because the log is append-only. **The Workshop's check reads pages and excludes the session log** (its first run said so), so the log half holds by convention and no script holds it today. A worked example is `method/outside-claims-detector.md`, which records the detector's three rulings as `(Composer, 2026-11-25, GE-Workshop#366)`. **The log's own chapter of that day did not use the form**, which is the convention not yet kept: the log half starts with the next chapter that records a ruling.
+
 ## Why the check reads only what declares itself
 
 **A script cannot find a ruling in prose.** `method/recording-a-rule.md` measured it at the Workshop end: narration
