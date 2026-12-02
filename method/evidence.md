@@ -13,6 +13,10 @@ sources:
 
 # Evidence — the executable core
 
+Audited 2026-12-02 by Agile Auditor against https://platform.claude.com/docs/en/about-claude/models/overview (**the section *Model facts* only**: the 3 to 15 times figure for a real subagent and the other claims on this page were not re-read).
+
+Re-audit: 90 days — default, not measured (a model release invalidates the lineup quickly, but no interval between lineups has been measured for this page).
+
 **This file carries only the executable core. The research behind it lives in the repo**, because the
 skill executes and the repo remembers (`brain/brain_principles.md`).
 
@@ -103,12 +107,12 @@ instrument's silence is not a measurement.
 
 ## Model facts — the only part that changes what you type
 
-IDs are pinned snapshots and rotate: `claude-opus-4-8` (default, 1M ctx) · `claude-sonnet-5` (1M) ·
-`claude-haiku-4-5` (200k) · `claude-fable-5` (top tier, premium — never a cost choice).
+**Re-read 2026-12-02 against the first-party models overview:** the current models are `claude-fable-5-2`, `claude-opus-5-5`, `claude-sonnet-5-5` and `claude-haiku-5-5`, **all four with a 1M-token context and 128K max output**, and the page says every ID is a pinned snapshot. **Its guidance: start with Opus 5.5 for most workloads, and move to Fable 5.2 for demanding reasoning and long-horizon agentic work, or when evals on Opus 5.5 at higher effort still fall short.** Prices and measured costs are on `method/model-cost-figures.md`.
+
+~~`claude-opus-4-8` (default, 1M ctx) · `claude-sonnet-5` (1M) · `claude-haiku-4-5` (200k) · `claude-fable-5` (top tier, premium — never a cost choice).~~ *Superseded as the lineup. The wording "never a cost choice" is a judgement and not a fact, and it is the Composer's to keep or change: it is left as written and struck with the old list, which is not a ruling.*
 
 **Switching model mid-session** keeps the transcript and a reloaded Composer Key, but **resets the
-model-scoped prompt cache** and can shift persona fidelity. Haiku's 200k may not hold the full skill
-plus a wide Auditorium.
+model-scoped prompt cache** and can shift persona fidelity. ~~Haiku's 200k may not hold the full skill plus a wide Auditorium.~~ *Struck 2026-12-02: Haiku 5.5 has a 1M-token context, so the 200k caveat no longer applies to the current Haiku.*
 
 - [Models overview](https://platform.claude.com/docs/en/about-claude/models/overview)
   · [Prompt caching across models](https://docs.claude.com/en/docs/build-with-claude/prompt-caching)
