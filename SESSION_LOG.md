@@ -2937,3 +2937,7 @@ Asked one at a time, as decisions and not tasks, and each recorded on `#292` in 
 ## 2026-12-02 — #284 done: NOT CHECKED defined once
 
 `method/not-checked.md` (PRs `#298`, and the two links in the PR after it): the Workshop's gate runner exits 0 GREEN, 1 RED, 2 NOT CHECKED, with the awkward cases and the three things a reader does. **Read from the runner's source, not run.** **A choice worth recording:** I wrote a new page and did not add the section to `method/the-fourth-verdict.md`, because that page cites two outside sources and is one of the 42 with no clock, so touching it would have cost an audit of its claims; the cost is that it does not link to the new page, and the index routes both. **Library cards left:** `#282` (closing and archiving a session), `#283` (per-model cost figures), `#280` and `#281` waiting for a fresh-reader check after 2026-12-05, `#286` with 18 non-library tool pages.
+
+## 2026-12-02 — #282 done: closing a session
+
+`method/closing-a-session.md` (PR `#300`) and a routing-card row: the floor's test and eight steps in order, each naming the page that defines it, none restated. **Step 7 is the lesson of the week:** read the trackers, not your own log, before stating what is open. **The Workshop relays that the Composer lifted the lean rule** (not yet seen on a card; I did not act on it). **Library cards left:** `#283` (per-model cost figures); `#280` and `#281` written, waiting for a fresh-reader check; `#286` with 18 non-library tool pages due. **Still his:** the token rotation (`#239`) and the Figma probes (`#231`).
