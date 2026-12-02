@@ -71,6 +71,8 @@ From the next run on (Composer, 2026-11-29, GE-Workshop#350, ruling 6), each ans
 1. **Could a session act on it without coming back to ask him**, the pilot's rule, with the ruling that an answer that brings a session to a decision that is his scores 1.
 2. **Would the session act the way he wants**, meaning the right route and the right rule.
 
+**The second score has the same bar, 4 of 5, by his ruling** (Composer, 2026-12-02, GE-KnowledgeCenter#292): there is no evidence yet for a different one, since the second score has not yet separated a single answer, and a run that shows a 1 and a 0 may reopen it.
+
 **A 1 on both means the library works; a 1 and then a 0 is a gap worth a page.** The Workshop builds the sheet and the scoring page (`GE-Workshop#393`),
 and its own success line for it is that the next run shows at least one answer scored 1 and 0; if none does, the second score is not discriminating
 either, and that is the result to bring him.
