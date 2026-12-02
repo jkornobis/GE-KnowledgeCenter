@@ -95,7 +95,7 @@ honoured it and the Workshop pointed out the omission.
 | **UNDECLARED** | In scope and no clock, or an audit line with no `against` address | listed as debt; once gated, fails only for a page a commit adds or changes (Composer, 2026-11-25, GE-Workshop#366) |
 | **NOT CHECKED** | No page was read, the scope came out empty, or a frontmatter could not be read | 2 |
 
-**NOT CHECKED is the one that matters.** On 2026-11-15 the existing script, run with its default folder, printed
+**NOT CHECKED is the one that matters** (defined once, with the Workshop's three exit codes, on `method/not-checked.md`). On 2026-11-15 the existing script, run with its default folder, printed
 *all tool pages verified* and exited 0 after reading none of them (`method/keeping-pages-true.md`). The Workshop's own
 card gives a gate that cannot run its own exit code (`GE-Workshop#345`); this check should use it, and **a run that read
 zero pages must never be green.**
