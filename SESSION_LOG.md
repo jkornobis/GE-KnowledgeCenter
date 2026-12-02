@@ -2925,3 +2925,7 @@ The Workshop asked on `#292`, for the Composer's request that every GE finish it
 ## 2026-12-02 — #280 written; the first of the 42 pages pays, and finds two unsupported claims
 
 **#280, a session outside the clone cannot run `card.mjs`:** `method/finding-a-page.md` now says moves 2 and 3 need the clone and what a session elsewhere does (the routing card, and `index.md` from the public copy). **The publication gate refused the merge,** because that page is one of the 42 with no clock; his ruling of the day is that they pay when touched (Composer, 2026-12-02, GE-KnowledgeCenter#292). **Paying meant auditing it, and the audit found two outside claims unsupported by the page's own sources:** a Vienna library with 300 000 cards by 1780, and the year 1951 for Luhmann; both struck, the heading changed. The page carries a dated audit against its source and a *not applicable* clock. **#280 stays open on its last half:** a fresh reader outside the clone answering with a route, which needs a run, and runs wait until 2026-12-05. **Ruling 1 of 5 recorded on #292.** Four rulings remain his.
+
+## 2026-12-02 — #281 routed; ruling 2 of 5 recorded
+
+**#281:** a routing-card row in `start.md` for the tuner and the thinker (PR `#296`). The rules were already in `protocols/orchestra-protocols.md`; the route was missing. The card stays open for a fresh-reader check, which waits for 2026-12-05. **Ruling 2 of 5 recorded on `#292`:** the labels *Proof* and *Silent failure* stand. Three rulings remain his.
