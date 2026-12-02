@@ -1,7 +1,7 @@
 ---
 type: Tool
 title: "Tool: i18next"
-description: "The FR/EN parity engine: two open issues against 1,472 Stack Overflow questions, and three of the top six are one problem — markup inside a translated string"
+description: "The FR/EN parity engine: one open issue on 2026-12-02 (two on 2026-08-23) against 1,472 Stack Overflow questions, and three of the top six are one problem — markup inside a translated string"
 status: draft
 serves: [Content Designer, Design Engineer]
 generated: { by: human:jkornobis, at: 2026-08-25T15:13:24+02:00 }
@@ -10,16 +10,33 @@ sources:
     title: "#2172"
   - resource: https://github.com/i18next/i18next/issues/1418
     title: "#1418"
+  - resource: https://github.com/i18next/i18next/releases
+    title: "Releases of i18next/i18next, first-party: the address the audit of 2026-12-02 was made against"
+card: none
 ---
 
 # Tool: i18next
 
-Audited 2026-08-23 by User Researcher. Library (JavaScript internationalization framework). Not MCP-mediated, no auth.
+Audited 2026-12-02 by User Researcher against https://github.com/i18next/i18next/releases (re-audit, partial: Context7 not re-read; first pass 2026-08-23). Library (JavaScript internationalization framework). Not MCP-mediated, no auth.
 
-Re-audit: 8 days — measured, release cadence (n=9 intervals, agile-watcher @ acaadb3, 2026-08-30)
+Re-audit: 293 days — **measured, major-release cadence, PROVISIONAL** (n=6 intervals between `x.0.0` releases of i18next/i18next, GitHub release dates, median 293, read 2026-12-02: 224 · 347 · 144 · 526 · 239 · 393). **A different basis from `tools/git.md`'s feature releases, by the Composer's choice (Composer, 2026-12-02, GE-KnowledgeCenter#286):** this library ships a feature release every 1 to 86 days (median 9), which no person can keep as a clock, and only a major is likely to invalidate what this page holds. The earlier line counted every release (agile-watcher @ acaadb3, 2026-08-30).
 
 **Chair:** Content Designer — `brain/content_designer_references.md` names it the **FR/EN parity engine** behind localization engineering, and draws the boundary explicitly: *the words stay the Content Designer's; the technical i18n layer is shared with the Design Engineer.* ICU MessageFormat is the spec; this is its production implementation.
 **Lineage:** the Content Designer's leap — *readability made measurable*, Flesch (1948) and the plain-language movement, against style manuals from 1906/1918. Lag **~30 years**. **This tool is not that leap either**, and the mismatch is instructive: the lineage row is about making language *measurable*, while this instrument is about making it *portable*. Two different disciplines under one chair. `project/tools_lineage_full.md`
+
+## Re-audit 2026-12-02 (partial: Context7 not re-read)
+
+**Partial, and dated as such.** Read live on 2026-12-02: the GitHub API (counts, issue states, releases), `npm view` and the Stack Overflow API. **Not read: Context7**, unavailable in this session, so its figures stay those of 2026-08-23. **Release notes were not read**, only the release list and dates.
+
+| Claim of 2026-08-23 | Now, 2026-12-02 |
+|---|---|
+| Two open issues in total, no `bug` label | **One** open issue; `label:bug` still 0 |
+| #2172 (a non-existent context is not a type error) open | **Closed**; why was not read |
+| #1418 (locale-specific bundles) open | **Still open**, 7 comments |
+| 1,472 Stack Overflow questions, markup inside a translated string three of the top six | **1,472**; the top question is still *HTML tags in i18next translation* (94 votes) |
+| Versions `v23.11.5`, `v26.0.2` (Context7) | **`v27.0.0` shipped 2026-11-07**, a major; latest stable `v27.2.10` (2026-11-27); npm answers 27.2.10 |
+
+**A major landed after the audit**, so this page's version facts are out of date and its Context7 version list needs a re-read in a session where Context7 is available. **The clock** is the one major-release median above, because feature releases here come too often to keep.
 
 ## Context7
 
@@ -40,6 +57,8 @@ Also resolvable: `/i18next/next-i18next` 80.22.
 - **Design Engineer** — the framework bindings (`react-i18next`, `next-i18next`) are where the friction lives, not the core. The tracker and Stack Overflow agree on this from opposite directions.
 
 ## Known issues — defects and friction, from two records
+
+**Superseded 2026-12-02, see the re-audit section above:** #2172 is closed, #1418 is still open, and the open count is 1.
 
 ### Defects — the project's tracker, read 2026-08-23 via the GitHub API
 
