@@ -61,7 +61,7 @@ that never asked the question. **It cannot hold that the lines are true**: a pro
 not produce, and a silent-failure line can name a failure that is not the one that happens. Truth is held by running the
 failure on purpose, which is the Workshop's test of its own checks and not this page's.
 
-**A run with neither line is NOT CHECKED, never CURRENT.** This is the outcome the Workshop's card gives a gate that
+**A run with neither line is NOT CHECKED, never CURRENT** (the outcome is defined on `method/not-checked.md`). This is the outcome the Workshop's card gives a gate that
 cannot run (`GE-Workshop#345`), applied to a run that cannot say what it proves. The exit code and its wording are
 the Workshop's.
 
