@@ -20,7 +20,7 @@ sources:
 
 Audited 2026-08-26 by User Researcher. Library (build tool). Not MCP-mediated, no auth.
 
-Re-audit: 41 days — **measured, feature-release cadence** (n=9 intervals between `x.y.0` releases of style-dictionary/style-dictionary, GitHub release dates, median 41, read 2026-12-02: 18 · 13 · 104 · 91 · 41 · 19 · 112 · 138 · 22). Patch releases do not invalidate a page and are not counted; the earlier line counted every release (agile-watcher @ acaadb3, 2026-08-30).
+Re-audit: 12 days — measured, release cadence (n=9 intervals, agile-watcher @ acaadb3, 2026-08-30)
 
 **Chair:** Design Engineer — the transform step inside `moves-tokens-between-design-and-code`, **the only lever promoted to a chair requirement** (`chair-levers.md`). Also `Serves:` UX Designer, Software Engineer and Software Architect, who hold pieces of the pipeline without breaking without it.
 **Lineage:** the Design Engineer's leap — **design tokens**, Jina Anne at Salesforce with Theo as the first generator (2014), against an origin of hand-written CSS (1996). Lag **15 years**. **This tool is the leap's direct descendant**, which almost nothing else in this library can say: Theo's successor, doing the same job. `project/tools_lineage_full.md`

@@ -18,7 +18,7 @@ sources:
 
 Audited 2026-08-26 by User Researcher. Library (test runner, Vite-native). Not MCP-mediated, no auth.
 
-Re-audit: 74 days — **measured, feature-release cadence** (n=9 intervals between `x.y.0` releases of vitest-dev/vitest, GitHub release dates, median 74, read 2026-12-02: 60 · 175 · 141 · 142 · 63 · 74 · 126 · 66 · 66). Patch releases do not invalidate a page and are not counted; the earlier line counted every release (agile-watcher @ acaadb3, 2026-08-30).
+Re-audit: 10 days — measured, release cadence (n=7 intervals, PROVISIONAL, agile-watcher @ acaadb3, 2026-08-30)
 
 **Chair:** Software Engineer — `brain/engineer_references.md` names it Important: *Jest is no longer the default*. Also `Serves:` QA Engineer, whose `qa_engineer_references.md` lists it as the unit/component runner beneath the test-pyramid-to-honeycomb shift.
 **Lineage:** the QA Engineer's leap — **xUnit**, SUnit (Beck, 1989) → JUnit (1997) → TDD named (2002), against manual test scripts. Lag **20 years**. This is that lineage's current JavaScript expression, and — like [`playwright.md`](playwright.md) — one of several instruments that can carry it. `project/tools_lineage_full.md`

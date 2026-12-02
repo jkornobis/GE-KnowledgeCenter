@@ -19,7 +19,7 @@ card: none
 
 Audited 2026-09-24 by User Researcher (re-audit; first pass 2026-08-23). Library (dev server + build tool), not MCP-mediated. No auth; runs against a project's own build pipeline.
 
-Re-audit: 57 days — **measured, feature-release cadence** (n=9 intervals between `x.y.0` releases of storybookjs/storybook, GitHub release dates, median 57, read 2026-12-02: 90 · 54 · 57 · 57 · 56 · 56 · 29 · 89 · 64). Patch releases do not invalidate a page and are not counted; the earlier line counted every release (agile-watcher @ acaadb3, 2026-08-30).
+Re-audit: 2 days — measured, release cadence (n=8 intervals, agile-watcher @ acaadb3, 2026-08-30)
 
 **Re-audited 2026-09-24 ahead of the clock**, under the upkeep ratio (`protocols/library-conventions.md`). As the most overdue of seven tied pages, none of which any instance had read in 19 days, it went first. **What moved since 2026-08-23:** the bug count (1,102 → 1,098), Context7's numbers (below), and the release state. **The latest stable is `v10.6.0` (2026-09-02), with none since, while `v11.0.0-alpha.1` shipped 2026-09-19.** Stable releases came 2–7 days apart in July and August, then 13 days, then 22 days and counting. **The next event that can invalidate this page is v11, not the calendar.** Every issue, question and Critical fact below was re-read live on 2026-09-24.
 
