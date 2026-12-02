@@ -22,7 +22,7 @@ sources:
 
 Audited 2026-08-23 by User Researcher. Library (TypeScript runtime schema validation). Not MCP-mediated, no auth.
 
-Re-audit: 3 days — measured, release cadence (n=5 intervals, PROVISIONAL, agile-watcher @ acaadb3, 2026-08-30)
+Re-audit: 121 days — **measured, feature-release cadence** (n=9 intervals between `x.y.0` releases of colinhacks/zod, GitHub release dates, median 121, read 2026-12-02: PROVISIONAL, the intervals range from 12 to 256, 12 · 121 · 119 · 16 · 114 · 256 · 233 · 251 · 163). Patch releases do not invalidate a page and are not counted; the earlier line counted every release (agile-watcher @ acaadb3, 2026-08-30).
 
 **Chair:** Software Engineer — `brain/engineer_references.md` names it Critical: *TypeScript types vanish at runtime, so trust-boundary data needs runtime validation.* Also reaches the Software Architect via the cross-library [Standard Schema](https://standardschema.dev/) spec. No lever in `register.md` covers it; sweep 1's four levers are design- and QA-side.
 **Lineage:** the Software Engineer's row is *version control* (SCCS 1972 → git 2005), which this is not. **Recorded as a mismatch rather than forced:** Zod belongs to a younger seam the lineage table does not have a row for — **the type system reaching runtime**, which only became a discipline once a gradually-typed language shipped types that erase. Not every instrument is the leap of the chair it serves. `project/tools_lineage_full.md`

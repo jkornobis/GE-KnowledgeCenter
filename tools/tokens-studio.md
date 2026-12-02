@@ -18,7 +18,7 @@ sources:
 
 Audited 2026-08-26 by User Researcher. Figma plugin, freemium. Not MCP-mediated; driven inside Figma or via its own sync.
 
-Re-audit: 15 days — measured, release cadence (n=9 intervals, agile-watcher @ acaadb3, 2026-08-30)
+Re-audit: 59 days — **measured, feature-release cadence** (n=9 intervals between `x.y.0` releases of tokens-studio/figma-plugin, GitHub release dates, median 59, read 2026-12-02: 26 · 218 · 112 · 23 · 13 · 15 · 60 · 119 · 59). Patch releases do not invalidate a page and are not counted; the earlier line counted every release (agile-watcher @ acaadb3, 2026-08-30).
 
 **Chair:** Design Engineer — the authoring-and-sync step inside `moves-tokens-between-design-and-code`, the chair's **required** lever (`chair-levers.md`). Also `Serves:` UX Designer, who authors the decisions the tokens carry.
 **Lineage:** shares the Design Engineer's row with [`style-dictionary.md`](style-dictionary.md) — *design tokens*, 2014, lag **15 years**. This is the **authoring** end of that leap; Style Dictionary is the transform end.
