@@ -14,16 +14,33 @@ sources:
     title: "#266"
   - resource: https://stackoverflow.com/questions/79332488/style-dictionary-reference-error-with-nested-namespace-from-figma-tokens-studio
     title: "79332488"
+  - resource: https://github.com/style-dictionary/style-dictionary/releases
+    title: "style-dictionary/style-dictionary, first-party: the address the audit of 2026-12-02 was made against"
+card: none
 ---
 
 # Tool: Style Dictionary
 
-Audited 2026-08-26 by User Researcher. Library (build tool). Not MCP-mediated, no auth.
+Audited 2026-12-02 by User Researcher against https://github.com/style-dictionary/style-dictionary/releases (re-audit, partial: Context7 not re-read; first pass 2026-08-26). Library (build tool). Not MCP-mediated, no auth.
 
-Re-audit: 12 days — measured, release cadence (n=9 intervals, agile-watcher @ acaadb3, 2026-08-30)
+Re-audit: 41 days — **measured, feature-release cadence** (n=9 intervals between `x.y.0` releases of style-dictionary/style-dictionary, GitHub release dates, median 41, read 2026-12-02: 18 · 13 · 104 · 91 · 41 · 19 · 112 · 138 · 22). Patch releases do not invalidate a page and are not counted; the earlier line counted every release (agile-watcher @ acaadb3, 2026-08-30).
 
 **Chair:** Design Engineer — the transform step inside `moves-tokens-between-design-and-code`, **the only lever promoted to a chair requirement** (`chair-levers.md`). Also `Serves:` UX Designer, Software Engineer and Software Architect, who hold pieces of the pipeline without breaking without it.
 **Lineage:** the Design Engineer's leap — **design tokens**, Jina Anne at Salesforce with Theo as the first generator (2014), against an origin of hand-written CSS (1996). Lag **15 years**. **This tool is the leap's direct descendant**, which almost nothing else in this library can say: Theo's successor, doing the same job. `project/tools_lineage_full.md`
+
+## Re-audit 2026-12-02 (partial: Context7 not re-read)
+
+**Partial, and dated as such.** Read live on 2026-12-02: the GitHub API (counts, issue states, releases), npm and the Stack Overflow API. **Not read: Context7**, unavailable in this session, so its figures stay those of the last pass. **Release notes were not read**, only the release list and dates.
+
+| Claim of 2026-08-26 | Now, 2026-12-02 |
+|---|---|
+| 219 open issues, the `bug` label exists and is used | **217 open**, **13** carry `bug` |
+| #119 (default property in a namespace), open since 2018 | Still open, 20 comments, `enhancement` `Core Architecture` `discuss` |
+| #1377 (`light-dark()`) and #266 (font example) open | **Both still open** |
+| 25 Stack Overflow questions, top score 5 | **25**, top score 5 |
+| Release state | Latest stable **`v5.8.0`** (2026-11-03); npm answers 5.8.0 |
+
+**Not re-read:** the claim that the Tokens Studio team joined the project in August 2023 (a register fact), and the Context7 mirror scores.
 
 ## Context7
 
@@ -45,6 +62,8 @@ Useful third entry: `/lukasoppermann/style-dictionary-utils` (102 snippets, 61.5
 - **Software Architect** — it is a **build step**, so it belongs in CI. A token that survives design and dies in the transform is invisible to every design-side check.
 
 ## Known issues — defects and friction, from two records
+
+**Re-read 2026-12-02, see the re-audit section above:** the issue states and the question count below are unchanged; the open count is 217.
 
 ### Defects — the project's tracker, read 2026-08-26 via the GitHub API
 
