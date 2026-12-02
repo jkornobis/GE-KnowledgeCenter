@@ -1,7 +1,7 @@
 ---
 type: Tool
 title: "Tool: OpenTelemetry"
-description: "Traces, metrics and logs over OTLP: why every language SDK outscores the neutral spec, three Collector bugs, and 1,405 questions that are all boundary questions rather than defects"
+description: "Traces, metrics and logs over OTLP: why every language SDK outscores the neutral spec, three Collector bugs of which one has since closed, and 1,407 questions that are all boundary questions rather than defects"
 status: draft
 serves: [Reliability Engineer, Software Architect, Agile Facilitator]
 generated: { by: human:jkornobis, at: 2026-08-25T14:47:07+02:00 }
@@ -12,16 +12,34 @@ sources:
     title: "#14508"
   - resource: https://github.com/open-telemetry/opentelemetry-collector/issues/10780
     title: "#10780"
+  - resource: https://github.com/open-telemetry/opentelemetry-collector/releases
+    title: "open-telemetry/opentelemetry-collector, first-party: the address the audit of 2026-12-02 was made against"
+card: none
 ---
 
 # Tool: OpenTelemetry
 
-Audited 2026-08-23 by User Researcher. Specification + SDKs + a Collector; vendor-neutral, CNCF-graduated. Not MCP-mediated. No auth for the project itself; the backend it exports to is a separate decision.
+Audited 2026-12-02 by User Researcher against https://github.com/open-telemetry/opentelemetry-collector/releases (re-audit, partial: Context7 not re-read; first pass 2026-08-23). Specification + SDKs + a Collector; vendor-neutral, CNCF-graduated. Not MCP-mediated. No auth for the project itself; the backend it exports to is a separate decision.
 
-Re-audit: 90 days — default, not measured (no release has yet invalidated anything on this page)
+Re-audit: 90 days — default, not measured (this pass found one of the three Collector bugs the page lists closed on 2026-11-05, so "no release has yet invalidated anything" was no longer true; the Collector ships a release every 11 to 17 days, so a feature-release clock would be unkeepable)
 
 **Chair:** Reliability Engineer — `brain/reliability_engineer_references.md` names it Critical: *"you can't operate what you can't see"*. No lever in `register.md` covers observability; sweep 1's four levers are all design- and QA-side, which is a fact about that sweep's scope rather than about this chair.
 **Lineage:** the Reliability Engineer's leap — *monitoring as a system*, NetSaint (1999) → Nagios (2002) → Prometheus (2012) → **OpenTelemetry (2019, from the OpenTracing/OpenCensus merger)**, against an origin of tailing logs by hand. Lag **~20 years**. `project/tools_lineage_full.md`
+
+## Re-audit 2026-12-02 (partial: Context7 not re-read)
+
+**Partial, and dated as such.** Read live on 2026-12-02: the GitHub API (counts, issue states, releases), and the Stack Overflow API. **Not read: Context7**, unavailable in this session, so its figures stay those of the last pass. **Release notes were not read**, only the release list and dates., and only the Collector repository was read, not the specification or the language SDKs.
+
+| Claim of 2026-08-23 | Now, 2026-12-02 |
+|---|---|
+| 614 open issues, 149 `bug` (Collector) | **623 open**, **149** `bug` |
+| #10858 (latency in 0.106.1) open | **Still open**, 26 comments |
+| #14508 (HTTP server span name) open | **Still open**, 18 comments |
+| #10780 (internal metrics not disabled) open | **Closed 2026-11-05 as completed**; why it closed was not read |
+| 1,405 Stack Overflow questions, tag `open-telemetry` | **1,407** |
+| Release state | Latest Collector **`v0.166.0`** (2026-11-23); `v0.165.0` on 2026-11-06 and `v0.164.0` on 2026-10-26 |
+
+**One of the page's three Collector bugs has closed.** The page's *Re-audit* basis said no release had invalidated anything; that was true on 2026-08-23 and is not now. **The Collector's own cadence is 11 to 17 days**, which a person cannot keep as a clock; the page keeps the admitted 90-day default and says why.
 
 ## Context7
 
@@ -43,6 +61,8 @@ Re-audit: 90 days — default, not measured (no release has yet invalidated anyt
 - **Software Architect** — the OTel semantic conventions for GenAI are where agent-level observability is being standardised (`brain/agile_auditor_references.md` already cites them for eval signals), so this instrument reaches past runtime into how the orchestra could observe itself.
 
 ## Known issues — defects and friction, from two records
+
+**Superseded 2026-12-02, see the re-audit section above:** #10780 is closed; #10858 and #14508 are still open.
 
 ### Defects — the Collector's tracker, read 2026-08-23 via the GitHub API
 

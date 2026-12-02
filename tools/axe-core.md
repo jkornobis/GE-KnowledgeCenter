@@ -20,16 +20,33 @@ sources:
     title: "79686218"
   - resource: https://stackoverflow.com/questions/79475170/are-axe-core-rules-conform-to-older-rules
     title: "79475170"
+  - resource: https://github.com/dequelabs/axe-core/releases
+    title: "dequelabs/axe-core, first-party: the address the audit of 2026-12-02 was made against"
+card: none
 ---
 
 # Tool: axe-core
 
-Audited 2026-08-23 by User Researcher. Library (embeddable engine), not MCP-mediated. No auth; runs inside whatever test environment hosts it.
+Audited 2026-12-02 by User Researcher against https://github.com/dequelabs/axe-core/releases (re-audit, partial: Context7 not re-read; first pass 2026-08-23). Library (embeddable engine), not MCP-mediated. No auth; runs inside whatever test environment hosts it.
 
-Re-audit: 56 days — measured, release cadence (n=9 intervals, agile-watcher @ acaadb3, 2026-08-30)
+Re-audit: 126 days — **measured, feature-release cadence** (n=9 intervals between `x.y.0` releases of dequelabs/axe-core, GitHub release dates, median 126, read 2026-12-02: PROVISIONAL, the intervals range from 49 to 437, 61 · 65 · 235 · 437 · 126 · 201 · 142 · 126 · 49). Patch releases do not invalidate a page and are not counted; the earlier line counted every release (agile-watcher @ acaadb3, 2026-08-30).
 
 **Chair:** Accessibility Specialist — the lever `audits-accessibility-mechanically`, `Serves:` only. Chair Review 2026-08-05 refused promotion (ADR-218): the published ~30–40% automated-coverage ceiling means this instrument **scopes** manual work rather than being something the seat breaks without. QA Engineer and Design Engineer also `Serves:`.
 **Lineage:** the Accessibility Specialist's leap — *automated conformance*, Bobby (1996) → axe-core in CI (~2015), against an origin of manual review with Lynx as proxy (1992). Lag **16 years**. `project/tools_lineage_full.md`
+
+## Re-audit 2026-12-02 (partial: Context7 not re-read)
+
+**Partial, and dated as such.** Read live on 2026-12-02: the GitHub API (counts, issue states, releases), npm and the Stack Overflow API. **Not read: Context7**, unavailable in this session, so its figures stay those of the last pass. **Release notes were not read**, only the release list and dates.
+
+| Claim of 2026-08-23 | Now, 2026-12-02 |
+|---|---|
+| #5028 (shadow DOM list false positive) open, `info needed` | **Still open**, 1 comment |
+| #4350 (`target-size`, translucent target) closed | **Still closed**, as completed (2026-07-21) |
+| #4791 (EPIC, customer-reported false positives) open | **Still open**, 0 comments |
+| The `axe-core` tag holds four questions, highest score 1 | **Four**, highest score 1 |
+| Release state | Latest stable **`v4.14.1`** (2026-11-16); latest feature release `v4.14.0` (2026-10-05); npm answers 4.14.1 |
+
+**The clock changes a lot.** The earlier 56 days counted patch releases; feature releases are 126 days apart at the median, with a spread from 49 to 437, so the line is marked PROVISIONAL. **The `bug` label does not exist on this tracker:** `label:bug` returns 0, which measures the labelling and not the defects, as the Playwright page records for its own tracker.
 
 ## Context7
 
@@ -49,6 +66,8 @@ Adjacent, if the host is Cypress: `/component-driven/cypress-axe` — 59 snippet
 - **QA Engineer** — embeddable in any test run, and the engine underneath most of the field, so a finding here transfers to Playwright, Cypress, Storybook's a11y addon and Lighthouse alike.
 
 ## Known issues — what breaks, from the record rather than the vendor
+
+**Re-read 2026-12-02, see the re-audit section above:** the three sampled issues are in the states below; the tag still holds four questions.
 
 **Two sources, and they hold different classes of problem.** The tracker holds **defects** — the rule is wrong. Stack Overflow holds **friction** — the rule is right and the reader cannot tell. A page that reads only one of them misses half of what breaks a chair's day.
 

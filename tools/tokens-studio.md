@@ -12,16 +12,34 @@ sources:
     title: "#2921"
   - resource: https://github.com/tokens-studio/figma-plugin/issues/3615
     title: "#3615"
+  - resource: https://github.com/tokens-studio/figma-plugin/releases
+    title: "tokens-studio/figma-plugin, first-party: the address the audit of 2026-12-02 was made against"
+card: none
 ---
 
 # Tool: Tokens Studio
 
-Audited 2026-08-26 by User Researcher. Figma plugin, freemium. Not MCP-mediated; driven inside Figma or via its own sync.
+Audited 2026-12-02 by User Researcher against https://github.com/tokens-studio/figma-plugin/releases (re-audit, partial: Context7 not re-read; first pass 2026-08-26). Figma plugin, freemium. Not MCP-mediated; driven inside Figma or via its own sync.
 
-Re-audit: 15 days — measured, release cadence (n=9 intervals, agile-watcher @ acaadb3, 2026-08-30)
+Re-audit: 59 days — **measured, feature-release cadence** (n=9 intervals between `x.y.0` releases of tokens-studio/figma-plugin, GitHub release dates, median 59, read 2026-12-02: 26 · 218 · 112 · 23 · 13 · 15 · 60 · 119 · 59). Patch releases do not invalidate a page and are not counted; the earlier line counted every release (agile-watcher @ acaadb3, 2026-08-30).
 
 **Chair:** Design Engineer — the authoring-and-sync step inside `moves-tokens-between-design-and-code`, the chair's **required** lever (`chair-levers.md`). Also `Serves:` UX Designer, who authors the decisions the tokens carry.
 **Lineage:** shares the Design Engineer's row with [`style-dictionary.md`](style-dictionary.md) — *design tokens*, 2014, lag **15 years**. This is the **authoring** end of that leap; Style Dictionary is the transform end.
+
+## Re-audit 2026-12-02 (partial: Context7 not re-read)
+
+**Partial, and dated as such.** Read live on 2026-12-02: the GitHub API (counts, issue states, releases), and the Stack Overflow API. **Not read: Context7**, unavailable in this session, so its figures stay those of the last pass. **Release notes were not read**, only the release list and dates.
+
+| Claim of 2026-08-26 | Now, 2026-12-02 |
+|---|---|
+| 248 open issues, the `bug` label exists and is used | **245 open**, **106** carry `bug` |
+| #3682 (export loses resolution, "Reference only" set) open | **Still open**, 0 comments |
+| #2921 (duplicating a token across sets) open | **Still open**, 3 comments |
+| #3615 (group-level `$description`) open | **Still open**, 0 comments |
+| The `tokens-studio` tag holds 0 questions | **Still no such tag**, and no `figma-tokens` tag either |
+| Release state | Latest **`2.13.5`** (2026-11-30) |
+
+**Not re-read:** that the plugin's cadence rides Figma's, and the `sd-transforms` and mirror Context7 scores.
 
 ## Context7
 
@@ -43,6 +61,8 @@ Also present and worth avoiding: `/websites/tokens_studio` at **41**, and `/toke
 - **UX Designer** — token *sets* and *themes* are the unit of composition here, and they are the thing Figma Variables models differently. The namespace friction below lives exactly there.
 
 ## Known issues — defects and friction, from two records
+
+**Re-read 2026-12-02, see the re-audit section above:** the three issues are all still open and the open count is 245.
 
 ### Defects — the project's tracker, read 2026-08-26 via the GitHub API
 

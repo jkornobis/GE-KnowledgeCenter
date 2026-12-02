@@ -1,7 +1,7 @@
 ---
 type: Tool
 title: "Tool: Zod"
-description: "Runtime validation at the trust boundary: 58 open issues and a genuine zero open bugs, unknown keys passing by default, and the largest Stack Overflow view counts in this library"
+description: "Runtime validation at the trust boundary: 119 open issues on 2026-12-02 (58 on 2026-08-23) and a genuine zero open bugs, unknown keys passing by default, and the largest Stack Overflow view counts in this library"
 status: draft
 serves: [Software Engineer, Software Architect, QA Engineer]
 generated: { by: human:jkornobis, at: 2026-08-25T14:47:07+02:00 }
@@ -16,16 +16,35 @@ sources:
     title: "#2893"
   - resource: https://github.com/colinhacks/zod/issues/2062
     title: "#2062"
+  - resource: https://github.com/colinhacks/zod/releases
+    title: "colinhacks/zod, first-party: the address the audit of 2026-12-02 was made against"
+card: none
 ---
 
 # Tool: Zod
 
-Audited 2026-08-23 by User Researcher. Library (TypeScript runtime schema validation). Not MCP-mediated, no auth.
+Audited 2026-12-02 by User Researcher against https://github.com/colinhacks/zod/releases (re-audit, partial: Context7 not re-read; first pass 2026-08-23). Library (TypeScript runtime schema validation). Not MCP-mediated, no auth.
 
-Re-audit: 3 days — measured, release cadence (n=5 intervals, PROVISIONAL, agile-watcher @ acaadb3, 2026-08-30)
+Re-audit: 121 days — **measured, feature-release cadence** (n=9 intervals between `x.y.0` releases of colinhacks/zod, GitHub release dates, median 121, read 2026-12-02: PROVISIONAL, the intervals range from 12 to 256, 12 · 121 · 119 · 16 · 114 · 256 · 233 · 251 · 163). Patch releases do not invalidate a page and are not counted; the earlier line counted every release (agile-watcher @ acaadb3, 2026-08-30).
 
 **Chair:** Software Engineer — `brain/engineer_references.md` names it Critical: *TypeScript types vanish at runtime, so trust-boundary data needs runtime validation.* Also reaches the Software Architect via the cross-library [Standard Schema](https://standardschema.dev/) spec. No lever in `register.md` covers it; sweep 1's four levers are design- and QA-side.
 **Lineage:** the Software Engineer's row is *version control* (SCCS 1972 → git 2005), which this is not. **Recorded as a mismatch rather than forced:** Zod belongs to a younger seam the lineage table does not have a row for — **the type system reaching runtime**, which only became a discipline once a gradually-typed language shipped types that erase. Not every instrument is the leap of the chair it serves. `project/tools_lineage_full.md`
+
+## Re-audit 2026-12-02 (partial: Context7 not re-read)
+
+**Partial, and dated as such.** Read live on 2026-12-02: the GitHub API (counts, issue states, releases), npm and the Stack Overflow API. **Not read: Context7**, unavailable in this session, so its figures stay those of the last pass. **Release notes were not read**, only the release list and dates.
+
+| Claim of 2026-08-23 | Now, 2026-12-02 |
+|---|---|
+| 58 open issues, `label:bug` returns 0 | **119 open**, `label:bug` still **0** |
+| #1403, *stop parsing on the first error*, open, `stale` | **Closed 2026-09-01 as not planned** |
+| #3884 (`abortEarly`, 42 👍) open | Still open, 42 👍 |
+| #2893 (all fields nullable, 63 👍) open | Still open, **65 👍** |
+| #2062 (strict by default) open | Still open |
+| 708 Stack Overflow questions, one top-six view profile | 710, **the same set of view counts** |
+| Versions `v3.24.2`, `v4.0.1` (Context7) | Latest stable **`v4.6.7`** (2026-10-12); `npm view zod version` answers 4.6.7 |
+
+**The open count more than doubled, from 58 to 119, and nothing read here explains it.** One query answers both numbers; the page's own reading of the tracker (a genuine zero of bugs, an enhancement-led queue) is not re-derived from the 119.
 
 ## Context7
 
@@ -46,6 +65,8 @@ Re-audit: 3 days — measured, release cadence (n=5 intervals, PROVISIONAL, agil
 - **Software Architect** — [Standard Schema](https://standardschema.dev/) makes the validator swappable across libraries, so this is a `Posture: implements` choice rather than a lock-in.
 
 ## Known issues — defects and friction, from two records
+
+**Superseded 2026-12-02, see the re-audit section above:** #1403 is closed (not planned) and the open count is 119. The other three issues are as described.
 
 ### Defects — the project's tracker, read 2026-08-23 via the GitHub API
 
