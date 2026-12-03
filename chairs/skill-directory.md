@@ -1,7 +1,7 @@
 ---
 type: Chair Reference
 title: "The skill directory — per chair, the skill agents worth knowing, with address, version, the Composer's tier and the jam result, five visited and fourteen unvisited"
-description: "The directory at the door of the building: nineteen skill agents across all twelve chairs, each with its address, a pinned version, the tier the Composer gave on 2026-11-20, a caution where the skill runs code, and a jam result — six visited between 2026-11-29 and 2026-12-02 and scored blind by him on his two scores (three preferred over GE alone, all three ruled worth jamming with, three not needed where the family has a method), thirteen unvisited whatever their reputation; with the rule the five visits support, that a visitor helps where the family has no clear method to act and to expose results, and the packaging rule that the existing world goes first — one run each, one scorer, one model family; no skill was installed outside the Workshop's box"
+description: "The directory at the door of the building: nineteen skill agents across all twelve chairs, each with its address, a pinned version, the tier the Composer gave on 2026-11-20, a caution where the skill runs code, and a jam result — six visited between 2026-11-29 and 2026-12-02 and scored blind by him on his two scores (three preferred over GE alone, all three ruled worth jamming with, three not needed where the family has a method), thirteen unvisited whatever their reputation; with the rule the five visits support, that a visitor helps where the family has no clear method to act and to expose results, and the packaging rule that the existing world goes first — one run each, one scorer, one model family; no skill was installed outside the Workshop's box; each row's form (instructions only, bundles scripts, or tool-backed plugin), since a visit in the read-only box can measure only the instructions"
 status: draft
 card: none
 serves_all: true
@@ -15,7 +15,7 @@ sources:
 
 # The skill directory
 
-Audited 2026-12-03 by Agile Auditor against https://github.com/anthropics/skills (the addresses only: all nineteen rows were read through the GitHub API on the same day and every one resolves; the tiers, cautions and the other claims on this page were not re-read, and the unvisited rows' versions are still the heads of 2026-11-29).
+Audited 2026-12-03 by Agile Auditor against https://github.com/anthropics/skills (the addresses and the forms: all nineteen rows were read through the GitHub API on the same day, every address resolves and each folder was listed for its form; the tiers, cautions and the other claims on this page were not re-read, and the unvisited rows' versions are still the heads of 2026-11-29).
 
 Re-audit: 90 days — default, not measured (a repository's head moves faster than this page, and the visit pins the version that counts).
 
@@ -29,6 +29,7 @@ in after the Composer has scored it.
 - **Address** is where the skill lives. **Version** is the repository's head commit on **2026-11-29**, read through the GitHub
   API, or, for a visited row, the commit **pinned by the visit**. **Neither is the commit read on 2026-11-20**: the audit of that
   day recorded no commit, so a visit pins the version and the cell is replaced then.
+- **Form** says what the folder is, read through the GitHub API on 2026-12-03. **Instructions only:** a `SKILL.md` and reference files, no `scripts/` directory. **Bundles scripts:** the skill ships code. **Tool-backed plugin:** a repository of skills whose value is a program that must run (a browser, a scanner, an installer). **A visit in the read-only box measures the instructions and never the code**, so only the first form can be visited as it stands.
 - **Tier** is the Composer's, given one row at a time on 2026-11-20 (`chairs/skills-candidates.md`); an instance records it and
   never assigns it.
 - **Caution** is what the 2026-11-20 audit saw where a skill runs code or reaches out. It is a reading of one file, not a clean
@@ -40,27 +41,27 @@ in after the Composer has scored it.
 
 ## The directory
 
-| Chair | Skill | Address | Version | Tier | Caution | Family had its own method | Jam result |
-|---|---|---|---|---|---|---|---|
-| UX Designer | `frontend-design` | anthropics/skills, `skills/frontend-design` | `e4bb5d960d87` (pinned by the visit) | Critical |  | No: no method for visual design | **Worth jamming with, for visual design.** Visited 2026-11-29: preferred over GE alone on a page task (the status page). With the skill 1 and 1; alone 1 and 0; $0.022 against $0.015 |
-| Design Engineer | `web-artifacts-builder` | anthropics/skills, `skills/web-artifacts-builder` | `e4bb5d960d` | Emerging |  | not assessed | unvisited |
-| QA Engineer | `webapp-testing` | anthropics/skills, `skills/webapp-testing` | `e4bb5d960d` | Critical |  | not assessed | unvisited |
-| QA Engineer | `playwright-skill` | lackeyjb/playwright-skill | `dd47a6a023` | Critical |  | not assessed | unvisited |
-| Software Engineer | `superpowers` | obra/superpowers | `22f0b463e7` | Important |  | not assessed | unvisited |
-| Software Engineer | Trail of Bits security skills | trailofbits/skills | `149d7b21f4` | Important |  | not assessed | unvisited |
-| Software Architect | `mcp-builder` | anthropics/skills, `skills/mcp-builder` | `e4bb5d960d` | Important |  | not assessed | unvisited |
-| Software Architect | `adr-skill` | skillrecordings/adr-skill, `skills/adr-skill` | `2fc2269f83` | Critical | Three Node scripts, not read; no license visible; installs through npm | not assessed | unvisited |
-| Software Architect | `architecture-decision-records` | wshobson/agents, `plugins/documentation-generation/skills/architecture-decision-records` | `c96b5f6552db` (pinned by the visit) | Important |  | Yes: the decision log's house format | **Visited, not needed where the family has a method.** 2026-11-30: worse than GE alone on rewriting ADR-412 in the log's format; predicted before the run, and confirmed. With the skill 1 and 0; alone 1 and 1; $0.008 against $0.006 |
-| Software Architect | `documentation-and-adrs` | addyosmani/agent-skills, `skills/documentation-and-adrs` | `e997ac5b9a` | Important |  | not assessed | unvisited |
-| Content Designer | `internal-comms` | anthropics/skills, `skills/internal-comms` | `e4bb5d960d87` (pinned by the visit) | Emerging |  | Yes: his rules for what reaches him | **Visited, not needed where the family has a method.** 2026-11-29: worse than GE alone on a message to him (the close-out of GE-Workshop#388). With the skill 1 and 0; alone 1 and 1; $0.010 against $0.009 |
-| Content Designer | `brand-guidelines` | anthropics/skills, `skills/brand-guidelines` | `e4bb5d960d` | Critical |  | not assessed | unvisited |
-| Agile Auditor, Agile Facilitator | `skill-creator` | anthropics/skills, `skills/skill-creator` | `e4bb5d960d` | Important |  | not assessed | unvisited |
-| Product Owner, Software Architect | `get-shit-done` | gsd-build/get-shit-done | `bdcaab2c75` | Critical |  | not assessed | unvisited |
-| Accessibility Specialist | `accessibility-review` | anthropics/knowledge-work-plugins, `design/skills/accessibility-review` | `5e504ae11498` (pinned by the visit) | Critical |  | Yes: its rules for audits for him | **Visited, not needed where the family has a method.** 2026-11-30: worse than GE alone on an audit of his status page. With the skill 1 and 0; alone 1 and 1; $0.017 against $0.006 |
-| Accessibility Specialist | `a11y-audit` | alirezarezvani/claude-skills, `engineering-team/a11y-audit/skills/a11y-audit` | `d3cc4c6202` | Critical | Bundles Python scripts, not read; its fix option edits project source files | not assessed | unvisited |
-| Accessibility Specialist | AccessLint skills | AccessLint/skills | `d460dabd4d` | Important | Runs unpinned npm packages, can launch Chrome and attach to a signed-in session, optional hosted service that stores findings | not assessed | unvisited |
-| Reliability Engineer | `postmortem-writing` | wshobson/agents, `plugins/incident-response/skills/postmortem-writing` | `c96b5f6552db` (pinned by the visit) | Important |  | No: no postmortem page in the Library | Visited 2026-12-02: **preferred over GE alone** on a postmortem of an incident of that day (GE-Workshop#428); predicted before the run and held. With the skill 1 and 1, his why *"Clear table of actions"*; alone 1 and 0; $0.0131 against $0.0095. **An independent reader found the preferred draft the less accurate: 2 errors and 3 unsupported claims, against 1 and 1.** **Worth jamming with, for postmortem structure** (Composer, 2026-12-03, GE-KnowledgeCenter#303), with the independent fact read kept beside every use |
-| User Researcher | `user-interview-synthesis` | mohitagw15856/pm-claude-skills, `skills/user-interview-synthesis` | `90ec080d4e` (pinned by the visit) | Emerging |  | No: no method for synthesising what a user says | **Worth jamming with, for research synthesis.** Visited twice. First run 2026-11-30: family alone preferred, against the prediction, because the drafters were handed his words and not the existing world. **Rerun 2026-12-01 with the existing world packed first: preferred over GE alone** on research synthesis, 1 and 1 against 1 and 0 |
+| Chair | Skill | Address | Form | Version | Tier | Caution | Family had its own method | Jam result |
+|---|---|---|---|---|---|---|---|---|
+| UX Designer | `frontend-design` | anthropics/skills, `skills/frontend-design` | instructions only | `e4bb5d960d87` (pinned by the visit) | Critical |  | No: no method for visual design | **Worth jamming with, for visual design.** Visited 2026-11-29: preferred over GE alone on a page task (the status page). With the skill 1 and 1; alone 1 and 0; $0.022 against $0.015 |
+| Design Engineer | `web-artifacts-builder` | anthropics/skills, `skills/web-artifacts-builder` | bundles scripts | `e4bb5d960d` | Emerging |  | not assessed | unvisited |
+| QA Engineer | `webapp-testing` | anthropics/skills, `skills/webapp-testing` | bundles scripts | `e4bb5d960d` | Critical |  | not assessed | unvisited |
+| QA Engineer | `playwright-skill` | lackeyjb/playwright-skill | tool-backed plugin | `dd47a6a023` | Critical |  | not assessed | unvisited |
+| Software Engineer | `superpowers` | obra/superpowers | tool-backed plugin | `22f0b463e7` | Important |  | not assessed | unvisited |
+| Software Engineer | Trail of Bits security skills | trailofbits/skills | tool-backed plugin | `149d7b21f4` | Important |  | not assessed | unvisited |
+| Software Architect | `mcp-builder` | anthropics/skills, `skills/mcp-builder` | bundles scripts | `e4bb5d960d` | Important |  | not assessed | unvisited |
+| Software Architect | `adr-skill` | skillrecordings/adr-skill, `skills/adr-skill` | bundles scripts | `2fc2269f83` | Critical | Three Node scripts, not read; no license visible; installs through npm | not assessed | unvisited |
+| Software Architect | `architecture-decision-records` | wshobson/agents, `plugins/documentation-generation/skills/architecture-decision-records` | instructions only | `c96b5f6552db` (pinned by the visit) | Important |  | Yes: the decision log's house format | **Visited, not needed where the family has a method.** 2026-11-30: worse than GE alone on rewriting ADR-412 in the log's format; predicted before the run, and confirmed. With the skill 1 and 0; alone 1 and 1; $0.008 against $0.006 |
+| Software Architect | `documentation-and-adrs` | addyosmani/agent-skills, `skills/documentation-and-adrs` | instructions only | `e997ac5b9a` | Important |  | not assessed | unvisited |
+| Content Designer | `internal-comms` | anthropics/skills, `skills/internal-comms` | instructions only | `e4bb5d960d87` (pinned by the visit) | Emerging |  | Yes: his rules for what reaches him | **Visited, not needed where the family has a method.** 2026-11-29: worse than GE alone on a message to him (the close-out of GE-Workshop#388). With the skill 1 and 0; alone 1 and 1; $0.010 against $0.009 |
+| Content Designer | `brand-guidelines` | anthropics/skills, `skills/brand-guidelines` | instructions only | `e4bb5d960d` | Critical |  | not assessed | unvisited |
+| Agile Auditor, Agile Facilitator | `skill-creator` | anthropics/skills, `skills/skill-creator` | bundles scripts | `e4bb5d960d` | Important |  | not assessed | unvisited |
+| Product Owner, Software Architect | `get-shit-done` | gsd-build/get-shit-done | tool-backed plugin | `bdcaab2c75` | Critical |  | not assessed | unvisited |
+| Accessibility Specialist | `accessibility-review` | anthropics/knowledge-work-plugins, `design/skills/accessibility-review` | instructions only | `5e504ae11498` (pinned by the visit) | Critical |  | Yes: its rules for audits for him | **Visited, not needed where the family has a method.** 2026-11-30: worse than GE alone on an audit of his status page. With the skill 1 and 0; alone 1 and 1; $0.017 against $0.006 |
+| Accessibility Specialist | `a11y-audit` | alirezarezvani/claude-skills, `engineering-team/a11y-audit/skills/a11y-audit` | bundles scripts | `d3cc4c6202` | Critical | Bundles Python scripts, not read; its fix option edits project source files | not assessed | unvisited |
+| Accessibility Specialist | AccessLint skills | AccessLint/skills | tool-backed plugin | `d460dabd4d` | Important | Runs unpinned npm packages, can launch Chrome and attach to a signed-in session, optional hosted service that stores findings | not assessed | unvisited |
+| Reliability Engineer | `postmortem-writing` | wshobson/agents, `plugins/incident-response/skills/postmortem-writing` | instructions only | `c96b5f6552db` (pinned by the visit) | Important |  | No: no postmortem page in the Library | Visited 2026-12-02: **preferred over GE alone** on a postmortem of an incident of that day (GE-Workshop#428); predicted before the run and held. With the skill 1 and 1, his why *"Clear table of actions"*; alone 1 and 0; $0.0131 against $0.0095. **An independent reader found the preferred draft the less accurate: 2 errors and 3 unsupported claims, against 1 and 1.** **Worth jamming with, for postmortem structure** (Composer, 2026-12-03, GE-KnowledgeCenter#303), with the independent fact read kept beside every use |
+| User Researcher | `user-interview-synthesis` | mohitagw15856/pm-claude-skills, `skills/user-interview-synthesis` | instructions only | `90ec080d4e` (pinned by the visit) | Emerging |  | No: no method for synthesising what a user says | **Worth jamming with, for research synthesis.** Visited twice. First run 2026-11-30: family alone preferred, against the prediction, because the drafters were handed his words and not the existing world. **Rerun 2026-12-01 with the existing world packed first: preferred over GE alone** on research synthesis, 1 and 1 against 1 and 0 |
 
 **All twelve chairs have at least one row**; the Agile Facilitator and the Agile Auditor share one, and several skills
 serve two chairs. **Nineteen rows: six visited, thirteen unvisited.** The tiers say how much the Composer wants a chair to know a skill, not
@@ -88,6 +89,10 @@ an explanatory mode loses to a family that does not, even when its method is bet
 
 **What the six cannot say.** One run each, one scorer, one task per skill, and every agent is the same model family, so agreement between drafts is not corroboration. **Six is a pattern and not a rate**, and a *visited* row is a finding about one task, not a
 rating of the skill.
+
+## Form, and what a visit can measure
+
+**All six visits were of instructions-only skills**, which the listing of 2026-12-03 confirms: none of the six folders has a `scripts/` directory. **Eight of the nineteen rows are of that form, six bundle scripts and five are tool-backed plugins**, so for eleven rows a visit would measure only their words. A result on a row therefore says how the instructions read to a model, never what the skill's code does, and **a skill whose value is its code (`a11y-audit`, `webapp-testing`) cannot be judged by the read-only box at all.** Visiting those needs a box that can run code, which is a decision of the Workshop and the tower (`GE-Workshop#440` names one case).
 
 ## How a row changes
 

@@ -1,7 +1,7 @@
 ---
 type: Method
 title: "When to call a visitor — his rule, how it was tested five times, the packaging rule that the existing world goes first, how results reach him, and what a jam ends in (Agile Facilitator, User Researcher, Product Owner)"
-description: "The method for deciding when a GE Field family should invite an outside skill agent to jam: the Composer's rule that a family gains from a visitor where it has no clear, established method to act on the work and to expose results, tested across six visits of which three were predicted before their runs and one failed first and held on a rerun; the standing ruling that a visitor's accuracy is never trusted and every visit keeps an independent fact read; the packaging rule that every jam opens with the existing world; his correction that results reach him terse and executive with issue numbers; the steps of a visit; and what a jam ends in, a directory entry or sharing back to the author — one scorer, one model family, five visits, a pattern and not a rate"
+description: "The method for deciding when a GE Field family should invite an outside skill agent to jam: the Composer's rule that a family gains from a visitor where it has no clear, established method to act on the work and to expose results, tested across six visits of which three were predicted before their runs and one failed first and held on a rerun; the standing ruling that a visitor's accuracy is never trusted and every visit keeps an independent fact read; the packaging rule that every jam opens with the existing world; his correction that results reach him terse and executive with issue numbers; the steps of a visit; and what a jam ends in, a directory entry or sharing back to the author — one scorer, one model family, five visits, a pattern and not a rate; and what a visitor is under the open skill format, a standard by adoption whose shape is portable and whose behaviour is not, so that a visit in the read-only box measures only the instructions"
 status: draft
 card: none
 serves: [Agile Facilitator, User Researcher, Product Owner, Agile Auditor, Software Architect]
@@ -64,6 +64,18 @@ before the task. A visit run without it measures the package and not the visitor
 
 **The sixth visit is the reason.** The visitor won on both of his scores and his preference (*"Clear table of actions"*), and the independent reader found its draft **less accurate** than the family's: 2 errors and 3 unsupported claims against 1 and 1, among them a statement that no alert fired, which the record did not say. The visitor improved how the result is **exposed** more than how it is **established**, which is the *expose* half of his rule and no more.
 
+## What a visitor is, and what the standard guarantees
+
+**A visitor so far has been a skill in the Agent Skills sense**: a folder with a `SKILL.md`, bound read-only into the box. Read on 2026-12-03 (agentskills.io, through a fetch agent): the format is *"a lightweight, open format"* that Anthropic originated and released, and the pages say the same skill works in Claude Code, OpenAI Codex and VS Code with Copilot; the repositories visited show plugin manifests for several clients side by side. **In the Composer's reading it is a standard by mass adoption, not by a body**, and the pages bear that out: no governance body is named, and the client list did not load. **So the shape is portable and the behaviour is not**: the standard states no version, no sandbox or trust rule, no normative path where clients look (VS Code reads `.agents/skills`, Playwright's installer writes `.claude/skills` by default), and marks `allowed-tools` experimental and variable.
+
+**Three consequences the visit logic did not state:**
+
+1. **A visit measures the instructions only.** All six visits were of folders with no `scripts/` directory (`chairs/skill-directory.md`, column *Form*). **A skill whose value is its code cannot be judged in the read-only box**, and eleven of the nineteen directory rows are of that kind.
+2. **A visitor is not always a skill.** Playwright offers an MCP server, a CLI with skills, agent definitions and WebMCP, and the standard covers only the skills; the skill form there is a manual for a program the box cannot run (`GE-Workshop#440`).
+3. **The pin is the estate's convention.** The standard gives no version, so a visit pins the commit and the hash of the files, and says so.
+
+**Model-agnostic, as GE is built:** a folder of Markdown fits a role filled by any model, and how well a given model follows it is what each visit measures for the role it filled, not for the vendor's product.
+
 ## How results reach him
 
 **Terse and executive, with issue numbers as the handles, and not an account of the process** (Composer, 2026-11-30). A visitor
@@ -75,7 +87,7 @@ and this directory's entries, are written for the reader who acts.
 
 1. **Ask the rule first.** Does the family have an established method to act on this work, and one to expose its results? If both
    exist, the answer is not a visit; *visited, not needed where the family has a method* is a known outcome and costs nothing.
-2. **Pick a visitor from the directory** (`chairs/skill-directory.md`). The tiers are his; *unvisited* is not a mark against it.
+2. **Pick a visitor from the directory** (`chairs/skill-directory.md`) **and read its form.** The tiers are his; *unvisited* is not a mark against it. **Only an instructions-only skill can be visited in the read-only box as it stands**; any other form says what the visit would and would not measure first.
 3. **Write the prediction before the run**, on the tracker, with what would weaken the rule if it were wrong.
 4. **Package the existing world first**, then the task; pin the task, the Library commit and the visitor's files by hash.
 5. **Run it as an A/B** inside the box, blind to him, scored on his two scores; record the model and the cost of each run, and **have an independent reader check each draft's facts against the record** before the verdict is written.
