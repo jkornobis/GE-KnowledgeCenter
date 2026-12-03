@@ -1,7 +1,7 @@
 ---
 type: Tool
 title: "Tool: Playwright"
-description: "Cross-browser E2E on one API: what it verifies, 40 open issues on 2026-12-02 after a closing sweep (141 on 2026-08-23) and no bug label, and 3,501 Stack Overflow questions topped by something the API deliberately does not offer"
+description: "Cross-browser E2E on one API: what it verifies, 40 open issues on 2026-12-02 after a closing sweep (141 on 2026-08-23) and no bug label, and 3,501 Stack Overflow questions topped by something the API deliberately does not offer; and since October 2025 the agent layer the page did not cover: Agents, a CLI with skills and WebMCP, read from the vendor's pages and not run"
 status: draft
 serves: [QA Engineer, Accessibility Specialist, Design Engineer, UX Designer, Reliability Engineer]
 generated: { by: human:jkornobis, at: 2026-08-23T00:26:29+02:00 }
@@ -18,6 +18,12 @@ sources:
     title: "#2497"
   - resource: https://github.com/microsoft/playwright/releases
     title: "Releases of microsoft/playwright, first-party: the address the audit of 2026-12-02 was made against"
+  - resource: https://playwright.dev/docs/getting-started-mcp
+    title: "Playwright MCP, first-party documentation, read 2026-12-03 through a fetch agent; the page shows no date or version"
+  - resource: https://playwright.dev/docs/test-agents
+    title: "Playwright Test Agents, first-party documentation, read 2026-12-03 through a fetch agent; no date or version"
+  - resource: https://github.com/microsoft/playwright-cli
+    title: "Playwright CLI with skills, first-party repository, read 2026-12-03; the first 39,948 of 53,549 characters verbatim, the rest through a model-written summary"
 card: none
 ---
 
@@ -48,6 +54,24 @@ Re-audit: 40 days — **measured, feature-release cadence** (n=9 intervals betwe
 **Why the issues closed, from the closing comments.** On 2026-10-31 the project closed **all `P3-collecting-feedback` issues and retired the label** (its #43813, not read), and said this "doesn't mean the request is wrong" and to open a new issue against the latest version. **So "a polite standing no" is now a closed, not-planned issue.** That explains the five issues followed here; **whether it explains the fall from 141 to 40 open is not shown**, since the drop is larger than the five.
 
 **The two Limits below are claims about the product, not re-read in its documentation.** Closing the issues that asked for real devices and zoom is not a change of capability.
+
+## The agent layer, read 2026-12-03 (not run)
+
+**The page of 2026-08-23 and its re-audit of 2026-12-02 treated Playwright as a library and a separate MCP connector. The vendor has shipped three agent surfaces since October 2025**, and this section reads them from the first-party pages. **Read, not run: nothing was installed, and none of the three documentation pages shows a date or a Playwright version.**
+
+| Surface | Shipped | What the vendor says it is | What it asks of the client |
+|---|---|---|---|
+| **Playwright MCP** | before this page | An MCP server giving a model the page as *"structured accessibility snapshots"*, *"not pixels"*; screenshots are one tool among many; browsers `chrome`, `firefox`, `webkit`, `msedge` | Node.js 20 or newer; `npx @playwright/mcp@latest`; headed by default |
+| **Playwright Agents** | 1.56, 2025-10-06 | Three agent definitions: a **planner** that explores the app and writes a Markdown test plan, a **generator** that turns the plan into test files, a **healer** that runs the suite and repairs failing tests, or skips one if it believes the functionality is broken | `npx playwright init-agents --loop=` for VS Code, Claude Code, Codex or OpenCode; a seed test; **definitions regenerated whenever Playwright is updated** |
+| **Playwright CLI with skills** | 1.58, 2026-01-23 | A CLI that coding agents use through skills, because *"CLI invocations are more token-efficient"* and avoid *"verbose accessibility trees"* in the model's context; MCP *"remains relevant"* for persistent state and rich introspection | `npm install -g @playwright/cli@latest`; `playwright-cli install --skills` writes into `.claude/skills` by default |
+
+**WebMCP**, from 1.64 (2026-10-07), is a fourth thing: pages can register tools through an experimental browser API, and Playwright MCP offers them as `webmcp_<tool>`. **The documentation calls them untrusted input**, which is this estate's own rule for ingested content (invariant 6). **`browser_run_code_unsafe` is, in the vendor's words, RCE-equivalent**, to be enabled only for trusted MCP clients.
+
+**What this does to the page.** The line *the MCP variant feeds accessibility-tree snapshots rather than screenshots* is **still what the vendor's MCP page says**. But the accessibility tree is the MCP's way and the CLI is the vendor's stated preference for coding agents, so the page's lineage claim covers one of the three surfaces. **Nothing was tested**: whether the CLI gives an agent the same material in a smaller form is the vendor's claim.
+
+**What this does to the Library.** The directory lists `lackeyjb/playwright-skill` as Critical for the QA Engineer (`chairs/skill-directory.md`), with a last commit of 2026-08-14. **The vendor's own skills, from January, were never compared with it**, and neither has been visited. Whether a visit is wanted is the Composer's.
+
+**Not read:** the skills' own content (the CLI repository's README was truncated and its skill description came through a model-written summary), the release notes of 1.59 to 1.62 beyond their headings, and Context7.
 
 ## Context7
 
