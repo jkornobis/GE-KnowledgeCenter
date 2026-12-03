@@ -1,7 +1,7 @@
 ---
 type: Chair Reference
 title: "The skill directory — per chair, the skill agents worth knowing, with address, version, the Composer's tier and the jam result, five visited and fourteen unvisited"
-description: "The directory at the door of the building: nineteen skill agents across all twelve chairs, each with its address, a pinned version, the tier the Composer gave on 2026-11-20, a caution where the skill runs code, and a jam result — five visited between 2026-11-29 and 2026-12-01 and scored blind by him on his two scores (two preferred over GE alone and ruled worth jamming with, three not needed where the family has a method), fourteen unvisited whatever their reputation; with the rule the five visits support, that a visitor helps where the family has no clear method to act and to expose results, and the packaging rule that the existing world goes first — one run each, one scorer, one model family; no skill was installed outside the Workshop's box"
+description: "The directory at the door of the building: nineteen skill agents across all twelve chairs, each with its address, a pinned version, the tier the Composer gave on 2026-11-20, a caution where the skill runs code, and a jam result — six visited between 2026-11-29 and 2026-12-02 and scored blind by him on his two scores (three preferred over GE alone, two of them ruled worth jamming with and one awaiting his verdict, three not needed where the family has a method), thirteen unvisited whatever their reputation; with the rule the five visits support, that a visitor helps where the family has no clear method to act and to expose results, and the packaging rule that the existing world goes first — one run each, one scorer, one model family; no skill was installed outside the Workshop's box"
 status: draft
 card: none
 serves_all: true
@@ -14,6 +14,10 @@ sources:
 ---
 
 # The skill directory
+
+Audited 2026-12-03 by Agile Auditor against https://github.com/anthropics/skills (the addresses only: all nineteen rows were read through the GitHub API on the same day and every one resolves; the tiers, cautions and the other claims on this page were not re-read, and the unvisited rows' versions are still the heads of 2026-11-29).
+
+Re-audit: 90 days — default, not measured (a repository's head moves faster than this page, and the visit pins the version that counts).
 
 Written 2026-11-29 for `GE-KnowledgeCenter#272`, the second page of a pair with `method/the-building.md`: the building's
 directory at the door. **A skill is listed here to be called, and a visit is how a row earns anything but *unvisited*.** The Workshop's
@@ -30,7 +34,7 @@ in after the Composer has scored it.
 - **Caution** is what the 2026-11-20 audit saw where a skill runs code or reaches out. It is a reading of one file, not a clean
   bill; a blank cell means nothing was seen in the file read, not that nothing is there.
 - **Verdict** is his, by his ruling of 2026-12-01 (`GE-KnowledgeCenter#272`): *"Join the library and stay a Visitor is the same choice in the end. Know a visitor worth jamming with is the method knowledge worth keeping in library."* A skill is either **worth jamming with, for** a named kind of work, or **visited, not needed where the family has a method**. **No skill content is copied into the Library: the entry is the knowledge.**
-- **Jam result** reads **unvisited** for fourteen rows and carries a scored visit for five. A visit is the A/B run of `GE-Workshop#397`: the same task with and
+- **Jam result** reads **unvisited** for thirteen rows and carries a scored visit for six. A visit is the A/B run of `GE-Workshop#397`: the same task with and
   without the skill, with the task, the Library commit, the skill version and the transcripts pinned, scored blind by him on
   *could act* and *acts as he wants*.
 
@@ -55,25 +59,24 @@ in after the Composer has scored it.
 | Accessibility Specialist | `accessibility-review` | anthropics/knowledge-work-plugins, `design/skills/accessibility-review` | `5e504ae11498` (pinned by the visit) | Critical |  | Yes: its rules for audits for him | **Visited, not needed where the family has a method.** 2026-11-30: worse than GE alone on an audit of his status page. With the skill 1 and 0; alone 1 and 1; $0.017 against $0.006 |
 | Accessibility Specialist | `a11y-audit` | alirezarezvani/claude-skills, `engineering-team/a11y-audit/skills/a11y-audit` | `d3cc4c6202` | Critical | Bundles Python scripts, not read; its fix option edits project source files | not assessed | unvisited |
 | Accessibility Specialist | AccessLint skills | AccessLint/skills | `d460dabd4d` | Important | Runs unpinned npm packages, can launch Chrome and attach to a signed-in session, optional hosted service that stores findings | not assessed | unvisited |
-| Reliability Engineer | `postmortem-writing` | wshobson/agents, `plugins/incident-response/skills/postmortem-writing` | `c96b5f6552` | Important |  | not assessed | unvisited |
+| Reliability Engineer | `postmortem-writing` | wshobson/agents, `plugins/incident-response/skills/postmortem-writing` | `c96b5f6552db` (pinned by the visit) | Important |  | No: no postmortem page in the Library | Visited 2026-12-02: **preferred over GE alone** on a postmortem of an incident of that day (GE-Workshop#428); predicted before the run and held. With the skill 1 and 1, his why *"Clear table of actions"*; alone 1 and 0; $0.0131 against $0.0095. **An independent reader found the preferred draft the less accurate: 2 errors and 3 unsupported claims, against 1 and 1.** Verdict not yet given |
 | User Researcher | `user-interview-synthesis` | mohitagw15856/pm-claude-skills, `skills/user-interview-synthesis` | `90ec080d4e` (pinned by the visit) | Emerging |  | No: no method for synthesising what a user says | **Worth jamming with, for research synthesis.** Visited twice. First run 2026-11-30: family alone preferred, against the prediction, because the drafters were handed his words and not the existing world. **Rerun 2026-12-01 with the existing world packed first: preferred over GE alone** on research synthesis, 1 and 1 against 1 and 0 |
 
 **All twelve chairs have at least one row**; the Agile Facilitator and the Agile Auditor share one, and several skills
-serve two chairs. **Nineteen rows: five visited, fourteen unvisited.** The tiers say how much the Composer wants a chair to know a skill, not
+serve two chairs. **Nineteen rows: six visited, thirteen unvisited.** The tiers say how much the Composer wants a chair to know a skill, not
 how well it works.
 
-## Five visits, read together
+## Six visits, read together
 
 **The record is `GE-Workshop#397`**, where each visit is pinned: the task, the Library commit, the skill's files by hash, both
 transcripts and the cost of each run. Each visit ran the family's agent, boxed and on the same small model, once alone and
 once with the skill's files bound read-only into its box, and he scored the two drafts blind, without knowing which held
 the skill.
 
-**Two visitors won and three lost.** The rule the Workshop records, in his words of 2026-11-30 (`GE-Workshop#397`, comment 8219):
+**Three visitors won and three lost.** The rule the Workshop records, in his words of 2026-11-30 (`GE-Workshop#397`, comment 8219):
 **a family gains from a visitor where it has no clear, established method to act on the work or to expose its results.** The
 column *Family had its own method* is the Workshop's reading of each visit against that rule, and the Library carries it and does
-not own it. Three predictions were written before their runs; two held, and the third, on `user-interview-synthesis`, failed on the
-first run and held on the rerun.
+not own it. Four predictions were written before their runs; three held, and one, on `user-interview-synthesis`, failed on the first run and held on the rerun.
 
 **Why the first run of that visitor failed, in his words (2026-11-30):** the drafters were handed what he said and *not the existing
 world*, so they wrote from a blank world. **The packaging rule that follows binds every visit: the existing world goes first**,
@@ -81,8 +84,9 @@ meaning the open issues with their numbers and states, and what is already built
 results reach him: **terse and executive, with issue numbers, and not an account of the process.** A visitor that exposes results in
 an explanatory mode loses to a family that does not, even when its method is better.
 
-**What the five cannot say.** One run each, one scorer, one task per skill, and every agent is the same model family, so agreement
-between drafts is not corroboration. **Five is a pattern and not a rate**, and a *visited* row is a finding about one task, not a
+**A standing ruling reads every row** (Composer, 2026-12-03, GE-KnowledgeCenter#303): a visitor is called for **method and presentation**, where the family has neither, and **its accuracy is never taken on trust**; every visit keeps an independent fact read beside his score. *Preferred* on a row therefore means preferred on how the result is built and shown, never that it is right. **The sixth visit is the case:** the preferred draft of `postmortem-writing` was the less accurate one.
+
+**What the six cannot say.** One run each, one scorer, one task per skill, and every agent is the same model family, so agreement between drafts is not corroboration. **Six is a pattern and not a rate**, and a *visited* row is a finding about one task, not a
 rating of the skill.
 
 ## How a row changes

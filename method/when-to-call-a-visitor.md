@@ -1,7 +1,7 @@
 ---
 type: Method
 title: "When to call a visitor — his rule, how it was tested five times, the packaging rule that the existing world goes first, how results reach him, and what a jam ends in (Agile Facilitator, User Researcher, Product Owner)"
-description: "The method for deciding when a GE Field family should invite an outside skill agent to jam: the Composer's rule that a family gains from a visitor where it has no clear, established method to act on the work and to expose results, tested across five visits of which two were predicted before their runs and one failed first and held on a rerun; the packaging rule that every jam opens with the existing world; his correction that results reach him terse and executive with issue numbers; the steps of a visit; and what a jam ends in, a directory entry or sharing back to the author — one scorer, one model family, five visits, a pattern and not a rate"
+description: "The method for deciding when a GE Field family should invite an outside skill agent to jam: the Composer's rule that a family gains from a visitor where it has no clear, established method to act on the work and to expose results, tested across six visits of which three were predicted before their runs and one failed first and held on a rerun; the standing ruling that a visitor's accuracy is never trusted and every visit keeps an independent fact read; the packaging rule that every jam opens with the existing world; his correction that results reach him terse and executive with issue numbers; the steps of a visit; and what a jam ends in, a directory entry or sharing back to the author — one scorer, one model family, five visits, a pattern and not a rate"
 status: draft
 card: none
 serves: [Agile Facilitator, User Researcher, Product Owner, Agile Auditor, Software Architect]
@@ -30,7 +30,7 @@ exists for the work, the sensible step is to look for an *acting reference*, a v
 
 ## How it was tested
 
-Five visits, each one the family's boxed agent on the same small model, run once alone and once with the visitor's files bound
+Six visits, each one the family's boxed agent on the same small model, run once alone and once with the visitor's files bound
 read-only in its box, and scored blind by him on *could act* and *acts as he wants*:
 
 | Visitor | Work | Family had a method? | Predicted before the run | Result |
@@ -40,12 +40,9 @@ read-only in its box, and scored blind by him on *could act* and *acts as he wan
 | `accessibility-review` | an audit for him | Yes | No: rule formed after | Family won |
 | `architecture-decision-records` | a decision record | Yes | **Family** | **Family won** |
 | `user-interview-synthesis` | a synthesis of his words | No | **Visitor** | Family won first; **visitor won on the rerun** |
+| `postmortem-writing` | a postmortem of an incident of that day | No (no postmortem page in the Library) | **Visitor** | **Visitor won**; the independent reader found it the **less accurate** |
 
-**What this supports, and how much.** Three of the five were read against the rule after they ran, which is explaining, not testing.
-**Two were predicted before their runs, in writing on the tracker**: the fourth held, and the fifth failed on its first run. **The
-rerun changed one condition, the package**, and then held; a result that prompted the fix is not evidence for the fix, so the
-honest claim is that the rule is *not contradicted* by five visits and was *tested* by two. Five visits, one scorer, one model
-family and one run each: **a pattern and not a rate**, and each *visited* row of the directory is a finding about one task.
+**What this supports, and how much.** Three of the six were read against the rule after they ran, which is explaining, not testing. **Three were predicted before their runs, in writing on the tracker**: the fourth held, the fifth failed on its first run, and the sixth held. **The rerun of the fifth changed one condition, the package**, and then held; a result that prompted the fix is not evidence for the fix, so the honest claim is that the rule is *not contradicted* by six visits and was *tested* by three. Six visits, one scorer, one model family and one run each: **a pattern and not a rate**, and each *visited* row of the directory is a finding about one task.
 
 ## The packaging rule: the existing world goes first
 
@@ -56,6 +53,16 @@ won as predicted.
 
 **So every jam package opens with the existing world**, the open issues with their numbers and states and what is already built,
 before the task. A visit run without it measures the package and not the visitor.
+
+## A visitor's accuracy is never trusted
+
+**A standing ruling** (Composer, 2026-12-03, GE-KnowledgeCenter#303), his words: *"help on presentation with method, but don't trust accuracy, because it's the main lesson of GE. It's why visitor is a chair itself who musn't trusted boundless."* Confirmed by him by button as three clauses:
+
+1. **A visitor is called for method and presentation**, where the family has neither.
+2. **Its accuracy is never taken on trust.** Every visit keeps an **independent fact read** beside his score.
+3. **A visitor is held to the same rule as any chair**, which proposes and is never trusted without a check, **and it is not a chair**: the roster stays twelve (ADR-412). Whether a visitor could ever become a seat is undecided.
+
+**The sixth visit is the reason.** The visitor won on both of his scores and his preference (*"Clear table of actions"*), and the independent reader found its draft **less accurate** than the family's: 2 errors and 3 unsupported claims against 1 and 1, among them a statement that no alert fired, which the record did not say. The visitor improved how the result is **exposed** more than how it is **established**, which is the *expose* half of his rule and no more.
 
 ## How results reach him
 
@@ -71,7 +78,7 @@ and this directory's entries, are written for the reader who acts.
 2. **Pick a visitor from the directory** (`chairs/skill-directory.md`). The tiers are his; *unvisited* is not a mark against it.
 3. **Write the prediction before the run**, on the tracker, with what would weaken the rule if it were wrong.
 4. **Package the existing world first**, then the task; pin the task, the Library commit and the visitor's files by hash.
-5. **Run it as an A/B** inside the box, blind to him, scored on his two scores; record the model and the cost of each run.
+5. **Run it as an A/B** inside the box, blind to him, scored on his two scores; record the model and the cost of each run, and **have an independent reader check each draft's facts against the record** before the verdict is written.
 6. **Report in his register**: terse, executive, issue numbers.
 7. **Close the jam in an entry.** See below.
 
