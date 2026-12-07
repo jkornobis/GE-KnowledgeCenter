@@ -2981,3 +2981,7 @@ On the Composer's question about a system without curl, filed by the Workshop (`
 ## 2026-12-05 — #311, the first ask: a manifest
 
 By his button: **a manifest, one file, not a closing line on every page** (it would have edited every page and cost about 43 audits at the gate). `manifest.json` and `build_manifest.mjs` (PR `#313`): for 139 pages, bytes, characters, lines, **the last 48 characters** and the hash; `--check` reads, nothing writes but the builder. Not a gate (his to make one). **The cost I took on: every commit that changes a page must rebuild it,** or the check reads stale; from now on a Library page edit ends with `node build_manifest.mjs`. Untested on a surface that cuts pages. `#311` closed: both asks met. **Open:** the 17 tool pages of `#286`; whether the manifest becomes a gate.
+
+## 2026-12-07 — forgejo re-audited
+
+At his one-word order, *Tool page*: the next page of `#286` without a login (PR `#314`). **The tower's forge runs `16.0.5`; `v17.0.0` shipped on 2026-10-15 and the 16 line is at `16.0.7`**, so it is two patches and a major behind; told to the tower. **One claim not re-verified:** *an agent can never delete an issue*, the served spec listing a delete route whose permission was not probed (destructive). **Clock 91 days,** the quarterly major, exactly four times running, replacing 60. **16 tool pages remain due.** The detector must be run with the local date (it read *after today* on the UTC date a little past midnight). **From now on a Library page edit ends with** `node build_manifest.mjs`.
