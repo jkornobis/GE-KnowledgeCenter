@@ -6,15 +6,33 @@ status: draft
 serves: [User Researcher]
 serves_all: true
 generated: { by: human:jkornobis, at: 2026-08-16T21:24:05+02:00 }
+sources:
+  - resource: https://pypi.org/project/pypdf/
+    title: "pypdf on PyPI, first-party: the latest version and its date, read through the PyPI JSON API"
+card: none
 ---
 
 # Tool: Reading a PDF (Claude Desktop, this machine)
 
-Audited 2026-07-29 by User Researcher, on a real 4.9MB PDF the Composer put on his Desktop. Four routes tried,
+Audited 2026-12-07 by User Researcher against https://pypi.org/project/pypdf/ (re-audit, **partial: this Linux host only; the Claude Desktop machine the page is about was not re-run**; first pass 2026-07-29). *First pass: audited 2026-07-29 by User Researcher, on a real 4.9MB PDF the Composer put on his Desktop. Four routes tried,
 one worked. Written because the first three failures each looked like "PDFs can't be read here",
-which is false — and because the Composer asked to be able to hand over a PDF without ceremony.
+which is false — and because the Composer asked to be able to hand over a PDF without ceremony.*
 
 Re-audit: 90 days — default, not measured (local routes: `pypdf`, the native `Read` tool, a `pdf-viewer` config gap — none has a vendor release cycle driving it)
+
+## Re-audit 2026-12-07 (partial: another machine)
+
+**Partial, and dated as such.** The page is about **Claude Desktop on the Composer's machine**, and that machine was **not** reached. What was read is **this Linux host**, where the page's central claims are different, which is itself the finding: *a PDF route is a fact about a machine*.
+
+| Claim of 2026-07-29 (the Desktop machine) | On this host, 2026-12-07 |
+|---|---|
+| The native `Read` tool does **not** work for PDFs: it needs `pdftoppm`, which is not installed | **It works.** A one-page PDF was returned as an image of the page; `pdftoppm` and `pdftotext` (poppler 26.01.0) are installed. `pdftotext` returned the text in one command |
+| `pypdf` through the shell is the working route | `pypdf` is **not installed** here and imports fail; it is on PyPI (latest `7.3.0`, uploaded 2026-12-06, Python 3.10 or newer), downloadable but not installed or run |
+| The internal browser *shows* a PDF and returns nothing to the orchestra | Not re-tried |
+| The `pdf-viewer` extension has no allowed directories | Not re-tried. A `pdf-viewer` skill exists in this session; its own description says it is for annotating and filling, and **not for text extraction**, which it sends to the native `Read` |
+| A file picker's page count is not the file's | Not re-tried |
+
+**What this changes in the advice.** The page's order of routes (`pypdf` first, `Read` not working) is right **for the Desktop machine and wrong for this host**, where `Read` or `pdftotext` is the one-command route. A reader must ask *which machine* before choosing a route. **The Desktop findings are not re-verified**, and the 90-day clock still stands on that machine's untested claims.
 
 ## Critical (verified this session)
 
