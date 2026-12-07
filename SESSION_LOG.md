@@ -3013,3 +3013,7 @@ Both partial. **`tools/sigstore-cosign.md` (PR `#323`): the first audit missed t
 ## 2026-12-07 — chair-levers re-audited; ten tool pages remain
 
 `tools/chair-levers.md` (PR `#325`), partial: a model with no vendor claim, so the audit asked whether it is still true to the register and the chair pages. **A count in the page contradicted its own table** (ten *not reviewed* against seven listed), struck and corrected. **Sixteen tool pages paid since 2 December; ten remain, each needing an account or a connector I do not hold** (Quick, Claude Desktop, Context7, Cowork, four Figma pages, Jira, Wekan). **The week's pattern, written down for the next session:** a first audit scopes the product as known and misses what the vendor had shipped; a page's own prose can contradict its own table.
+
+## 2026-12-07 — the four Figma pages postponed
+
+He chose the four Figma pages first as one session; **the Figma connector refused the reconnect** (it needs a sign-in), and he said it lives **only on his professional Claude account** and that he does not know how to resolve it from here, so **he postponed them** (`#286`, with the deferral on that card). **The Library's session cannot reach them; a session on that account, and for two of them the machine running Figma's desktop app, can.** They stay due and listed. **Sixteen tool pages paid since 2 December; ten remain, all needing an account or machine this session does not hold.** **Open, his:** `#318`, `#319`, the token rotation (`#239`), the Figma probes (`#231`, which need the same account).
