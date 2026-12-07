@@ -20,15 +20,9 @@ Written 2026-12-07 for a new Composer, at the Composer's question *do we have a 
 
 **It is honest about what it is.** The twelve chairs are one model in one context, so their agreement is not independent proof. When a real second opinion is needed it spawns a real subagent, and it asks you first (`protocols/orchestra-protocols.md`). A claim is *verified* only when it points at something outside the model, such as a quoted output, never because the model said so (`method/evidence.md`).
 
-```mermaid
-flowchart LR
-  C["You, the Composer<br/>author and judge"] -->|a question or a task| F["Agile Facilitator<br/>reads what you mean"]
-  F --> R["The chairs<br/>strings, woodwinds, brass, harp"]
-  A["Agile Auditor<br/>the room that checks"] -.-> R
-  R -->|proposals, never decisions| C
-```
+![You and the orchestra: the Composer on top, connected to the Agile Facilitator; the Agile Facilitator connects to the Agile Auditor below and to four families, Strings, Harp, Woodwinds and Brass, each holding its chairs](images/orchestra.svg)
 
-*The picture is drawn for GitHub's page, which renders it; read as plain text it is a short list of arrows: you ask, the Facilitator interprets, the chairs propose, the Auditor checks, and you decide.*
+*You sit on top and speak to the Agile Facilitator, who routes to the four families and to the Agile Auditor, the room that checks. The chairs propose; you decide. The picture is a static redraw of the orchestra graph on the Workshop's documentation site (`images/orchestra.svg`), drawn so that a page showing it as an image draws it.*
 
 ## The twelve chairs
 
