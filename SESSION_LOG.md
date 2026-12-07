@@ -2985,3 +2985,7 @@ By his button: **a manifest, one file, not a closing line on every page** (it wo
 ## 2026-12-07 — forgejo re-audited
 
 At his one-word order, *Tool page*: the next page of `#286` without a login (PR `#314`). **The tower's forge runs `16.0.5`; `v17.0.0` shipped on 2026-10-15 and the 16 line is at `16.0.7`**, so it is two patches and a major behind; told to the tower. **One claim not re-verified:** *an agent can never delete an issue*, the served spec listing a delete route whose permission was not probed (destructive). **Clock 91 days,** the quarterly major, exactly four times running, replacing 60. **16 tool pages remain due.** The detector must be run with the local date (it read *after today* on the UTC date a little past midnight). **From now on a Library page edit ends with** `node build_manifest.mjs`.
+
+## 2026-12-07 — register: a partial sweep, one new candidate
+
+At his order, *register next* (PR `#315`). **A partial sweep 3, said so on the page:** the health of the six open-source rows and one new candidate, **the Playwright CLI with skills**; the Figma rows, the paid and in-harness rows, the seams and any search for new candidates were not done. **The archived Browserbase repository is still archived.** The forecast check read two of my sentences as stale promises; I rewrote my words. **15 tool pages remain due**, none a library page, several behind a login. **Open, his:** the order for the 15.
