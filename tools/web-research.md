@@ -5,16 +5,35 @@ description: "The chair whose output is findings and sources, and the arm that s
 status: draft
 serves: [User Researcher]
 generated: { by: human:jkornobis, at: 2026-08-26T16:53:30+02:00 }
+sources:
+  - resource: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler
+    title: "Anthropic's crawler article, first-party: the address the search arm's own refusal cites, read through the refusal on 2026-12-07"
+card: none
 ---
 
 # Tool: Web research (search and fetch)
 
-Audited 2026-08-26 by User Researcher. In-harness capability, not a library and not MCP-mediated. No install, no key. **There is no Context7 entry, no issue tracker and no Stack Overflow tag** — this page is a capability audit in the shape of `claude-desktop.md`, not a library page.
+Audited 2026-12-07 by User Researcher against https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler (re-audit, **partial: the Browser pane was not re-tried**; first pass 2026-08-26). *First pass: audited 2026-08-26 by User Researcher. In-harness capability, not a library and not MCP-mediated. No install, no key. **There is no Context7 entry, no issue tracker and no Stack Overflow tag** — this page is a capability audit in the shape of `claude-desktop.md`, not a library page.*
 
 Re-audit: 90 days — default, not measured (the surfaces it reaches change constantly; the *capability* has not)
 
 **Chair:** User Researcher — and `roster.md` records it as a **candidate lever for this chair alone**, unresolved. That chair's output is *findings + sources*; with no web reach there is no source, **which is the break test rather than the inconvenience test**. Everywhere else it is a shared tool: any chair may reach for it.
 **Lineage:** the User Researcher's leap — **web search**, Google (Sept 1998), against the card catalogue and the Science Citation Index (1964). Lag **centuries**, the longest in the roster. And the descent is direct: Google's PageRank paper cites Garfield's citation-indexing work, so this row's leap is not merely later than its origin — **it is descended from it.** `project/tools_lineage_full.md`
+
+## Re-audit 2026-12-07 (partial)
+
+**Partial, and dated as such.** Probed in this session on 2026-12-07: **one search with the search arm's domain filter, one open search, three fetches through the fetch arm** (a refused domain, a raw page, a guessed address), and the shell. **Not re-tried:** the Browser pane.
+
+| Claim of 2026-08-26 | Now, 2026-12-07 |
+|---|---|
+| The search arm refuses `stackoverflow.com` | **Reproduced, and stronger than the page says**: a search that merely *allowed* the domain failed as a whole with a 400, *"the following domains are not accessible to our user agent"*, citing Anthropic's crawler article. The refusal is of the request, not of a result |
+| The search arm and the fetch arm have different reach | **Not the case for this domain any more, or never was:** the **fetch arm refuses it too**, in the tool's own words *"unable to fetch from stackoverflow.com"*, no HTTP status. **The shell reaches it**: the Stack Exchange API answered 200 through `curl` on 2026-12-02 and 2026-12-03 |
+| A guessed URL returns 404 and reads like absence | **Reproduced**: a made-up path on `git-scm.com` returned a 404 and the tool did not retrieve the body |
+| A raw page of this library is reachable | **Yes**: `start.md` fetched from the raw host loaded, 200, 14,492 characters, not cut |
+| A search result is testimony, never transcript | **Held**: the open search returned a small model's summary of the results with its own warning to check flags and names against the official docs, and a list that mixed the vendor's pages with third-party mirrors and blogs |
+| Result quality is a property of the market | **Not contradicted, and not a case of it**: on a niche technical topic the vendor's own pages came first |
+
+**A fourth route the page does not name:** **the shell**. Where a surface has one, `curl` to an API (the Stack Exchange API, GitHub's) reaches what both the search and the fetch arms refuse, and an API cannot present a challenge wall, which is the page's own last recommendation. **One thing measured and unexplained:** three fetches took about eight minutes in one call.
 
 ## Critical (verified this session, 2026-08-26 and the days before it)
 
