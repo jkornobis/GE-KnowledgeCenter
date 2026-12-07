@@ -2989,3 +2989,7 @@ At his one-word order, *Tool page*: the next page of `#286` without a login (PR 
 ## 2026-12-07 — register: a partial sweep, one new candidate
 
 At his order, *register next* (PR `#315`). **A partial sweep 3, said so on the page:** the health of the six open-source rows and one new candidate, **the Playwright CLI with skills**; the Figma rows, the paid and in-harness rows, the seams and any search for new candidates were not done. **The archived Browserbase repository is still archived.** The forecast check read two of my sentences as stale promises; I rewrote my words. **15 tool pages remain due**, none a library page, several behind a login. **Open, his:** the order for the 15.
+
+## 2026-12-07 — pdf-reading re-audited; the forge stopped for ten minutes
+
+`tools/pdf-reading.md` re-audited, partial, **on this Linux host only** (PR `#316`): `Read` works on a PDF here where the page says it does not on the Desktop machine; the Desktop findings are not re-verified. **The forge stopped at about 09:15** (API 502, LAN refused; one push and the PR call failed): the tower stopped it for a backup that failed on a root-only folder and restarted it; I reported it, it answered again by 09:17 on 16.0.5, and nothing was lost because the change sat on a local branch. **The tower plans the Forgejo 17 major** (`jkosvr-tower#113`, his decision); no update applied. **14 tool pages remain due.**
