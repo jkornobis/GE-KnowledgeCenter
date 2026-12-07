@@ -3021,3 +3021,7 @@ He chose the four Figma pages first as one session; **the Figma connector refuse
 ## 2026-12-07 — Which tool each chair knows, uses and can call (study)
 
 On the Composer's order, once the visitors existed: the twelve chairs read against three layers, what the field references name, what the tool pages and the ruled levers say, and what the visitor directory lists. Landed as `chairs/chair-tools-and-visitors.md`, a study and not a ruling. **Finding:** the two seats that break without a tool (QA Engineer, Accessibility Specialist) are the two whose visitors a read-only visit cannot measure; every visitor win sits where the family had no method; the Agile Auditor holds the least in all three layers. Partial audit, library pages only. **Open:** whether the Agile Auditor's thin seat is a gap, and the code-running box on `GE-Workshop#440`, both his.
+
+## 2026-12-07 — The Agile Auditor's seat, read (addendum to the chair study)
+
+On his choice after the chair study. **Correction first:** the study had called the seat the emptiest; read on its own, its instruments (a condenser and a pattern checker, the decision counter, the ruling-trace check, the blind scoring sheet) are Workshop scripts the Library does not carry, so the thinness is the library's boundary. Three readings, no ruling: three references name instruments no page covers; no visitor fits the work; the rule says do not call one. **His:** whether the Workshop's scripts get a tool page here, and whether the seat gets a Chair Review. Partial: script headers only, none run.
