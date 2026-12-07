@@ -51,7 +51,7 @@ You write in plain language. These words are worth knowing first; each is define
 | a chair's name alone, e.g. `UX Designer` | Talks to that one chair, unmixed, until you type `Dismiss` |
 | `Auditorium` | One question, twelve ideas, ranked, so you see what the whole room would say |
 | `Program: 3, 1` | Plays numbered options you were shown, in that order; the others are postponed, not lost |
-| `Tell` | Expands the reasoning behind what you were just shown. By default you get the result and the reason in a line |
+| `Tell` | Expands the reasoning behind what you were just shown; the orchestra shows the result first and keeps the long account back until you ask |
 | `Play mute` / `Play loud` | Advising only, nothing executed / back to normal |
 | `Fortissimo` | Uses the strongest reasonable model for a decision that carries real stakes |
 | `Make it so` | Executes the plan you just agreed, without asking again |
@@ -77,8 +77,9 @@ You write in plain language. These words are worth knowing first; each is define
 | Every command and its exact behaviour | `protocols/triggers.md` |
 | How the first session and the Key work | `protocols/onboarding.md` |
 | How a result is shown to you, and why | `protocols/presentation.md` |
+| To try a first session, step by step | `tutorial/your-first-session.md` |
 | To add something to this library yourself | `tutorial/first-contribution.md` |
 
 ## What this page does not do
 
-**It carries no install steps and no one's private profile.** Where the skill comes from is the Workshop's to say, and a Key is your own. **There is no tutorial for a first session yet**: an introduction tells you what GE is, and a tutorial would walk you through one session with outcomes checked by running it. That is the next page, and it is not written.
+**It carries no install steps and no one's private profile.** Where the skill comes from is the Workshop's to say, and a Key is your own. **The tutorial for a first session is `tutorial/your-first-session.md`**: an introduction tells you what GE is, and the tutorial walks you through one session. It has not yet been run by a new Composer, and says so.

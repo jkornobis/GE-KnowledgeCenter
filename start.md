@@ -97,6 +97,7 @@ result is judged.
 | about to write a rule down somewhere durable | `method/recording-a-rule.md` |
 | your first contribution to this library | `tutorial/first-contribution.md` |
 | someone new asks what GrandEnsemble is, or how to begin | `introduction.md` |
+| a new Composer wants to try a first session step by step | `tutorial/your-first-session.md` |
 | about to sign, publish, or write a claim onto a page | `protocols/library-conventions.md` |
 
 **Every row names the moment, not the subject.** A card keyed by subject is an index in miniature and
