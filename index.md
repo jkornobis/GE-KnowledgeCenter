@@ -87,6 +87,7 @@ boot page is what tells an instance to open it.
 | Page | Covers | Serves | Published |
 |---|---|---|---|
 | `start.md` | What an orchestra already holds before its first answer, what it fetches first and in what order, what changes when it leads a repository, and what a failed fetch means. | every instance, named or not | 2026-09-06 |
+| `introduction.md` | A short introduction for a person meeting GrandEnsemble for the first time: that it is a way of working with an AI as twelve role lenses in one conversation, with you as the Composer who authors and judges; the four instrument families and the two seats outside them; the nine commands worth knowing first and what each does; what the Composer Key is and why it stays yours; what the orchestra will not do alone; and where to read next — an explanation that routes to the pages that hold each rule and restates none of them | all twelve chairs | 2026-12-07 |
 
 **Nothing here has been re-audited yet.** Every page is `status: draft` and carries no `verified`
 field, which in OKF terms is the *unverified* tier: published by the estate that wrote it, not
