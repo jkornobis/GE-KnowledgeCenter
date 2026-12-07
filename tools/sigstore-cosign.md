@@ -12,16 +12,36 @@ sources:
     title: "#2985"
   - resource: https://github.com/sigstore/cosign/issues/2307
     title: "#2307"
+  - resource: https://github.com/sigstore/cosign/releases
+    title: "Releases and tags of sigstore/cosign, first-party: the tag dates read through the GitHub API on 2026-12-07, and the project's CHANGELOG"
+card: none
 ---
 
 # Tool: Sigstore / Cosign
 
-Audited 2026-08-23 by User Researcher. CLI (`cosign`) over public infrastructure (Fulcio, Rekor); CNCF. Not MCP-mediated. Keyless signing uses an OIDC identity — no long-lived key to hold, which is the point.
+Audited 2026-12-07 by User Researcher against https://github.com/sigstore/cosign/releases (re-audit, **partial: Context7 not re-read, the 2026-08-23 audit missed the v3 major**; first pass 2026-08-23). CLI (`cosign`) over public infrastructure (Fulcio, Rekor); CNCF. Not MCP-mediated. Keyless signing uses an OIDC identity — no long-lived key to hold, which is the point.
 
-Re-audit: 40 days — measured, release cadence (n=6 intervals, PROVISIONAL, agile-watcher @ acaadb3, 2026-08-30)
+Re-audit: 130 days — **measured, feature-release cadence, PROVISIONAL** (n=10 intervals between `x.y.0` tags of `sigstore/cosign`, tag commit dates read 2026-12-07, median 130, spread 15 to 326: 241 · 25 · 158 · 244 · 15 · 326 · 69 · 120 · 139 · 23). **Read from tags and not releases:** `v3.0.0` and `v3.1.0` were never published as GitHub releases (the project says `v3.0.0` failed in CI, and `v3.0.1` replaced it), so a release list misses both. The earlier line, 40 days, counted every release.
 
 **Chair:** Software Architect — `brain/software_architect_references.md` names supply-chain integrity Critical (SLSA v1.2, SBOM) and frames it as an operational duty under the EU CRA rather than a buzzword. Also `Serves:` the Reliability Engineer, whose `reliability_engineer_references.md` lists Sigstore/Cosign as the **runtime enforcement** of the policy the Software Architect owns.
 **Lineage:** the Software Architect's leap is *the ADR* (Nygard, 2011) against an origin of design docs, lag **25 years** — and this instrument is not that leap. **Recorded as a mismatch:** signing is a younger seam the lineage table has no row for, and it exists because *the artifact* became the thing that needed a decision record, not just the design. `project/tools_lineage_full.md`
+
+## Re-audit 2026-12-07 (partial)
+
+**Partial, and dated as such.** Read live on 2026-12-07: the GitHub API (counts, issue states, releases and tags), the project's own `CHANGELOG.md`, and the Stack Exchange API. **Not re-read:** Context7, and the two Critical claims about SBOM, SLSA and deploy-time verification, which are architecture and not product facts.
+
+**The first audit missed a major.** **`v3.0.0` was tagged 2025-10-07, ten months before the audit of 2026-08-23**, and the page never mentions it; the first release published is `v3.0.2` (2025-10-10). The latest stable is **`v3.1.6` (2026-11-25)**, with **`v2.6.6` (2026-12-03) maintained in parallel**. The project's own account of v3: *"a minor change from Cosign v2.6.x, with all of the new capabilities of recent releases on by default"*: the standardized bundle format, one file for the roots of trust and the service URLs for signing (`--trusted-root`, `--signing-config`), and container signatures as an OCI 1.1 referring artifact. **The `--bundle` flag, an output file for the verification material, moved from optional to required.** v3.0.5 deprecates `cosign triangulate` and `cosign copy`.
+
+| Claim of 2026-08-23 | Now, 2026-12-07 |
+|---|---|
+| 116 open issues; the `bug` label exists and is used | **125 open**, **30** with `bug` |
+| #3913 (the third-party ACR credential helper dependency), open, 6 👍 | **Still open**, 6 👍, 6 comments |
+| #2985 (verify from a tar file or local cache) open | **Still open**, 5 👍 |
+| #2307 (an easier way to get an SBOM from an attestation) open, 15 comments | **Still open**, 15 comments |
+| The `cosign` and `sigstore` tags hold 0 questions | **Still no such tags** on Stack Overflow |
+| The CLI entry scores Low on Context7 | **Not re-read** |
+
+**What this changes in the advice.** *Keyless signing, the transparency log and deploy-time verification* are as the page says; **what a reader types may not be**: on v3 the new bundle format, the signing configuration and the required `--bundle` are the defaults. The page gives no commands and names neither line, so it does not say which one it describes, and the Context7 benchmark it quotes was read against whichever the index pointed at that day. A reader on v2 is on a line still maintained.
 
 ## Context7
 
