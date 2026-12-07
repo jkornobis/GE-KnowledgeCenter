@@ -5,11 +5,15 @@ description: "MCP registration is per agent, one product can present as several 
 status: draft
 serves: [Agile Facilitator, Agile Auditor, Software Engineer, Product Owner]
 generated: { by: human:jkornobis, at: 2026-08-26T16:53:30+02:00 }
+sources:
+  - resource: https://code.claude.com/docs/en/sub-agents
+    title: "Subagents, first-party documentation: read 2026-12-07 through a fetch agent, the first 39,945 of 114,526 characters verbatim and the rest as a model-written summary; no date shown"
+card: none
 ---
 
 # Tool: MCP servers and real subagents
 
-Audited 2026-08-26 by User Researcher. In-harness capability. **No Context7 entry, no issue tracker, no Stack Overflow tag** — a capability audit, not a library page. Evidence is this estate's own dated record, most of it generated in the week before this audit.
+Audited 2026-12-07 by User Researcher against https://code.claude.com/docs/en/sub-agents (re-audit, **partial: no MCP server is connected in this session, so the MCP half was not re-observed**; first pass 2026-08-26). *First pass: audited 2026-08-26 by User Researcher. In-harness capability. **No Context7 entry, no issue tracker, no Stack Overflow tag** — a capability audit, not a library page. Evidence is this estate's own dated record, most of it generated in the week before this audit.*
 
 Re-audit: 90 days — default, not measured (the protocol is stable; what changes is which servers are wired, which is per-estate and belongs in `roster.md`)
 
@@ -17,6 +21,23 @@ Re-audit: 90 days — default, not measured (the protocol is stable; what change
 **Lineage:** the Agile Facilitator's leap — **agent orchestration**, LLM tool-calling and frameworks (2022–23) with **MCP as the protocol layer (Nov 2024)**, against an origin of shell pipes (Jan 1973) and `make` (Feldman, Apr 1976). Lag **~48 years**, and the principle it actioned is the oldest one here: *separation of concerns; do one thing well.* `project/tools_lineage_full.md`
 
 **A fourth delegate exists and is not an MCP connection.** Where a tool hosts its own AI agent — Figma's, for one — that agent is reachable by driving a browser to its chat panel, and it is **neither** of the two mechanisms this page is about: no protocol, no schema, no tool list, and not spawnable from this harness. **Its tokens are the vendor's.** The shape, its four constraints and the hard line that verification does not delegate are in `method/evidence.md`, beside the persona-versus-subagent economics, because that is where a musician already goes to choose between delegates. Named here so a reader arriving at *MCP or subagent* knows there is a third answer.
+
+## Re-audit 2026-12-07 (partial)
+
+**Partial, and dated as such.** **Seen in this session:** tools that were *named but not callable* until fetched; connectors that needed an authorisation a non-interactive session cannot run; two user-level subagent definitions on disk. **Read:** the vendor's subagents page, **only its first 39,945 of 114,526 characters verbatim**, the rest through a model's summary, so what depends on the later part is marked. **Not re-observed:** every MCP claim, because no MCP server is connected here, and the measured start sizes of 2026-10-08.
+
+| Claim | Now, 2026-12-07 |
+|---|---|
+| A tool absent from the immediate set may be one search away | **Seen today:** two tools (`SendMessage`, `WebSearch`) had to be fetched by name before they could be called |
+| Servers needing authorisation cannot be authorised non-interactively; in a non-interactive run the capability is simply absent | **Seen today:** the session was told several connectors needed authorisation it could not run, and that it was unavailable until the owner did it |
+| A subagent definition is a file; at user level every repository sees it | **Confirmed by the page and on disk:** `~/.claude/agents/` is *"All your projects"*, and this machine has two there, `tuner.md` and `thinker.md`, with `omitClaudeMd: true` |
+| A definition can skip the instruction files | **The page names the field:** `omitClaudeMd` is *"set to `true` to start this subagent without the user, project, and local CLAUDE.md files"*. The start sizes (16,565 against 43,029 tokens) were **not re-measured** |
+| Hooks still reach such an agent | **Not verified here.** The page's verbatim text covers a `hooks` field scoped to one subagent; that settings hooks apply inside subagents comes only from the summary of the part that was cut |
+| **Definitions load at session start; one written mid-session cannot be summoned until the next** | **Contradicted by the vendor page, and not tested here.** Verbatim: *"Claude Code watches `~/.claude/agents/` and `.claude/agents/`... the next delegation uses the updated definition, with no restart needed."* Exceptions it states: directories added with `--add-dir`, and a session started with `--disable-slash-commands`. The 2026-10-08 report, *agent type not found*, may be one of those or an older version |
+| A subagent inherits the same tools, so it fixes a reasoning limit and never a tool limit | **Held by the page:** `tools` *"inherits every tool available to subagents if omitted"*, and `tools` and `disallowedTools` can narrow it. Some tools are always removed (the summary names `AskUserQuestion`) |
+| The spawn is the Composer's to give | **The page names the lever:** adding `Agent` to `permissions.deny` stops any subagent from starting |
+
+**One detail of the two definitions on disk.** `thinker.md` removes every tool by allowing one and disallowing it (`tools: Glob`, `disallowedTools: Glob`), and sets `maxTurns: 1`; `tuner.md` allows read, search and glob only. **Both pin a model by its identifier.** GE names roles, so changing which model fills a role is editing one line, and the project's choice (`GE-Workshop#286`), not the Library's.
 
 ## Critical (verified this session)
 
