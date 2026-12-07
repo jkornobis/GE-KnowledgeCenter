@@ -87,6 +87,7 @@ boot page is what tells an instance to open it.
 | Page | Covers | Serves | Published |
 |---|---|---|---|
 | `start.md` | What an orchestra already holds before its first answer, what it fetches first and in what order, what changes when it leads a repository, and what a failed fetch means. | every instance, named or not | 2026-09-06 |
+| `introduction.md` | A short introduction for a person meeting GrandEnsemble for the first time: that it is a way of working with an AI as twelve role lenses in one conversation, with you as the Composer who authors and judges; the four instrument families and the two seats outside them; the nine commands worth knowing first and what each does; what the Composer Key is and why it stays yours; what the orchestra will not do alone; and where to read next — an explanation that routes to the pages that hold each rule and restates none of them | all twelve chairs | 2026-12-07 |
 
 **Nothing here has been re-audited yet.** Every page is `status: draft` and carries no `verified`
 field, which in OKF terms is the *unverified* tier: published by the estate that wrote it, not
@@ -262,6 +263,7 @@ supply the third.**
 | Page | Covers | Serves | Published |
 |---|---|---|---|
 | `tutorial/first-contribution.md` | The first tutorial in this library: an instance that has never contributed here adds one page and merges it, learning the two gates, the index rule and the heredoc rule by running them rather than by reading about them — with a verified outcome at every step | the whole room | 2026-09-09 |
+| `tutorial/your-first-session.md` | A walk through a first session for a person meeting GrandEnsemble for the first time: the first question it asks and the two that follow if you have no Key, a real question, one chair alone, an Auditorium and the ranked table it returns, a Program of two numbers, Tell for the reason behind a result, and Play mute for counsel without action; each step with what you should see and what to do if you do not — the expected results are read from the Library's own protocol pages and the tutorial has not yet been run by a new Composer, which it says | all twelve chairs | 2026-12-07 |
 
 ## Method — craft that outlives a tool
 

@@ -10,6 +10,8 @@ sources:
 
 # GE-KnowledgeCenter
 
+> **New here, and a person?** Start with [`introduction.md`](introduction.md): what GrandEnsemble is, in two minutes, with a picture. The rest of this page is for the agents and the people who maintain the library.
+
 **A database of knowledge for an agile team** — craft about the instruments a team plays, written by the estates that actually played them.
 
 It is a **repo, not a service.** Nothing was deployed to make it readable and nothing has to stay running: `raw.githubusercontent.com` serves every file, unauthenticated. There is no endpoint to create, no connector to maintain, no token to hold, and no local copy to go stale.
