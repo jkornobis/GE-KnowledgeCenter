@@ -3,7 +3,7 @@ type: Tool
 title: "Register sweeps — the passes that filled the lever register"
 description: "The dated passes over the lever register: sweep 1 of 2026-08-05 and its scored candidates, sweep 2 of 2026-09-04 and what it was obliged to do — kept as the record of how the register came to say what it says, and correct only as of those days"
 status: draft
-record: 2026-09-04
+record: 2026-12-07
 serves_all: true
 generated: { by: agent:ge-knowledgecenter, at: 2026-09-10T22:05:00+02:00 }
 card: none
@@ -11,11 +11,11 @@ card: none
 
 # Register sweeps
 
-⚠️ **This page is a record and carries `record: 2026-09-04`.** Every number in it is correct as of
+⚠️ **This page is a record and carries `record: 2026-12-07`.** Every number in it is correct as of
 the pass that produced it and is not a reading of the register today. **Do not edit it to agree with
 the present** — that rewrites the pass it exists to be.
 
-Audited 2026-09-04 by User Researcher — the date of the last pass this record holds.
+Audited 2026-12-07 by User Researcher — the date of the last pass this record holds (the partial sweep 3, below).
 
 Re-audit: not applicable — a record, correct as of the passes it records and never edited to agree with the present.
 
@@ -47,6 +47,10 @@ First sweep. Four levers, sixteen candidates. Web sources fetched this session; 
 5. **Three candidates this file made due at sweep 2 were neither fetched nor carried forward** — the **W3C web-based validators**, **D3**, and the **Markdown → CSV converter**, all named by the Composer 2026-08-08 and marked *`UNVERIFIED` until sweep 2 fetches them*. Two seams also still carry a sweep-2 date that has now passed. **This is recorded as its own item, not folded into the list above, because the carry-forward section exists specifically to prevent it and failed on the first sweep that had one.** Carried-forward-with-a-reason is the standard; silently past due is the defect. The reason here is simply that obligation 2 was read as *fill `Grip` for the seven unvisited candidates* and these three sit in a different table, so a sweep run table-by-table never reached them. **Sweep 3 fetches them first, before any re-measurement.**
 
 ---
+
+## Sweep 3 — PARTIAL, 2026-12-07
+
+Run during the re-audit of `tools/register.md`, at the Composer's order. **It read the health of the six open-source rows through the GitHub API and found one new candidate (the Playwright CLI with skills). It did not search for new candidates and did not re-read the Figma rows, the paid or in-harness rows, or the seams**, and none of sweep 2's carry-forward items was worked. **The one confirmed result:** the archived Browserbase repository dropped at sweep 2 is still archived. The rest is in `tools/register.md`, section *Sweep 3*.
 
 ## Sweep 2 — what it was obliged to do, not just when (due 2026-09-04, ADR-269)
 

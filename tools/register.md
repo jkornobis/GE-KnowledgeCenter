@@ -56,13 +56,18 @@ sources:
     title: "ossf/scorecard"
   - resource: https://docs.libraries.io/overview.html
     title: "docs.libraries.io"
+  - resource: https://github.com/microsoft/playwright-mcp
+    title: "Playwright MCP, first-party repository: the health of the open-source rows read through the GitHub API in sweep 3"
+  - resource: https://github.com/microsoft/playwright-cli
+    title: "Playwright CLI with skills, first-party repository, read in sweep 3"
+card: none
 ---
 
 # The lever register — what exists, ranked by the lineage
 
 Products grouped under **levers**. Written by a User Researcher-led **Tool Discovery** run — see `protocols/tool-discovery.md` for the protocol.
 
-Audited 2026-09-04 by User Researcher — the date of the last sweep, recorded in [`register-sweeps.md`](register-sweeps.md).
+Audited 2026-12-07 by User Researcher against https://github.com/microsoft/playwright-mcp (**sweep 3, partial**: the health of the open-source rows and one new candidate; the Figma rows, the paid and in-harness rows and the seams were **not** re-read), recorded in [`register-sweeps.md`](register-sweeps.md). *Previous sweep: 2026-09-04.*
 
 Re-audit: 30 days — the sweep clock, set by the Figma lever below (*the lever that set the 30-day clock*).
 
@@ -90,6 +95,23 @@ scores the lodge's template instrument that way. **An absence that has been exam
 correct is not the same object as one nobody has looked at**, and the seams section below exists
 precisely because the second kind is the method's most valuable output. This one is the first.
 
+## Sweep 3, 2026-12-07 (partial)
+
+**What was read.** The health of the six open-source rows, through the GitHub API on the day of this pass, and one new candidate found while auditing another page. **What was not:** the six Figma rows (their own pages, `tools/figma-*.md`, carry them and are re-audited separately), the paid axe MCP Server, the two in-harness rows, the four seams, and **no search for further new candidates was run**, so this is not a sweep of the field.
+
+| Row | Archived | Last push | Latest release | Licence |
+|---|---|---|---|---|
+| Playwright MCP | no | 2026-12-01 | `v0.0.86` (2026-11-18) | Apache-2.0 |
+| Chrome DevTools MCP | no | 2026-12-03 | `v1.15.0` (2026-12-02) | Apache-2.0 |
+| axe-core | no | 2026-12-05 | `v4.14.1` (2026-11-16) | MPL-2.0 |
+| Style Dictionary | no | 2026-11-03 | `v5.8.0` (2026-11-03) | Apache-2.0 |
+| Tokens Studio plugin | no | 2026-12-05 | `2.13.5` (2026-11-30) | MIT |
+| ~~Browserbase MCP~~ | **yes** | 2026-07-20 | `v3.0.0` (2026-03-31) | Apache-2.0 |
+
+**The drop of sweep 2 stands:** the archived Browserbase repository is still archived. **Every other open-source row is alive**, and Playwright MCP is still pre-1.0 (`v0.0.86`).
+
+**One new candidate, in the lever *reads a running interface*: the Playwright CLI with skills** (`github.com/microsoft/playwright-cli`, Apache-2.0, `v0.1.25` on 2026-11-18, also pre-1.0). The vendor's own README states CLI invocations are more token-efficient than MCP and avoid verbose accessibility trees, with MCP remaining for persistent state. It is a **second form of the same product** as Playwright MCP, read here and not run, and it is the one the register did not have.
+
 ## Lever — reads a running interface
 
 Leap: the agent sees the artifact as **rendered**, not as source — the reading surface `agents/tools/README.md` names as the axis that actually separates deployment surfaces.
@@ -100,6 +122,7 @@ Spans: **UX Designer ↔ QA Engineer** — what was designed ↔ what actually r
 | Candidate | Mechanism | Licence | The leap it offers | Source | Seen |
 |---|---|---|---|---|---|
 | **Playwright MCP** | MCP connector | OSS (Microsoft) | feeds **accessibility-tree snapshots** to the agent; cross-browser — Chromium, Firefox, WebKit; scriptable and CI-able | [stevekinney.com](https://stevekinney.com/writing/driving-vs-debugging-the-browser) · [test-lab.ai](https://www.test-lab.ai/blog/chrome-mcp-vs-playwright-mcp) | 2026-08-05 |
+| **Playwright CLI with skills** | CLI and skills | OSS (Microsoft) | the same reading surface as Playwright MCP through a command line a coding agent drives by skill; the vendor says it is more token-efficient and keeps snapshots out of the model's context; pre-1.0 | [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) | 2026-12-07 |
 | **Chrome DevTools MCP** | MCP connector | OSS (Google) | live console, network inspection, performance traces, Core Web Vitals — *debugging* a browser rather than driving one; Chromium-only, leans on screenshots + CDP | [vibebrowser.app](https://www.vibebrowser.app/blog/chrome-devtools-mcp-vs-playwright-mcp) · [stevekinney.com](https://stevekinney.com/writing/driving-vs-debugging-the-browser) | 2026-08-05 |
 | **Browser pane** | tool (native) | free, in-harness | accessibility tree, console, network, viewport resize, in-session — no install, no auth | this session's own tool documentation | 2026-08-05 |
 | **Claude in Chrome** | MCP connector | free, in-harness | ~~the same reading surface **against already-authenticated sessions** — the one thing the Browser pane cannot reach~~ — **corrected 2026-08-08: too strong, and disproved by observation.** The Browser pane spent an entire session inside the Composer's live, authenticated Figma. The pane has **its own persistent session store**, separate from Chrome but not empty. Chrome's actual leap is narrower and still real: **sessions that already exist in his browser, with no second sign-in** — not *authenticated sessions* as a class | this session's own tool documentation; the correction from a live session | 2026-08-05 · corrected 2026-08-08 |
