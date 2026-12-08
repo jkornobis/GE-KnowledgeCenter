@@ -15,7 +15,7 @@ sources:
 
 # Tool gaps by chair
 
-Audited 2026-12-08 by User Researcher against https://github.com/pactflow/pactflow-agent-skills (**partial**: thirty-one repositories were opened through the GitHub API, existence, owner, licence, last push and top-level folder names read; **everything else is a search result that was not opened**; no skill was installed, run or read for content; seven chairs of twelve).
+Audited 2026-12-08 by User Researcher against https://github.com/pactflow/pactflow-agent-skills (**partial**: thirty-eight repositories were opened through the GitHub API, existence, owner, licence, last push and top-level folder names read; **everything else is a search result that was not opened**; no skill was installed, run or read for content; seven chairs of twelve).
 
 Re-audit: 30 days — measured, the same fast clock as `chairs/tool-visitor-address-list.md`
 
@@ -124,6 +124,19 @@ A **gap** is a tool that the chair's field references name, or that its work imp
 1. **The library's design side is single-vendor.** Four of its design-tool pages are one product's, and a free, open alternative with an **official** server, live and pushed today, is not named once. **Whether the estate wants a second design tool is the Composer's direction and taste call**, not a finding; the study only shows it is a gap in what the library knows.
 2. **The motion seam is the rare one where the visitor already exists**, which is why it is not listed as a gap. Its wall is the same sign-in as every Figma row.
 3. **No visitor for these two chairs is code-running-box ready**: both vendors' servers are tool-backed, so the chair that can run a visit today is still the Content Designer, not either design seat.
+
+### Showing information: the UX Designer's own plus-value
+
+**The Composer's point (2026-12-08, untraced):** the UX Designer holds the tools that *represent information the most effective way*, which is GE's plus-value, and *with fewer words GE says more*. His example was a reply that drew three wireframes side by side, said which one it recommends in three short lines, and asked one question. **So the gap worth naming here is not a tool for building product but the tools GE draws with**, and the visitors trained on them.
+
+| Gap | Visitor trained on it | Address | Publisher | Form | Read |
+|---|---|---|---|---|---|
+| **Diagrams and wireframes as files** (draw.io) | The maintainers' own MCP server, which its README says ships a skill file | https://github.com/jgraph/drawio-mcp | Vendor | tool-backed | **opened**: live, Apache-2.0, last push 2026-12-05; the skill file is search only |
+| **Hand-drawn style boards** (Excalidraw) | **An MCP server in Excalidraw's own organisation**, last push 2026-03-24, no licence asserted; a community server that bundles an agent skill, live, MIT, last push 2026-11-28 | https://github.com/excalidraw/excalidraw-mcp | Vendor; community for the second | tool-backed | **opened (metadata)** for both |
+| **Diagrams as text** (Mermaid) and **a canvas** (tldraw) | **None from either project found**, though both repositories are live (last pushes 2026-12-08) | https://github.com/mermaid-js/mermaid | Community | none | **opened (metadata)** for both |
+| **Charts** (Vega-Lite, a charting server) | Declarative-chart skills published by one assistant vendor (search only); a Vega-Lite server idle since 2025-05-16; a charting server with 27 tools, MIT, last push 2026-08-27 | https://github.com/antvis/mcp-server-chart | Community | tool-backed | **opened (metadata)**; the skills are search only |
+
+**What this adds.** (1) **Most of these visual tools are already on the surface this session runs on**: a published-page tool, a chart connector, and diagram guidance in Figma's own skills. The gap for GE is therefore less a missing tool than **a missing page on when to draw**: nothing in the library says *a layout, proportion or comparison is drawn, not described*. That is his Score Key's *show, don't tell* with no method behind it. (2) **For the files that last, the vendor visitors are the two diagram tools**, not the chart ones. (3) **Whether to write that page is his**; the study proposes nothing.
 
 ## What this does not do
 
