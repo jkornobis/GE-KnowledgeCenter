@@ -3069,3 +3069,7 @@ Third chair added to `chairs/tool-gaps.md`. **Found:** the chair's references na
 ## 2026-12-08 — Tool gaps, the Software Architect
 
 Fourth chair added to `chairs/tool-gaps.md`. **Found:** the only vendor MCP server found for the seat (Anchore's, for the Grype scanner) is **archived**, the first case where vendor-published does not mean maintained; release versioning and C4 diagrams have community skills only, one release skill flagged by a third-party scanner for prompt injection; SLSA has no visitor. The chair's references already point to the agent-file format studied today, so GE-Workshop#450 serves this seat too. Partial: twenty-five repositories opened in all; eight chairs unread.
+
+## 2026-12-08 — Tool gaps, the Content Designer
+
+Fifth chair added to `chairs/tool-gaps.md`. **Found:** the Content Designer is the one chair of five whose gap can be visited today: a `ux-copy` skill that is instructions only, in a repository already visited once, with no library page on product microcopy. Vale's organisation publishes agent tools with a paid hosted server; a community Vale server is archived; Crowdin, Lokalise and Phrase document hosted servers behind sign-ins. A win on microcopy would not contradict the earlier `internal-comms` loss (a different seat of the chair). Partial: thirty repositories opened; seven chairs unread. **His:** whether to put the `ux-copy` visit to the Workshop as the first runnable one.
