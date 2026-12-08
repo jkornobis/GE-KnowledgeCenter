@@ -1,7 +1,7 @@
 ---
 type: Method
 title: "Tool gaps by chair — tools a chair's own references name or its work implies that the library has no page for, and the visitor trained on each (User Researcher, Product Owner, Agile Facilitator)"
-description: "A study, one chair at a time, of the tools the library does not yet page that a chair could gain, led by the visitors trained on them; the chairs read so far are the QA Engineer, whose references name two tools with no page (Pact, Chromatic), with a candidate and a neighbour's added from search, the Accessibility Specialist, whose three gaps have no vendor visitor, the Product Owner, whose gaps are methods served by community skills at scale, the Software Architect, whose only vendor server found is archived, the Content Designer, whose UX-copy gap is the one visitor found that a read-only visit can hold today, and the design pair, whose library is single-vendor and whose motion seam already has a visitor; each gap carries its visitor, address, publisher and form and what was read; a study that proposes nothing for the register and tiers nothing"
+description: "A study, one chair at a time, of the tools the library does not yet page that a chair could gain, led by the visitors trained on them; the chairs read so far are the QA Engineer, whose references name two tools with no page (Pact, Chromatic), with a candidate and a neighbour's added from search, the Accessibility Specialist, whose three gaps have no vendor visitor, the Product Owner, whose gaps are methods served by community skills at scale, the Software Architect, whose only vendor server found is archived, the Content Designer, whose UX-copy gap is the one visitor found that a read-only visit can hold today, and the design pair, whose library is single-vendor and whose motion seam already has a visitor; each gap carries its visitor, address, publisher and form and what was read; a study that proposes nothing for the register and tiers nothing; ten of the twelve chairs read in all, the Reliability Engineer's vendor servers needing an instance the library does not know the estate runs"
 status: draft
 card: none
 serves: [User Researcher, Product Owner, Agile Facilitator, QA Engineer]
@@ -15,7 +15,7 @@ sources:
 
 # Tool gaps by chair
 
-Audited 2026-12-08 by User Researcher against https://github.com/pactflow/pactflow-agent-skills (**partial**: thirty-eight repositories were opened through the GitHub API, existence, owner, licence, last push and top-level folder names read; **everything else is a search result that was not opened**; no skill was installed, run or read for content; seven chairs of twelve).
+Audited 2026-12-08 by User Researcher against https://github.com/pactflow/pactflow-agent-skills (**partial**: forty-four repositories were opened through the GitHub API, existence, owner, licence, last push and top-level folder names read; **everything else is a search result that was not opened**; no skill was installed, run or read for content; ten chairs of twelve).
 
 Re-audit: 30 days — measured, the same fast clock as `chairs/tool-visitor-address-list.md`
 
@@ -138,9 +138,28 @@ A **gap** is a tool that the chair's field references name, or that its work imp
 
 **What this adds.** (1) **Most of these visual tools are already on the surface this session runs on**: a published-page tool, a chart connector, and diagram guidance in Figma's own skills. The gap for GE is therefore less a missing tool than **a missing page on when to draw**: nothing in the library says *a layout, proportion or comparison is drawn, not described*. That is his Score Key's *show, don't tell* with no method behind it. (2) **For the files that last, the vendor visitors are the two diagram tools**, not the chart ones. (3) **Whether to write that page is his**; the study proposes nothing.
 
+## Software Engineer, Reliability Engineer and User Researcher
+
+**What the seats already have.** Software Engineer: `git`, `zod`, `vitest`, `storybook` and two tool-backed directory visitors (`superpowers`, Trail of Bits). Reliability Engineer: `opentelemetry` and `postmortem-writing` (visited, preferred, the less accurate draft). User Researcher: `web-research`, `pdf-reading`, `context7` and `user-interview-synthesis` (worth jamming with). **The Software Engineer's linter and formatter gap is read in `method/agent-rules-per-language.md`**, not repeated here.
+
+| Chair | Gap | Visitor trained on it | Address | Publisher | Form | Read |
+|---|---|---|---|---|---|---|
+| Software Engineer | **tRPC**, named in the chair's references, no page | **The project's own agent skills**, which its documentation page lists and which a package-manager command loads; community skills also exist | https://github.com/trpc/trpc | Vendor | instructions, loaded by a command | **opened**: live, MIT, last push 2026-12-08; the documentation page answers 200; the loading command is search only |
+| Reliability Engineer | **Grafana, with Prometheus and Loki queries** | **Grafana Labs' own MCP server**, which runs queries against the datasources of an instance | https://github.com/grafana/mcp-grafana | Vendor | tool-backed | **opened**: live, Apache-2.0, last push 2026-12-08 |
+| Reliability Engineer | **Sentry** (errors) | A hosted remote server with OAuth, from the vendor; the repository address answers *moved permanently* and was not followed | the vendor's documentation, not a repository | Vendor | tool-backed | **search only** |
+| Reliability Engineer | **Kubernetes**, named *Critical* in the chair's references | **No Kubernetes-project server found.** Community servers by an organisation and by an individual, both live | https://github.com/containers/kubernetes-mcp-server | Community | tool-backed | **opened (metadata)**: live, Apache-2.0, last push 2026-12-08; the second live, MIT, 2026-12-07 |
+| User Researcher | **Literature search and reference management** (Zotero, arXiv, OpenAlex) | **No official server found from any of them**; community servers only | https://github.com/54yyyu/zotero-mcp | Community | tool-backed | **opened (metadata)**: live, MIT, last push 2026-12-02; the rest search only |
+
+### What the three rows show
+
+1. **The Reliability Engineer has the most vendor servers of any chair read** (Grafana, Sentry), and **both need a running instance** to call. **Whether the estate runs Grafana or Sentry is not in this library**, so neither is a gap yet: it is a candidate that waits on a fact about the estate.
+2. **The Software Engineer's one new gap, tRPC, is instructions loaded by a command**, which makes it a candidate for a read-only visit once the command is understood, but **the chair's references name it and no estate repository was found to use it** (the four local clones were not searched for it, which would settle it).
+3. **The User Researcher's literature tools are community work throughout**, the same state as the Forgejo and Wekan rows of the address list: nothing from the projects themselves, so the vetting is the work.
+4. **Ten of the twelve chairs are now read.** The Agile Facilitator's tools are the harness itself (`tools/mcp-and-subagents.md`), and the Agile Auditor's seat is read in `chairs/chair-tools-and-visitors.md` and waits on the Workshop (`GE-Workshop#448`), so neither gets a gap table here.
+
 ## What this does not do
 
-It does not add a row to the register, create a tool page or tier a skill. It does not say any of these visitors is right: a visitor's accuracy is never trusted (`method/when-to-call-a-visitor.md`). **A claim of absence, such as *no vendor skill found*, means not found in one standard search**, not that none exists. Five chairs are not read.
+It does not add a row to the register, create a tool page or tier a skill. It does not say any of these visitors is right: a visitor's accuracy is never trusted (`method/when-to-call-a-visitor.md`). **A claim of absence, such as *no vendor skill found*, means not found in one standard search**, not that none exists. Two chairs are not tabled here (the Agile Facilitator and the Agile Auditor, for the reasons in the last section).
 
 ## What would test it
 
