@@ -1,7 +1,7 @@
 ---
 type: Method
 title: "The address list — for each tool the library pages, which visitor to call and where it lives (User Researcher, Product Owner, Agile Facilitator)"
-description: "A list keyed by tool, not by chair: for the tools the library already pages, the skill or server trained on that tool, its address, who publishes it, its form and what was read at the address; written to hold only what GE needs to call a visitor and nothing of how the tool works, since the visitor holds that; with the finding that six of the thirteen rows have a vendor-published agent surface, that the Jira one carries sixteen skills, and that the rest are community work to be read before use"
+description: "A list keyed by tool, not by chair: for the tools the library already pages, the skill or server trained on that tool, its address, who publishes it, its form and what was read at the address; written to hold only what GE needs to call a visitor and nothing of how the tool works, since the visitor holds that; with the finding that eight of the eighteen rows have a vendor-published agent surface, that the Jira one carries sixteen skills, and that the rest are community work to be read before use"
 status: draft
 card: none
 serves: [User Researcher, Product Owner, Agile Facilitator, Software Architect]
@@ -19,11 +19,11 @@ sources:
 
 # The address list
 
-Audited 2026-12-08 by User Researcher against https://github.com/atlassian/atlassian-mcp-server (**partial**: four repositories were opened through the GitHub API, their existence, owner type, licence, last push and folder names read; **every other row rests on a web search result that was not opened, and says so in its last column**; no skill was installed, run or read for its content).
+Audited 2026-12-08 by User Researcher against https://github.com/atlassian/atlassian-mcp-server (**partial**: nineteen repositories and one documentation address were opened through the GitHub API or a status call, their existence, owner type, licence, last push and folder names read; **every claim not marked opened rests on a web search result that was not opened, and says so in its last column**; no skill was installed, run or read for its content).
 
 Re-audit: 30 days — measured, the skills ecosystem moved faster than this library's other pages (a repository archived in September, Playwright's own pages restructured in the autumn)
 
-Written 2026-12-08 on the Composer's order, in his words: *"Jam with visitor, and write only the musical theory needed to GE works with them"* (Composer, 2026-12-08, untraced). **So this page is an address book and not a manual.** It says which visitor to call for a tool and where it lives; how the tool works is the visitor's to hold, and `chairs/skill-directory.md` is where a visit's result goes.
+Written 2026-12-08 and completed the same day on the Composer's order, in his words: *"Jam with visitor, and write only the musical theory needed to GE works with them"* (Composer, 2026-12-08, untraced). **So this page is an address book and not a manual.** It says which visitor to call for a tool and where it lives; how the tool works is the visitor's to hold, and `chairs/skill-directory.md` is where a visit's result goes.
 
 ## How to read a row
 
@@ -48,14 +48,19 @@ Written 2026-12-08 on the Composer's order, in his words: *"Jam with visitor, an
 | Style Dictionary and Tokens Studio (`tools/style-dictionary.md`, `tools/tokens-studio.md`) | Design Engineer | **No vendor visitor found.** Community: a Style Dictionary skill, a token-build skill, an MCP server for Tokens Studio files and a bridge plugin | https://github.com/dylantarre/design-system-skills | Community | instructions and tool-backed | **opened (metadata)** for the first: last push 2025-12-30 |
 | Sigstore cosign (`tools/sigstore-cosign.md`) | Software Architect | **No project visitor found.** Chainguard signs the skills it publishes with Sigstore and documents how to verify one; community cosign skills exist | Chainguard's documentation, *Verifying skills* | Community and a vendor of a related product | instructions | search only |
 | Context7 (`tools/context7.md`) | User Researcher | **The server itself advertises a skills-serving extension**; what it returns is not determined (`tools/context7.md`, re-audit of 2026-12-08) | https://mcp.context7.com/mcp | Vendor | tool-backed | **called** (handshake only) |
+| Git (`tools/git.md`) | Software Engineer | The MCP project's `git` server for local operations; GitHub's own server is for the platform and not for git | https://github.com/modelcontextprotocol/servers | The MCP project | tool-backed | **opened (metadata and folder names)**: live, last push 2026-12-08, a `git` folder present; no skill for git found |
+| Zod (`tools/zod.md`) | Software Engineer | **No project skill found.** Zod hosts a documentation file written for models; many community skills wrap it | https://zod.dev/llms.txt | Vendor (a docs file, not a skill) and community | none | **opened (status only)**: answers 200; the community skills are search only |
+| PDF reading (`tools/pdf-reading.md`) | User Researcher | The `pdf` skill: a `SKILL.md`, `FORMS.md`, `REFERENCE.md`, a licence file and a `scripts` folder | https://github.com/anthropics/skills | Vendor (the model's own maker) | bundles scripts | **opened**: live, last push 2026-12-04; **one search result says these document skills are not available in Claude Code and another that the licence is source-available; neither was checked** |
+| Web research (`tools/web-research.md`) | User Researcher | Search servers from four vendors: Brave (runs locally, needs a key), Exa (a keyless tier is claimed), Tavily, Firecrawl (a keyless tier is claimed) | https://github.com/brave/brave-search-mcp-server | Vendor, each | tool-backed | **opened (metadata)** for Brave, Exa, Tavily and Firecrawl: all live, MIT, last pushes between 2026-11-18 and 2026-12-08; the keyless claims are search only |
+| Amazon Quick (`tools/amazon-quick.md`) | User Researcher, Product Owner | **No visitor for Quick itself found.** Quick takes MCP servers as actions (Atlassian's among them) and has skills in its desktop app | the vendor's documentation, search only | Vendor | host | search only |
 
-**Not searched, and so not on the list:** git, Zod, pdf reading, web research, Claude Desktop, Cowork, Amazon Quick, the MCP and subagents page, and the three Figma pages beyond the first. An empty row is not a finding that no visitor exists.
+**Not on the list:** Claude Desktop and Cowork, which are hosts that load skills and not tools a visitor is trained on; the MCP and subagents page, whose visitor, `mcp-builder`, is already a row of `chairs/skill-directory.md`; and the Figma pages beyond the first, which share its row. An empty row is not a finding that no visitor exists.
 
 ## What the list shows
 
-1. **Six of the thirteen rows have a vendor-published agent surface**: Jira, Figma, Playwright, i18next, axe-core and, its home unsettled, Storybook. **The Jira one is the largest read: sixteen skill folders**, which answers the question that started this list: yes, Atlassian publishes skills for its own server, in the same repository.
+1. **Eight of the eighteen rows have a vendor-published agent surface**: Jira, Figma, Playwright, i18next, axe-core, PDF reading, web research and, its home unsettled, Storybook. **Seven have none**: Forgejo, Wekan, OpenTelemetry, Vitest, the token tools, cosign and Zod, whose project offers a documentation file for models and no skill. The other three are a reference server (git), a server that advertises skills (Context7) and a host with no visitor of its own (Amazon Quick). **The Jira one is the largest read: sixteen skill folders**, which answers the question that started this list: yes, Atlassian publishes skills for its own server, in the same repository.
 2. **Where no vendor publishes, the visitors are one person's repository or a directory listing.** Forgejo, Wekan, Vitest, the token tools and cosign are in that state. **A directory listing is not a repository**: one listing in this search pointed at a skill whose own scanner warned about writes on a live system.
-3. **A tool-backed visitor cannot be visited in the read-only box.** Seven of the thirteen rows are tool-backed outright (Jira, Playwright, axe-core, Storybook, Forgejo, Wekan, Context7), so the code-running box that `GE-Workshop#440` asks for decides how many of these can be measured at all.
+3. **A tool-backed visitor cannot be visited in the read-only box.** Nine of the eighteen rows are tool-backed outright (Jira, Playwright, axe-core, Storybook, Forgejo, Wekan, Context7, git and web research), so the code-running box that `GE-Workshop#440` asks for decides how many of these can be measured at all.
 4. **Two rows move quickly.** Storybook's repository was archived in September; Playwright now points agents to the command line before its server. Hence the 30-day clock.
 
 ## What this page does not do
