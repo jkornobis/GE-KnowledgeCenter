@@ -1,7 +1,7 @@
 ---
 type: Method
 title: "Agent rules per language — the rule-and-its-enforcer shape of a project's agent file, and choosing a formatter and linter by a count and a toolchain default instead of a recommendation (Software Engineer, Software Architect, Agile Auditor)"
-description: "A study of the Composer's pointer to a project's agent file whose twenty hard rules each name the command that enforces them, and of what a library of such rules per language would hold: the shape (a rule with no enforcer is a wish), a first table of formatter and linter by language with weekly download counts read from the package registries on one date, the toolchain's own tools where the language's organisation ships them, and the case of one tool adopted on a friend's word, read against the counts; a study that rules nothing, with one scan of the most-starred repositories of fifteen languages for an agent file and the tools they name, and the estate's own languages counted"
+description: "A study of the Composer's pointer to a project's agent file whose twenty hard rules each name the command that enforces them, and of what a library of such rules per language would hold: the shape (a rule with no enforcer is a wish), a first table of formatter and linter by language with weekly download counts read from the package registries on one date, the toolchain's own tools where the language's organisation ships them, and the case of one tool adopted on a friend's word, read against the counts; a study that rules nothing, with one scan of the most-starred repositories of fifteen languages for an agent file and the tools they name, and the estate's own languages counted, and five TypeScript projects' agent files read in full with what they share: every rule names its check, baselines that only shrink, generated files listed by path"
 status: draft
 card: none
 serves: [Software Engineer, Software Architect, Agile Auditor, QA Engineer]
@@ -15,7 +15,7 @@ sources:
 
 # Agent rules per language
 
-Audited 2026-12-08 by User Researcher against https://github.com/tangency-labs/solidcraft/blob/main/AGENTS.md (**partial**: the one agent file read in full; eight repositories read through the GitHub API; 732 repositories scanned for an agent file; download counts read from two package registries for one week; **no tool was installed or run, no agent file other than the first was read beyond a text search for tool names, and Go, Java, Ruby and the other families are counted but not read**).
+Audited 2026-12-08 by User Researcher against https://github.com/tangency-labs/solidcraft/blob/main/AGENTS.md (**partial**: six agent files read in full (the Composer's pointer and five TypeScript projects); eight repositories read through the GitHub API; 732 repositories scanned for an agent file; download counts read from two package registries for one week; **no tool was installed or run, no agent file outside these six was read beyond a text search for tool names, and Go, Java, Ruby and the other families are counted but not read**).
 
 Re-audit: 30 days — measured, tool adoption and release pace move inside a month (a tool named below published a release five days before this reading)
 
@@ -68,7 +68,7 @@ The file he pointed to is a project's rules for agents, 62 lines. **Two parts:**
 
 **What it shows.** (1) **Each language family has a visible default** in what its own projects write down: `clippy` and `cargo fmt` for Rust, `golangci-lint` and `gofmt` for Go, `rubocop` for Ruby, `phpstan` for PHP, `spotless` and `checkstyle` for Java. (2) **Python's files name `ruff` and never `black`**, which agrees with the registry count above. (3) **For TypeScript the agent files name `oxlint` (7) well ahead of `biome` (2)**, again agreeing with the registry order. **That is two independent measures pointing the same way**, though both are about popularity and neither is about fit. (4) **Test runners recur more than formatters**: the file most often says *how to check*, which is the shape the study found worth keeping.
 
-**What it does not show.** Whether a rule is followed; whether the file was written by a person or by an agent (several of the most-starred carry files that are agent products themselves); which of these projects is a model to copy. The next read, if wanted, is to open the five or six best files of one family in full, which this page did not do.
+**What it does not show.** Whether a rule is followed; whether the file was written by a person or by an agent (several of the most-starred carry files that are agent products themselves); which of these projects is a model to copy. The five best files of one family, TypeScript, are read in the next section; the other families are counted and not read.
 
 ## The estate's own languages
 
@@ -82,6 +82,27 @@ Read from the tracked files of four local clones on 2026-12-08, by extension (th
 | The watcher | Markdown 355, Python 35, Astro 17, JavaScript modules 16, TypeScript 11 |
 
 **No clone tracks a formatter or linter configuration file** (no Biome, ESLint, Prettier or Ruff file, no editor config, no shell-check file; the package manifests were not read for inline settings). **One has an agent file** (the Workshop's documentation site), and it has a `check` script that runs the Astro checker. **So the estate writes JavaScript modules, TypeScript, Astro, Python and shell, and enforces none of their style by a tracked file.** For those families the registry counts read the same day are: Astro's own checker 7.0 million weekly against 2.0 for the community Prettier plugin; `markdownlint-cli2` 3.4 million; and for shell the `shellcheck` and `shfmt` repositories are both live (last pushes 2026-12-03 and 2026-12-07). A table for them is the next step, not this page's.
+
+## Five TypeScript files, read in full
+
+**Chosen by popularity among the TypeScript projects that are not themselves agent products**, so a project with an established contribution process: n8n (25 KB), Playwright (11 KB), Supabase (7 KB), Immich (2.5 KB) and Angular (2 KB). Read on 2026-12-08, in full. Each row says what the file names; **the last column is what it enforces, in the file's own words, by a command or a check.**
+
+| Project | Formatter and linter it names | The rule, and what enforces it |
+|---|---|---|
+| n8n | **Biome for formatting, Oxlint, Vize for Vue templates, ESLint for the node packages, lefthook hooks** | Layered ESLint configs, one per package kind; a CI *code-health* check rejects a package that turns a rule down, with existing debt in a baseline file that **only shrinks**; encryption rules enforced in CI and not silenceable by a disable comment |
+| Playwright | ESLint and `tsc`, run together by one command | `npm run flint` before a PR and never before each commit; **import boundaries declared in `DEPS.list` files, checked by the same command**; every dependency version at least seven days old |
+| Supabase | **`oxfmt` for formatting**, a lint step, `typos` | Lint ratchets (*warning counts cannot increase*); named exports only, *lint-enforced*; generated files never hand-edited, with a path list |
+| Immich | None named: every task runs through one task runner | *Never hand-edit* a listed set of generated files; a CI job fails if the API clients are stale; a translation file kept key-sorted by a CI job |
+| Angular | `pnpm lint` | Standalone components by default in tests; an *act, wait, assert* pattern instead of manual change detection |
+
+**What the five (with SolidCraft's, six) share.**
+1. **Every rule that matters names its check**, or points to the page that does. The two files that do not (Immich's *no comments*, Angular's test style) are the shortest.
+2. **A baseline that only shrinks** (n8n, Supabase, SolidCraft): a check may be added to old code without failing it, so long as the count of exceptions never grows. **That is how a rule becomes enforceable on a codebase that already breaks it.**
+3. **Generated files are listed by path and forbidden to hand-edit** (Supabase, Immich, SolidCraft).
+4. **The file is split by directory**: a short root file and nested ones read before touching that folder (n8n, Immich, Supabase, SolidCraft).
+5. **Two of the five name the newer tools** (n8n runs Biome, Oxlint and ESLint together; Supabase formats with `oxfmt`), Playwright names ESLint alone, and Immich and Angular name no tool; **none of the five names the most-downloaded pair, Prettier with ESLint, together.** So a count of downloads and what a large project writes down are not the same measure, and the second is the one an agent reads.
+
+**Two rules that go against the usual agent default.** Immich forbids LLM-generated pull requests and agent-written titles, descriptions and comments. **Playwright revokes, by name, the attribution footers that coding agents add by default** (a `Co-Authored-By` trailer, a *generated with* line) *in every artifact*, and forbids pushing without an explicit instruction to push. **A project's own file wins over an agent's default in that project**; any instance of this estate working in such a repository should read the file before its first commit, which is the same discipline as reading a repository's template before opening a pull request.
 
 ## What a library of these rules would hold
 
