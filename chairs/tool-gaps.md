@@ -1,7 +1,7 @@
 ---
 type: Method
 title: "Tool gaps by chair — tools a chair's own references name or its work implies that the library has no page for, and the visitor trained on each (User Researcher, Product Owner, Agile Facilitator)"
-description: "A study, one chair at a time, of the tools the library does not yet page that a chair could gain, led by the visitors trained on them; the chairs read so far are the QA Engineer, whose references name two tools with no page (Pact, Chromatic), with a candidate and a neighbour's added from search, the Accessibility Specialist, whose three gaps have no vendor visitor, and the Product Owner, whose gaps are methods served by community skills at scale; each gap carries its visitor, address, publisher and form and what was read; a study that proposes nothing for the register and tiers nothing"
+description: "A study, one chair at a time, of the tools the library does not yet page that a chair could gain, led by the visitors trained on them; the chairs read so far are the QA Engineer, whose references name two tools with no page (Pact, Chromatic), with a candidate and a neighbour's added from search, the Accessibility Specialist, whose three gaps have no vendor visitor, the Product Owner, whose gaps are methods served by community skills at scale, and the Software Architect, whose only vendor server found is archived; each gap carries its visitor, address, publisher and form and what was read; a study that proposes nothing for the register and tiers nothing"
 status: draft
 card: none
 serves: [User Researcher, Product Owner, Agile Facilitator, QA Engineer]
@@ -15,7 +15,7 @@ sources:
 
 # Tool gaps by chair
 
-Audited 2026-12-08 by User Researcher against https://github.com/pactflow/pactflow-agent-skills (**partial**: sixteen repositories were opened through the GitHub API, existence, owner, licence, last push and top-level folder names read; **everything else is a search result that was not opened**; no skill was installed, run or read for content; three chairs of twelve).
+Audited 2026-12-08 by User Researcher against https://github.com/pactflow/pactflow-agent-skills (**partial**: twenty-five repositories were opened through the GitHub API, existence, owner, licence, last push and top-level folder names read; **everything else is a search result that was not opened**; no skill was installed, run or read for content; four chairs of twelve).
 
 Re-audit: 30 days — measured, the same fast clock as `chairs/tool-visitor-address-list.md`
 
@@ -76,9 +76,26 @@ A **gap** is a tool that the chair's field references name, or that its work imp
 2. **The tool-backed gaps need a sign-in.** Linear's and Notion's servers use OAuth; a non-interactive session cannot run it, the same wall as the Figma connector (`GE-KnowledgeCenter#286`). **They are gaps only if the Composer's estate adopts the tools**, which nothing here says.
 3. **The chair already has a ranking method.** By his rule a family with an acting method and one to expose results is not a place to call a visitor; the Product Owner's gap is therefore **narrower than the table suggests** and the first case to test is the Jira plan, not a RICE skill.
 
+## Software Architect
+
+**What the seat already has.** `sigstore-cosign` as its tool page, five directory visitors (`mcp-builder`, `adr-skill`, `documentation-and-adrs`, `architecture-decision-records`, and `get-shit-done`, shared), one visited and judged *not needed where the family has a method*. **Its references name practices more than products** (DORA, trunk-based development, supply-chain integrity with SLSA and SBOM, MADR, the EU Cyber Resilience Act, SemVer with Conventional Commits automation) and one of them, *governance for AI-generated code*, points to the agent file format that `method/agent-rules-per-language.md` studies.
+
+| Gap | Why it is a gap | Visitor trained on it | Address | Publisher | Form | Read |
+|---|---|---|---|---|---|---|
+| **SBOM and vulnerability scanning** (Syft, Grype, Trivy) | The references name SBOMs as an operational duty under the Cyber Resilience Act; the library pages no scanner | **Anchore's own MCP server for Grype exists and is archived** (last push 2025-08-29). For Syft, one community skill covers Syft and Trivy commands; Trivy's organisation shows no server or skill by name | https://github.com/anchore/grype-mcp | Vendor (archived); community for the skills | tool-backed | **opened**: archived, licence not asserted, last push 2025-08-29; Syft, Trivy repositories live (last pushes 2026-12-04 and 2026-12-08); the skill is search only |
+| **Release versioning** (Changesets, release-please) | *SemVer plus Conventional Commits automation* is in the references; the Software Architect's own references list Changesets | **None from either project found.** Several community skills for each; one lists a third-party scanner rating, another a flag for prompt injection from reading a project folder | https://github.com/changesets/changesets | Community | instructions | **opened (metadata)**: live, MIT, last push 2026-12-07; release-please live, Apache-2.0, last push 2026-12-04; the skills are search only |
+| **Supply-chain provenance** (SLSA) | Named *Critical* in the references; the library pages cosign, which signs, and no tool that reads a provenance claim | **None found** | https://github.com/slsa-framework/slsa | The framework's own | none | **opened (metadata)**: live, last push 2026-12-07 |
+| **Architecture diagrams as code** (C4 with Structurizr) | **Not named by the references**: a candidate from search | Community skills and servers only; **no Structurizr server or skill by name in its organisation**; one popular skill repository was last pushed 2026-03-05 | https://github.com/structurizr/structurizr | Community | instructions and tool-backed | **opened (metadata)**: Structurizr live, Apache-2.0, last push 2026-12-07; `softaworks/agent-toolkit` live, MIT, last push **2026-03-05**, nine months idle; the rest search only |
+
+### What the Software Architect's rows show
+
+1. **The only vendor MCP server found for this seat is archived**, which is the first row of the study where *vendor-published* does not mean *maintained*. The address list says *vendor* and *live* separately for the same reason.
+2. **Three of the four gaps have no vendor visitor at all.** The seat's skills come from individuals, and one of the search results carries a flag for prompt injection on a release skill, which is exactly what his *accuracy is never trusted* ruling is for.
+3. **The chair's references already point to the thing the study just measured**: *governance for AI-generated code* links the agent file format. A project's own rules file is this chair's artifact as much as the Software Engineer's, so the handoff on `GE-Workshop#450` serves this seat too.
+
 ## What this does not do
 
-It does not add a row to the register, create a tool page or tier a skill. It does not say any of these visitors is right: a visitor's accuracy is never trusted (`method/when-to-call-a-visitor.md`). **A claim of absence, such as *no vendor skill found*, means not found in one standard search**, not that none exists. Nine chairs are not read.
+It does not add a row to the register, create a tool page or tier a skill. It does not say any of these visitors is right: a visitor's accuracy is never trusted (`method/when-to-call-a-visitor.md`). **A claim of absence, such as *no vendor skill found*, means not found in one standard search**, not that none exists. Eight chairs are not read.
 
 ## What would test it
 

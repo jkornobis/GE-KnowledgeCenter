@@ -3065,3 +3065,7 @@ At his choice, the best files of one family opened in full (n8n, Playwright, Sup
 ## 2026-12-08 — Tool gaps, the Product Owner
 
 Third chair added to `chairs/tool-gaps.md`. **Found:** the chair's references name methods (RICE, opportunity solution trees, jobs to be done), not tools, so its gaps are methods served by community skills at scale: one repository lists at least a thousand skill folders, holds the visited and approved `user-interview-synthesis`, and holds a RICE skill of a different form (bundles scripts), so that result does not carry over. Linear and Notion have official servers with OAuth but are neither named by the chair nor used by the estate. The chair already has a ranking method, so its gap is narrower than the table suggests and the Jira plan (GE-Workshop#449) is the first case. Partial: sixteen repositories opened in all; nine chairs unread.
+
+## 2026-12-08 — Tool gaps, the Software Architect
+
+Fourth chair added to `chairs/tool-gaps.md`. **Found:** the only vendor MCP server found for the seat (Anchore's, for the Grype scanner) is **archived**, the first case where vendor-published does not mean maintained; release versioning and C4 diagrams have community skills only, one release skill flagged by a third-party scanner for prompt injection; SLSA has no visitor. The chair's references already point to the agent-file format studied today, so GE-Workshop#450 serves this seat too. Partial: twenty-five repositories opened in all; eight chairs unread.
