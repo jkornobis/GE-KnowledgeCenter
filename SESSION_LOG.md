@@ -3093,3 +3093,7 @@ Software Engineer (tRPC: vendor skills, instructions), Reliability Engineer (Gra
 ## 2026-12-08 — The tool-gap study, re-pointed at the machine
 
 On his word that the estate may not want the candidates, the study was checked against what one machine runs (a read-only listing of names). **Found:** none of the five candidates is present, so they are dropped; the machine runs tools no library page covers, one with an official visitor. **Why the table is not here:** this library is public and carries nothing about an estate, so the table was filed with its owner (jkosvr-tower#114), a correction of my first plan, which was to tabulate it in a page. **The method is the finding:** begin a gap study from what runs, and read a chair's references for what it should know. His: which running tool gets a page first (Excalidraw proposed).
+
+## 2026-12-08 — tools/excalidraw (new tool page)
+
+On his yes: the first running tool to get a page, written only from the project's own repositories (the server's README read in full, metadata, one Context7 lookup), nothing from any machine. **Found:** the official server is an MCP App hosted by the vendor, or installed locally, or deployed by you; it needs a client that renders MCP Apps (not determined for this surface); the server repository carries no licence in its metadata and its last push is nine months old; no defect or friction was read. Partial, said on the page. **His:** whether to adopt it and where drawings are kept.
