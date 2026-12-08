@@ -1,7 +1,7 @@
 ---
 type: Method
 title: "Tool gaps by chair — tools a chair's own references name or its work implies that the library has no page for, and the visitor trained on each (User Researcher, Product Owner, Agile Facilitator)"
-description: "A study, one chair at a time, of the tools the library does not yet page that a chair could gain, led by the visitors trained on them; the chairs read so far are the QA Engineer, whose references name two tools with no page (Pact, Chromatic), with a candidate and a neighbour's added from search, the Accessibility Specialist, whose three gaps have no vendor visitor, the Product Owner, whose gaps are methods served by community skills at scale, the Software Architect, whose only vendor server found is archived, and the Content Designer, whose UX-copy gap is the one visitor found that a read-only visit can hold today; each gap carries its visitor, address, publisher and form and what was read; a study that proposes nothing for the register and tiers nothing"
+description: "A study, one chair at a time, of the tools the library does not yet page that a chair could gain, led by the visitors trained on them; the chairs read so far are the QA Engineer, whose references name two tools with no page (Pact, Chromatic), with a candidate and a neighbour's added from search, the Accessibility Specialist, whose three gaps have no vendor visitor, the Product Owner, whose gaps are methods served by community skills at scale, the Software Architect, whose only vendor server found is archived, the Content Designer, whose UX-copy gap is the one visitor found that a read-only visit can hold today, and the design pair, whose library is single-vendor and whose motion seam already has a visitor; each gap carries its visitor, address, publisher and form and what was read; a study that proposes nothing for the register and tiers nothing"
 status: draft
 card: none
 serves: [User Researcher, Product Owner, Agile Facilitator, QA Engineer]
@@ -15,7 +15,7 @@ sources:
 
 # Tool gaps by chair
 
-Audited 2026-12-08 by User Researcher against https://github.com/pactflow/pactflow-agent-skills (**partial**: thirty repositories were opened through the GitHub API, existence, owner, licence, last push and top-level folder names read; **everything else is a search result that was not opened**; no skill was installed, run or read for content; five chairs of twelve).
+Audited 2026-12-08 by User Researcher against https://github.com/pactflow/pactflow-agent-skills (**partial**: thirty-one repositories were opened through the GitHub API, existence, owner, licence, last push and top-level folder names read; **everything else is a search result that was not opened**; no skill was installed, run or read for content; seven chairs of twelve).
 
 Re-audit: 30 days — measured, the same fast clock as `chairs/tool-visitor-address-list.md`
 
@@ -109,9 +109,25 @@ A **gap** is a tool that the chair's field references name, or that its work imp
 2. **His rule also predicts a limit.** The family already holds a method for messages to him, and `internal-comms` lost to it. A visit on microcopy for a *product* tests a different seat of the same chair; **a win there would not contradict the earlier loss**, and the page should not claim it would.
 3. **Two of the three gaps need a sign-in or a subscription** (Vale's hosted server, the translation platforms), the same wall as the Figma connector and Linear's server. **The Vale engine itself is free**; only the hosted server is paid.
 
+## UX Designer and Design Engineer
+
+**Read together, as the Composer's key pairs them** (the Design Engineer never plays alone). Neither has a field-references file in this library, so **the basis here is the lever register's *seams* and the tool pages, not the chair's own claim**. **What the seats already have:** four Figma pages for the UX Designer, `style-dictionary`, `tokens-studio` and `storybook` for the Design Engineer, and the visitors `frontend-design` (visited, *worth jamming with, for visual design*) and `web-artifacts-builder` (bundles scripts, unvisited).
+
+| Gap | Why it is a gap | Visitor trained on it | Address | Publisher | Form | Read |
+|---|---|---|---|---|---|---|
+| **Penpot**, the open-source design tool | **Not mentioned anywhere in this library** (a search of every page finds nothing); every design-tool page here is one vendor's. A candidate, not a claim by either chair | **An official MCP server lives in the project's own repository** (a folder at its root); it runs as a plugin inside Penpot, needs a key from the integrations panel, and is described as free and open. Community servers exist; one was archived and folded into the main repository | https://github.com/penpot/penpot | Vendor | tool-backed | **opened**: live, MPL-2.0, last push 2026-12-08, a folder named for the server at its root; the setup steps are search only |
+| **Motion as data** (the register's seam) | The register says this seam *exists*, with a transition crossing as parameters and not as a subject | **Already covered by a visitor, on the Figma side**: the vendor's repository holds skills named for using and implementing motion, among eighteen skill folders | https://github.com/figma/mcp-server-guide | Vendor | instructions for a tool-backed server | **opened**: the eighteen folder names read; needs the connector that the Library's session cannot sign in to (`GE-KnowledgeCenter#286`) |
+| **A component library served to agents** | The Design Engineer's seam between design and code | Storybook's own addon (on the address list); a design-system server for one component kit and a registry server are **community** only | https://github.com/storybookjs/storybook | Vendor for the first; community for the rest | tool-backed | **opened (metadata)** for Storybook, as on the address list; the others are search only |
+
+### What the design pair's rows show
+
+1. **The library's design side is single-vendor.** Four of its design-tool pages are one product's, and a free, open alternative with an **official** server, live and pushed today, is not named once. **Whether the estate wants a second design tool is the Composer's direction and taste call**, not a finding; the study only shows it is a gap in what the library knows.
+2. **The motion seam is the rare one where the visitor already exists**, which is why it is not listed as a gap. Its wall is the same sign-in as every Figma row.
+3. **No visitor for these two chairs is code-running-box ready**: both vendors' servers are tool-backed, so the chair that can run a visit today is still the Content Designer, not either design seat.
+
 ## What this does not do
 
-It does not add a row to the register, create a tool page or tier a skill. It does not say any of these visitors is right: a visitor's accuracy is never trusted (`method/when-to-call-a-visitor.md`). **A claim of absence, such as *no vendor skill found*, means not found in one standard search**, not that none exists. Seven chairs are not read.
+It does not add a row to the register, create a tool page or tier a skill. It does not say any of these visitors is right: a visitor's accuracy is never trusted (`method/when-to-call-a-visitor.md`). **A claim of absence, such as *no vendor skill found*, means not found in one standard search**, not that none exists. Five chairs are not read.
 
 ## What would test it
 
