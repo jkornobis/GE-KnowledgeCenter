@@ -1,7 +1,7 @@
 ---
 type: Method
 title: "Tool gaps by chair — tools a chair's own references name or its work implies that the library has no page for, and the visitor trained on each (User Researcher, Product Owner, Agile Facilitator)"
-description: "A study, one chair at a time, of the tools the library does not yet page that a chair could gain, led by the visitors trained on them; the chairs read so far are the QA Engineer, whose references name two tools with no page (Pact, Chromatic), with a candidate and a neighbour's added from search, the Accessibility Specialist, whose three gaps have no vendor visitor, the Product Owner, whose gaps are methods served by community skills at scale, and the Software Architect, whose only vendor server found is archived; each gap carries its visitor, address, publisher and form and what was read; a study that proposes nothing for the register and tiers nothing"
+description: "A study, one chair at a time, of the tools the library does not yet page that a chair could gain, led by the visitors trained on them; the chairs read so far are the QA Engineer, whose references name two tools with no page (Pact, Chromatic), with a candidate and a neighbour's added from search, the Accessibility Specialist, whose three gaps have no vendor visitor, the Product Owner, whose gaps are methods served by community skills at scale, the Software Architect, whose only vendor server found is archived, and the Content Designer, whose UX-copy gap is the one visitor found that a read-only visit can hold today; each gap carries its visitor, address, publisher and form and what was read; a study that proposes nothing for the register and tiers nothing"
 status: draft
 card: none
 serves: [User Researcher, Product Owner, Agile Facilitator, QA Engineer]
@@ -15,7 +15,7 @@ sources:
 
 # Tool gaps by chair
 
-Audited 2026-12-08 by User Researcher against https://github.com/pactflow/pactflow-agent-skills (**partial**: twenty-five repositories were opened through the GitHub API, existence, owner, licence, last push and top-level folder names read; **everything else is a search result that was not opened**; no skill was installed, run or read for content; four chairs of twelve).
+Audited 2026-12-08 by User Researcher against https://github.com/pactflow/pactflow-agent-skills (**partial**: thirty repositories were opened through the GitHub API, existence, owner, licence, last push and top-level folder names read; **everything else is a search result that was not opened**; no skill was installed, run or read for content; five chairs of twelve).
 
 Re-audit: 30 days — measured, the same fast clock as `chairs/tool-visitor-address-list.md`
 
@@ -93,9 +93,25 @@ A **gap** is a tool that the chair's field references name, or that its work imp
 2. **Three of the four gaps have no vendor visitor at all.** The seat's skills come from individuals, and one of the search results carries a flag for prompt injection on a release skill, which is exactly what his *accuracy is never trusted* ruling is for.
 3. **The chair's references already point to the thing the study just measured**: *governance for AI-generated code* links the agent file format. A project's own rules file is this chair's artifact as much as the Software Engineer's, so the handoff on `GE-Workshop#450` serves this seat too.
 
+## Content Designer
+
+**What the seat already has.** `i18next` as its tool page (the FR/EN parity engine) and two directory visitors: `internal-comms` (visited, *not needed where the family has a method*, since the family holds his rules for what reaches him) and `brand-guidelines` (unvisited). **Its references name** plain language (ISO 24495), cognitive accessibility, inclusive terminology, a governed termbase, localization engineering and voice and tone with measurable readability.
+
+| Gap | Why it is a gap | Visitor trained on it | Address | Publisher | Form | Read |
+|---|---|---|---|---|---|---|
+| **UX copy**: microcopy, error messages, empty states, voice and tone | Named in the references; **the library holds no page on product microcopy**, only his rules for messages to him | A `ux-copy` skill in the same repository as the Accessibility Specialist's visited `accessibility-review`; a community `ux-writing-skill` by a named content designer | https://github.com/anthropics/knowledge-work-plugins | Vendor (the model's own maker); community for the second | **instructions only** (the folder holds one file) | **opened**: live, Apache-2.0, last push 2026-12-08, the skill folder holds one `SKILL.md` and nothing else; the community one live, MIT, last push **2026-05-26**, six months idle |
+| **Prose linting** (Vale) | The references name voice, terminology and readability as things to *validate*; no linter is paged | **Vale's own organisation publishes agent tools**: skills, a linting hook and a hosted MCP server, **the server being part of a paid product** (without a subscription its calls answer 401, per the repository); a community MCP server for Vale is **archived** | https://github.com/vale-cli/agent-tools | Vendor | bundles scripts, tool-backed | **opened**: live, MIT, last push 2026-12-05; the engine live, MIT, last push 2026-12-05; the community server archived (last push 2025-10-29) |
+| **Translation management** (Crowdin, Lokalise, Phrase) | *Terminology management* and *localization engineering* are named; no platform is paged | **All three document an official hosted MCP server** with a sign-in (a token for one, OAuth for another, regional endpoints for the third); community servers also exist | the vendors' own documentation, not a repository | Vendor, each | tool-backed | **search only**; two guessed repository names answered *not found*, so the vendors' documentation is the address |
+
+### What the Content Designer's rows show
+
+1. **This is the one chair, of four read, whose gap can be visited today.** The `ux-copy` skill is **instructions only**, which the read-only box can hold, and the library has no page on microcopy, which is his rule's case. It needs no code-running box, so **it is the cheapest first visit found in the whole study**, and it would be the first for a visitor from a repository the directory has already visited once.
+2. **His rule also predicts a limit.** The family already holds a method for messages to him, and `internal-comms` lost to it. A visit on microcopy for a *product* tests a different seat of the same chair; **a win there would not contradict the earlier loss**, and the page should not claim it would.
+3. **Two of the three gaps need a sign-in or a subscription** (Vale's hosted server, the translation platforms), the same wall as the Figma connector and Linear's server. **The Vale engine itself is free**; only the hosted server is paid.
+
 ## What this does not do
 
-It does not add a row to the register, create a tool page or tier a skill. It does not say any of these visitors is right: a visitor's accuracy is never trusted (`method/when-to-call-a-visitor.md`). **A claim of absence, such as *no vendor skill found*, means not found in one standard search**, not that none exists. Eight chairs are not read.
+It does not add a row to the register, create a tool page or tier a skill. It does not say any of these visitors is right: a visitor's accuracy is never trusted (`method/when-to-call-a-visitor.md`). **A claim of absence, such as *no vendor skill found*, means not found in one standard search**, not that none exists. Seven chairs are not read.
 
 ## What would test it
 
