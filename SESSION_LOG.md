@@ -3045,3 +3045,7 @@ Five rows added (git, Zod, PDF reading, web research, Amazon Quick); the list no
 ## 2026-12-08 — Tool gaps by chair, the QA Engineer first
 
 The study he clarified: tools a chair could gain that the library does not page, with visitors as the lead. New page `chairs/tool-gaps.md`, grown one chair at a time. **QA Engineer:** two gaps from its own references (Pact, Chromatic), one candidate it has not claimed (mutation testing) and one neighbour's (k6). **Found:** Pact and k6 have vendor visitors (PactFlow's skills, Grafana's skills and server); Chromatic has no vendor skill found; every gap is code- or tool-backed, so the code-running box on GE-Workshop#440 is the common key. **Partial:** eight repositories opened, the rest search results; eleven chairs unread. **His:** the next chair, and whether any gap goes to Tool Discovery.
+
+## 2026-12-08 — Tool gaps, the Accessibility Specialist
+
+Second chair added to `chairs/tool-gaps.md`. **Found:** the three gaps (a real screen reader driven by a program, Pa11y, a Lighthouse audit) have no vendor visitor; the routes are libraries and servers by individuals, one idle ten months. The screen-reader gap needs a screen reader installed on a machine. **The code-running box on GE-Workshop#440 is now confirmed as the common key by two chairs, the two that break without a tool.** Partial: thirteen repositories opened in all, the rest search results; ten chairs unread. **His:** the next chair.
