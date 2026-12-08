@@ -3049,3 +3049,7 @@ The study he clarified: tools a chair could gain that the library does not page,
 ## 2026-12-08 — Tool gaps, the Accessibility Specialist
 
 Second chair added to `chairs/tool-gaps.md`. **Found:** the three gaps (a real screen reader driven by a program, Pa11y, a Lighthouse audit) have no vendor visitor; the routes are libraries and servers by individuals, one idle ten months. The screen-reader gap needs a screen reader installed on a machine. **The code-running box on GE-Workshop#440 is now confirmed as the common key by two chairs, the two that break without a tool.** Partial: thirteen repositories opened in all, the rest search results; ten chairs unread. **His:** the next chair.
+
+## 2026-12-08 — Agent rules per language (study)
+
+On his pointer to a project's agent file, and his note that he chose one linter on a friend's word. Landed as `method/agent-rules-per-language.md`. **Found:** the file's useful shape is *rule, then the command that enforces it* (seventeen of twenty rules name one); a first table by language with registry counts of one week: ruff leads its Python rivals, ESLint and Prettier lead JavaScript, **Biome is a live minority tool** (about fifteen per cent of Prettier's volume, behind oxlint), and Rust's formatter and linter are the toolchain's own. **Partial:** one agent file, eight repositories, two registries; Go not read; the estate's languages are not named here. **His:** which of the estate's languages to read first, and whether the Workshop builds the method into the agent file of one repository (the page's test).
