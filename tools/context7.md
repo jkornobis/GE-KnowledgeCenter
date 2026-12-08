@@ -16,7 +16,7 @@ sources:
 
 # Tool: Context7
 
-Audited 2026-07-20 by User Researcher. MCP-mediated. Provided by Upstash. An MCP server that injects up-to-date, version-specific software-library documentation and code examples into the prompt on demand.
+Audited 2026-12-08 by User Researcher against https://github.com/upstash/context7 (re-audit, **partial: the hosted endpoint was called directly over HTTP with no key; the local stdio route, the `.mcp.json` wiring, the plans page and the pricing were not re-read**; first pass 2026-07-20). *First pass:* audited 2026-07-20 by User Researcher. MCP-mediated. Provided by Upstash. An MCP server that injects up-to-date, version-specific software-library documentation and code examples into the prompt on demand.
 
 Re-audit: 90 days — default, not measured (but this page is separately **owed a real re-audit** regardless of the clock — see "Still owed"; a cadence measures rot, it does not discharge a debt)
 
@@ -35,6 +35,22 @@ Sources verified this session:
 - **The tool-name conflict is resolved: it is `query-docs`** (params `libraryId`, `query`), the repo README's name — *not* the vendor docs' `get-library-docs`. The `UNVERIFIED` mark on that line is lifted.
 
 **Deliberately not re-dated.** A re-audit re-verifies every Critical fact live and updates the `Audited` line; this was two calls made in the course of other work. Pricing, coverage boundary and install paths remain doc-sourced from 2026-07-20. The page is still due a real re-audit.
+
+## Re-audit 2026-12-08 (partial)
+
+**What was run, keyless, from the Library's session:** an MCP handshake against the hosted endpoint `https://mcp.context7.com/mcp`, the tool listing, one `resolve-library-id` call and one `query-docs` call, and the project's latest release on GitHub. **This session has no Context7 server configured**, so the route was the endpoint itself over HTTP, not a connected client.
+
+| Claim | Now, 2026-12-08 | Level |
+|---|---|---|
+| Keyless runtime works | **Holds on the hosted endpoint**: initialise, listing and two tool calls all answered 200 with no key and no rate-limit header | measured |
+| The tools are `resolve-library-id` and `query-docs` (`libraryId`, `query`) | **Confirmed by the server's own listing**: exactly two tools. `resolve-library-id` takes `libraryName` and `query`, both required; `query-docs` takes `libraryId` and `query` (required) and `language` and `version` (optional). **The version field is new to this page** | measured |
+| A call returns real documentation | `resolve-library-id` for *zod* returned `/colinhacks/zod` with *Source Reputation: High* and a benchmark score of 76.53 (the chair page of 2026-07-20 gave 85.79, so **the score has moved**); `query-docs` for `safeParse` returned about 5,000 characters of the project's own docs | measured |
+| Server version | The hosted server reports v4.9.7; the project's latest release is `@upstash/context7-mcp@4.9.7`, published 2026-12-07. **The page's v3.2.4 is two majors behind** | measured |
+| Pricing, plan limits, the coverage boundary, install paths | Not re-read | **not determined** |
+
+**A capability the page does not mention.** The handshake advertises an extension named `io.modelcontextprotocol/skills` with `directoryRead: true`: the server says it can serve skills as well as documentation. **Not called, so what it returns is not determined**, and it matters for how a visitor could reach an agent without a repository clone.
+
+**What this changes.** The two *Still owed* items on the connection are closed for the hosted route only: the keyless call has now run twice, and the tool names rest on a listing. The local stdio route, which `.mcp.json` wires, was not run.
 
 ## What it is (one line)
 
