@@ -157,6 +157,10 @@ A **gap** is a tool that the chair's field references name, or that its work imp
 3. **The User Researcher's literature tools are community work throughout**, the same state as the Forgejo and Wekan rows of the address list: nothing from the projects themselves, so the vetting is the work.
 4. **Ten of the twelve chairs are now read.** The Agile Facilitator's tools are the harness itself (`tools/mcp-and-subagents.md`), and the Agile Auditor's seat is read in `chairs/chair-tools-and-visitors.md` and waits on the Workshop (`GE-Workshop#448`), so neither gets a gap table here.
 
+## Read against one machine
+
+**On 2026-12-08 the candidates that waited on a fact about the estate were checked against what one estate's machine runs and its dependency lists** (a read-only listing of names; no configuration, no credential): **none of Grafana, Sentry, tRPC, Penpot or Vale is present, so they are dropped as gaps** and stay on this page only as the record of why. **The table of what that machine does run, against this library's pages, is not kept here**: this library carries nothing about an estate, so it is filed with its owner. **The method is the finding**: start a gap study from what runs, and use a chair's references to say what it should know, not what it uses.
+
 ## What this does not do
 
 It does not add a row to the register, create a tool page or tier a skill. It does not say any of these visitors is right: a visitor's accuracy is never trusted (`method/when-to-call-a-visitor.md`). **A claim of absence, such as *no vendor skill found*, means not found in one standard search**, not that none exists. Two chairs are not tabled here (the Agile Facilitator and the Agile Auditor, for the reasons in the last section).
