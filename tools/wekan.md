@@ -14,7 +14,7 @@ sources:
 
 # Tool: Wekan
 
-Audited 2026-09-05 by the Worker on a live self-hosted instance (`v11.46` + MongoDB), every
+Audited 2026-12-08 by User Researcher against https://github.com/wekan/wekan (re-audit, **partial: three read-only probes of the running instance and the project's release list; no write was attempted, so claims 2, 3 and 4 below were not re-run, and the instance's own version was not read**; first pass 2026-09-05). *First pass:* audited 2026-09-05 by the Worker on a live self-hosted instance (`v11.46` + MongoDB), every
 capability line executed rather than read. **Independently spot-checked 2026-09-06 by the Library
 instance**, unauthenticated, and by standing up a board through the interface.
 
@@ -35,6 +35,22 @@ calling it. Everything else — route tables, the friction corpus, the webhook w
 resolve it rather than inherit the blank. What answers *where and how* instead is the **running
 instance itself**, which is the only source that proved reliable: the shipped OpenAPI file lists
 routes that do not exist.
+
+## Re-audit 2026-12-08 (partial)
+
+**What was run, from the Library's session, read-only, with the account's own token and no login (so no lockout risk):** an unauthenticated call, a call with a bad token, a call to a route that does not exist, a boards read as the account, and the project's public release list.
+
+| Claim of 2026-09-05 | Now, 2026-12-08 | Level |
+|---|---|---|
+| No token or an invalid one returns **200** carrying `{"error":"Unauthorized"}` | **Changed on the two routes read: HTTP 401 with the same JSON body**, with no token and with a bad one (`/api/user` and the account's boards route). A client checking the status now sees the failure on those routes | measured |
+| A route that does not exist returns **200 and HTML** | **Unchanged**: 200, `text/html`, the application shell | measured |
+| The read after a write is the truth | Not re-run; no write was made | **not determined** |
+| A list created through the API is never drawn; card creation without a swimlane is a 500; writes acknowledged and not performed | Not re-run | **not determined** |
+| The release clock is days, the API clock is years | Release clock confirmed: the latest release is v13.49 (published 2026-12-08), and the 100 most recent releases reach back to v12.48 on 2026-10-15, about two a day. **The API clock was not re-read**: the issue count on the project's repository now reads 0 open, against 283 on the page, and a search on the `API:REST` label returns 0; **why is not determined** (a label rename or tracking moved elsewhere), so the page's figures are marked stale, not corrected | measured / **not determined** |
+
+**One reading left open.** An authenticated call to `/api/user` with the account's token returned 401 while the boards route answered for the same token. Whether that route needs another header or is no longer served is **not determined**.
+
+**What this changes for the page.** Claim 1's table row is **half out of date**: the "200 on no token" part no longer holds on the two routes read, and the discipline it teaches (read after every write) still stands because the writes were not re-run. The instance's own version was not read, so *v11.46* on the audit line above is the first pass's, not today's.
 
 ## Critical — hold these before the first call
 
