@@ -3041,3 +3041,7 @@ On the Composer's clarification: not only what each chair has, but which visitor
 ## 2026-12-08 — The address list completed
 
 Five rows added (git, Zod, PDF reading, web research, Amazon Quick); the list now has eighteen. **Found:** eight rows have a vendor-published agent surface (adding PDF reading, whose skill bundles scripts, and web research, with four vendors' servers); seven have none, Zod among them, whose project offers only a documentation file for models. **Partial:** nineteen repositories and one address opened, the rest search results; Claude Desktop and Cowork left out as hosts. **Filed this session on the Workshop:** the Jira visit plan (GE-Workshop#449) and the Auditor facts ask (GE-Workshop#448).
+
+## 2026-12-08 — Tool gaps by chair, the QA Engineer first
+
+The study he clarified: tools a chair could gain that the library does not page, with visitors as the lead. New page `chairs/tool-gaps.md`, grown one chair at a time. **QA Engineer:** two gaps from its own references (Pact, Chromatic), one candidate it has not claimed (mutation testing) and one neighbour's (k6). **Found:** Pact and k6 have vendor visitors (PactFlow's skills, Grafana's skills and server); Chromatic has no vendor skill found; every gap is code- or tool-backed, so the code-running box on GE-Workshop#440 is the common key. **Partial:** eight repositories opened, the rest search results; eleven chairs unread. **His:** the next chair, and whether any gap goes to Tool Discovery.
