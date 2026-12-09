@@ -3119,3 +3119,7 @@ The Workshop ran the visit planned on `GE-Workshop#451` and closed it (comment 9
 ## 2026-12-09 — The ux-copy verdict
 
 He ruled the visit's verdict by button: **worth jamming with, for product microcopy** (Composer, 2026-12-09, untraced). Written on the row in `chairs/skill-directory.md`; the directory now holds four visitors ruled worth jamming with and three not needed where the family has a method. **The row's tier is still not given** and is his.
+
+## 2026-12-09 — tools/agile-auditor-instruments (new tool page, closes #354)
+
+The Workshop answered `GE-Workshop#448` with its facts on the Auditor's five scripts (comment 9218, read before writing). Written as one tool page, second-hand and said so: the Library ran nothing. **Found:** only two of the five are the Auditor's own; the decision counter is the Agile Facilitator's (28 of 28), the blind sheet the User Researcher's (6 of 6), the ruling-trace check one of twenty pre-push gates (35 of 35); **the pattern checker, the Auditor's one independent body, cannot run when no local model is served and nothing reports it**, a silent failure; the blind sheet does not mask a draft that names its visitor, on both scored visits. **Opened:** `GE-Workshop#454` for the silent failure. **His:** whether the seat gets a Chair Review.
