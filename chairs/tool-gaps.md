@@ -105,7 +105,9 @@ A **gap** is a tool that the chair's field references name, or that its work imp
 
 ### What the Content Designer's rows show
 
-1. **This is the one chair, of four read, whose gap can be visited today.** The `ux-copy` skill is **instructions only**, which the read-only box can hold, and the library has no page on microcopy, which is his rule's case. It needs no code-running box, so **it is the cheapest first visit found in the whole study**, and it would be the first for a visitor from a repository the directory has already visited once.
+**Visited since, 2026-12-09 (`GE-Workshop#451`):** the `ux-copy` skill was **preferred over GE alone**, 1 and 1 against 1 and 0; the prediction held on structure and failed on accuracy (the visitor's draft was the more accurate), and **both drafts dropped the only working route**, which the fact read caught. Row in `chairs/skill-directory.md`.
+
+1. **This was the one chair, of five read, whose gap could be visited at once.** The `ux-copy` skill is **instructions only**, which the read-only box can hold, and the library has no page on microcopy, which is his rule's case. It needs no code-running box, so **it is the cheapest first visit found in the whole study**, and it would be the first for a visitor from a repository the directory has already visited once.
 2. **His rule also predicts a limit.** The family already holds a method for messages to him, and `internal-comms` lost to it. A visit on microcopy for a *product* tests a different seat of the same chair; **a win there would not contradict the earlier loss**, and the page should not claim it would.
 3. **Two of the three gaps need a sign-in or a subscription** (Vale's hosted server, the translation platforms), the same wall as the Figma connector and Linear's server. **The Vale engine itself is free**; only the hosted server is paid.
 
