@@ -3115,3 +3115,7 @@ The Composer pointed out that `#353` and `GE-Workshop#449` were my tickets and n
 ## 2026-12-09 — The ux-copy visit: result written into the directory
 
 The Workshop ran the visit planned on `GE-Workshop#451` and closed it (comment 9210, read on the card before writing). **Result:** the visitor was preferred, 1 and 1 against 1 and 0, with no reason given; **the prediction held on structure and failed on accuracy**: the visitor's draft had 0 errors and 0 invented claims, the family's 1 and 1. **Both drafts dropped the only working route** to the editor; the independent fact read caught it and his scores did not. Pinned at `2d6f7e22dd25`. Written as a new row (the twentieth) in `chairs/skill-directory.md`, counts moved to seven visited and thirteen unvisited, and the visitor method page updated: four predictions before their runs, the seventh the other direction of the accuracy ruling. **A new row's tier and the verdict *worth jamming with* are his**; neither is given. The message itself stays `agile-watcher#149`'s.
+
+## 2026-12-09 — The ux-copy verdict
+
+He ruled the visit's verdict by button: **worth jamming with, for product microcopy** (Composer, 2026-12-09, untraced). Written on the row in `chairs/skill-directory.md`; the directory now holds four visitors ruled worth jamming with and three not needed where the family has a method. **The row's tier is still not given** and is his.
