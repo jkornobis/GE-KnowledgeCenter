@@ -3127,3 +3127,7 @@ The Workshop answered `GE-Workshop#448` with its facts on the Auditor's five scr
 ## 2026-12-09 — The ux-copy tier
 
 He gave the row its tier by button: **Important** (Composer, 2026-12-09, untraced). Written on the row in `chairs/skill-directory.md`; the row is now complete (verdict and tier his, the visit's figures the Workshop's). Also today: asked whether a French YouTube talk's transcript could be read; the captions route answered empty twice and was not worked around, the public description and chapters were read instead, and he skipped it.
+
+## 2026-12-09 — A withdrawal
+
+At his request the last sentence of the entry *The ux-copy tier* (the one about a talk he had asked about) is **withdrawn**: it records nothing the Library keeps, and no page, card or memory of it exists. The file is append-only, and that entry was the last one, so the sentence stays in this file's history and is withdrawn here.
