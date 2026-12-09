@@ -68,6 +68,8 @@ Written 2026-12-07 on the Composer's order: *study, now we have visitors, which 
 2. **Three of the nine references name instruments the chair could use and no page covers them**: Evidently (drift), the OpenTelemetry generative-AI conventions (online signals; `tools/opentelemetry.md` exists but is filed under the Reliability Engineer) and the failure-attribution tooling. Whether any is wanted is a Tool Discovery question, the Composer's to open.
 3. **No visitor fits the work today.** The rule of `method/when-to-call-a-visitor.md` asks whether the family has a method to act and one to expose results: the catalogue is an acting method and the pattern line (*pattern, count, one action*) is an exposing one, so the rule says *do not call one*, unless the auditing has to run on code the box cannot yet run.
 
+**Update 2026-12-09:** the Workshop answered (`GE-Workshop#448`) and the facts are written in `tools/agile-auditor-instruments.md`: only two of the five are the Auditor's own, and the one that gives it independence cannot run when no local model is served.
+
 **What is the Composer's.** Whether the Auditor's Workshop scripts get a tool page here (one author per artifact: the Workshop would write the facts, the Library the page), and whether a Chair Review of the seat is wanted, since its lever line reads *not reviewed*.
 
 ## What this does not do
