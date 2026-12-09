@@ -47,7 +47,7 @@ Re-audit: 90 days — default, not measured (these are the Workshop's scripts an
 | Every fact is the Workshop's account, not re-run by the Library | **source** |
 | The pattern checker could not run when tested | **tool**, a state of the day |
 | Whether the seat needs a lever | **the Composer's** (a Chair Review) |
-| Whether to open a card on the silent failure | **the Workshop's**; one is filed with this page |
+| Whether to open a card on the silent failure | **the Workshop's**; filed as `GE-Workshop#454` |
 
 ## What this page does not do
 
