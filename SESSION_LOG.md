@@ -3123,3 +3123,7 @@ He ruled the visit's verdict by button: **worth jamming with, for product microc
 ## 2026-12-09 — tools/agile-auditor-instruments (new tool page, closes #354)
 
 The Workshop answered `GE-Workshop#448` with its facts on the Auditor's five scripts (comment 9218, read before writing). Written as one tool page, second-hand and said so: the Library ran nothing. **Found:** only two of the five are the Auditor's own; the decision counter is the Agile Facilitator's (28 of 28), the blind sheet the User Researcher's (6 of 6), the ruling-trace check one of twenty pre-push gates (35 of 35); **the pattern checker, the Auditor's one independent body, cannot run when no local model is served and nothing reports it**, a silent failure; the blind sheet does not mask a draft that names its visitor, on both scored visits. **Opened:** `GE-Workshop#454` for the silent failure. **His:** whether the seat gets a Chair Review.
+
+## 2026-12-09 — The ux-copy tier
+
+He gave the row its tier by button: **Important** (Composer, 2026-12-09, untraced). Written on the row in `chairs/skill-directory.md`; the row is now complete (verdict and tier his, the visit's figures the Workshop's). Also today: asked whether a French YouTube talk's transcript could be read; the captions route answered empty twice and was not worked around, the public description and chapters were read instead, and he skipped it.
