@@ -3171,3 +3171,7 @@ He ruled the ninth visit by button: **visited, not needed where the family has a
 ## 2026-12-10 — ADR-414 complete: replacement, and the quorum test
 
 Read on `GE-KnowledgeCenter#303` before writing. **Replacement ruled** (Composer, 2026-12-10, GE-KnowledgeCenter#303): three triggers open a review, only he replaces, a replaced lead returns to the directory with its record. **The test** (run by the Workshop): the lead as reader matched the plain reader on three visits and added its trade's standard, softer on a claim in its own trade's language. All four points of the direction are on the visitor method and building pages. Two more script defects reported by that test are added to `#364`.
+
+## 2026-12-10 — The Jira row's tier
+
+He gave the `triage-issue` row its tier by button: **Emerging** (Composer, 2026-12-10, untraced). The row is complete. Of the day's visitor work, nothing waits on him; `#364` holds the script's defects.
