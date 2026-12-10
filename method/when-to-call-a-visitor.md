@@ -1,7 +1,7 @@
 ---
 type: Method
 title: "When to call a visitor — his rule, how it was tested five times, the packaging rule that the existing world goes first, how results reach him, and what a jam ends in (Agile Facilitator, User Researcher, Product Owner)"
-description: "The method for deciding when a GE Field family should invite an outside skill agent to jam: the Composer's rule that a family gains from a visitor where it has no clear, established method to act on the work and to expose results, tested across nine visits of which six were predicted before their runs, one failed first and held on a rerun, two held on structure or design and not on accuracy, and one failed outright; the standing ruling that a visitor's accuracy is never trusted and every visit keeps an independent fact read; the packaging rule that every jam opens with the existing world; his correction that results reach him terse and executive with issue numbers; the steps of a visit; and what a jam ends in, a directory entry or sharing back to the author — one scorer, one model family, nine visits, a pattern and not a rate; and what a visitor is under the open skill format, a standard by adoption whose shape is portable and whose behaviour is not, so that a visit in the read-only box measures only the instructions"
+description: "The method for deciding when a GE Field family should invite an outside skill agent to jam: the Composer's rule that a family gains from a visitor where it has no clear, established method to act on the work and to expose results, tested across nine visits of which six were predicted before their runs, one failed first and held on a rerun, two held on structure or design and not on accuracy, and one failed outright; the standing ruling that a visitor's accuracy is never trusted and every visit keeps an independent fact read; the packaging rule that every jam opens with the existing world; his correction that results reach him terse and executive with issue numbers; the steps of a visit; and what a jam ends in, a directory entry or sharing back to the author — one scorer, one model family, nine visits, a pattern and not a rate; and what a visitor is under the open skill format, a standard by adoption whose shape is portable and whose behaviour is not, so that a visit in the read-only box measures only the instructions; and the standing direction of 2026-12-10 that a proven visitor can lead an existing chair and join the quorum that checks work, with what earns the lead, what the quorum is and how a lead is replaced still open"
 status: draft
 card: none
 serves: [Agile Facilitator, User Researcher, Product Owner, Agile Auditor, Software Architect]
@@ -71,11 +71,19 @@ before the task. A visit run without it measures the package and not the visitor
 
 1. **A visitor is called for method and presentation**, where the family has neither.
 2. **Its accuracy is never taken on trust.** Every visit keeps an **independent fact read** beside his score.
-3. **A visitor is held to the same rule as any chair**, which proposes and is never trusted without a check, **and it is not a chair**: the roster stays twelve (ADR-412). Whether a visitor could ever become a seat is undecided.
+3. **A visitor is held to the same rule as any chair**, which proposes and is never trusted without a check, **and it is not a chair**: the roster stays twelve (ADR-412). A visitor never becomes a new seat; **it may become the lead occupant of an existing one** (the direction below).
 
 **The sixth visit is the reason.** The visitor won on both of his scores and his preference (*"Clear table of actions"*), and the independent reader found its draft **less accurate** than the family's: 2 errors and 3 unsupported claims against 1 and 1, among them a statement that no alert fired, which the record did not say. The visitor improved how the result is **exposed** more than how it is **established**, which is the *expose* half of his rule and no more.
 
 **The seventh visit shows the other half of the ruling.** The visitor's draft was the *more* accurate, against the prediction, and **both drafts dropped the only working route to the editor** (the local address, which the home board's tile opens). The independent fact read caught it; his scores did not and could not, since neither draft contradicted what he sees. **One visit where the visitor was more accurate does not lift the ruling** (accuracy is never taken on trust): it shows the fact read finds what the scores miss in both directions (`GE-Workshop#451`, comment 9210).
+
+## A direction: a proven visitor can lead a chair
+
+> *"The idea is that visitor give expertise on the domain, became part of quorum that check the work done is natural place for exemple, it's become a chair lead, helping GE progress each task in each chair to shape the common knowledge of the whole GE."* (Composer, 2026-12-10, GE-KnowledgeCenter#303, recorded as ADR-414 in the Workshop log)
+
+**Level: standing, the direction only.** Read with the roster rule, **a proven visitor becomes the lead occupant of an existing chair**, never a thirteenth chair, and **joins the quorum that checks work**. A change of occupant is written down when it happens, or it did not happen (`tools/chair-levers.md`). **His accuracy clause holds inside the quorum:** the visitor's work is checked like any chair's.
+
+**Three points are open and each is his:** what earns the lead; what the quorum is; how a lead is replaced. **Nothing on this page or in the directory makes any visitor a lead today.** A verdict of *worth jamming with* and a tier are not a lead.
 
 ## A visitor never reaches a service that holds credentials
 
