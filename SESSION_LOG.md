@@ -3139,3 +3139,7 @@ New day, on his order to strengthen the coding family. New `method/code-architec
 ## 2026-12-10 — The code-architecture visit: result written
 
 The Workshop ran `GE-Workshop#455` and closed it (comment 9262, read before writing). The visitor (`codebase-design` and `tdd`) was preferred, lightly, on his one design question; the read found 2 mismatches, 0 hidden behaviour changes and 0 idle layers, against 4, 2 and 2 for the family alone, which failed by the card's own rule. **The answer to his capability question is no, on this run**, one script and one small model. The accuracy half of the prediction failed for the second visit running. Written: a twenty-first directory row (verdict and tier his), the eighth visit on the visitor method page, a result section on `method/code-architecture.md`, and card #364 for the script's defects. The visitor arm only skimmed the skills.
+
+## 2026-12-10 — The code-design verdict
+
+He ruled the eighth visit by button: **worth jamming with, for code design** (Composer, 2026-12-10, untraced). Written on the `codebase-design` and `tdd` row; five visitors are now ruled worth jamming with and three not needed. **The tier is still his.** The four forks on `method/code-architecture.md` stay unruled.
