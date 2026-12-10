@@ -3159,3 +3159,7 @@ Read on `GE-KnowledgeCenter#303` before writing: his standing direction, the dir
 ## 2026-12-10 — ADR-414, what earns the lead
 
 His ruling the same day, read on `GE-KnowledgeCenter#303` before writing: a visitor is a **candidate** for a chair's lead after three scored visits in the chair's field on three different real tasks, preferred in two, never less accurate than the family; only his ruling promotes (Composer, 2026-12-10, GE-KnowledgeCenter#303). Written on the visitor method, building and directory pages. **No visitor meets it.** Open, his: the quorum, and how a lead is replaced.
+
+## 2026-12-10 — ADR-414, the quorum
+
+Ruled while the bar was being published, read on `GE-KnowledgeCenter#303` before writing (Composer, 2026-12-10, GE-KnowledgeCenter#303): **the quorum is the family and the lead**; the lead is the independent reader in a fresh context, with the record and the family's work and not its reasoning; independent in context, not in weights; a one-time test follows on visits `#428`, `#451` and `#455`. Written on the visitor method and building pages. **Open, his:** how a lead is replaced.
