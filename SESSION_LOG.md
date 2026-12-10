@@ -3163,3 +3163,7 @@ His ruling the same day, read on `GE-KnowledgeCenter#303` before writing: a visi
 ## 2026-12-10 — ADR-414, the quorum
 
 Ruled while the bar was being published, read on `GE-KnowledgeCenter#303` before writing (Composer, 2026-12-10, GE-KnowledgeCenter#303): **the quorum is the family and the lead**; the lead is the independent reader in a fresh context, with the record and the family's work and not its reasoning; independent in context, not in weights; a one-time test follows on visits `#428`, `#451` and `#455`. Written on the visitor method and building pages. **Open, his:** how a lead is replaced.
+
+## 2026-12-10 — The Jira row's verdict
+
+He ruled the ninth visit by button: **visited, not needed where the family has a method** (Composer, 2026-12-10, untraced). Written on the `triage-issue` row. The row's own cell still says the Product Owner had no method to act, so the verdict's wording and the visit's finding differ, and both stand. **The tier is still his.**
