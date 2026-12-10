@@ -1,7 +1,7 @@
 ---
 type: Chair Reference
-title: "The skill directory — per chair, the skill agents worth knowing, with address, version, the Composer's tier and the jam result, seven visited and thirteen unvisited"
-description: "The directory at the door of the building: twenty skill agents across all twelve chairs, each with its address, a pinned version, the tier the Composer gave on 2026-11-20, a caution where the skill runs code, and a jam result — seven visited between 2026-11-29 and 2026-12-09 and scored blind by him on his two scores (four preferred over GE alone, all four ruled worth jamming with, three not needed where the family has a method), thirteen unvisited whatever their reputation; with the rule the five visits support, that a visitor helps where the family has no clear method to act and to expose results, and the packaging rule that the existing world goes first — one run each, one scorer, one model family; no skill was installed outside the Workshop's box; each row's form (instructions only, bundles scripts, or tool-backed plugin), since a visit in the read-only box can measure only the instructions"
+title: "The skill directory — per chair, the skill agents worth knowing, with address, version, the Composer's tier and the jam result, eight visited and thirteen unvisited"
+description: "The directory at the door of the building: twenty-one skill agents across all twelve chairs, each with its address, a pinned version, the tier the Composer gave on 2026-11-20, a caution where the skill runs code, and a jam result — eight visited between 2026-11-29 and 2026-12-10, seven scored blind by him on his two scores and one, on code, on a design question with an independent read (five preferred over GE alone, four ruled worth jamming with and the fifth not yet, three not needed where the family has a method), thirteen unvisited whatever their reputation; with the rule the five visits support, that a visitor helps where the family has no clear method to act and to expose results, and the packaging rule that the existing world goes first — one run each, one scorer, one model family; no skill was installed outside the Workshop's box; each row's form (instructions only, bundles scripts, or tool-backed plugin), since a visit in the read-only box can measure only the instructions"
 status: draft
 card: none
 serves_all: true
@@ -15,7 +15,7 @@ sources:
 
 # The skill directory
 
-Audited 2026-12-03 by Agile Auditor against https://github.com/anthropics/skills (the addresses and the forms: nineteen rows were read through the GitHub API on the same day and the twentieth, `ux-copy`, on 2026-12-08, every address resolves and each folder was listed for its form; the tiers, cautions and the other claims on this page were not re-read, and the unvisited rows' versions are still the heads of 2026-11-29).
+Audited 2026-12-03 by Agile Auditor against https://github.com/anthropics/skills (the addresses and the forms: nineteen rows were read through the GitHub API on the same day the twentieth, `ux-copy`, on 2026-12-08 and the twenty-first on 2026-12-10, every address resolves and each folder was listed for its form; the tiers, cautions and the other claims on this page were not re-read, and the unvisited rows' versions are still the heads of 2026-11-29).
 
 Re-audit: 90 days — default, not measured (a repository's head moves faster than this page, and the visit pins the version that counts).
 
@@ -48,6 +48,7 @@ in after the Composer has scored it.
 | QA Engineer | `webapp-testing` | anthropics/skills, `skills/webapp-testing` | bundles scripts | `e4bb5d960d` | Critical |  | not assessed | unvisited |
 | QA Engineer | `playwright-skill` | lackeyjb/playwright-skill | tool-backed plugin | `dd47a6a023` | Critical |  | not assessed | unvisited |
 | Software Engineer | `superpowers` | obra/superpowers | tool-backed plugin | `22f0b463e7` | Important |  | not assessed | unvisited |
+| Software Engineer, Software Architect | `codebase-design` and `tdd` | mattpocock/skills, `skills/engineering` | instructions only | `7739eaed7f8f`, `3f599139104d` (pinned by the visit) | not given | | No: no method for code architecture | Visited 2026-12-10 (GE-Workshop#455): **preferred, lightly,** on restructuring this library's `check_okf.mjs`. **Judged differently from the other visits** (code is technical): one blind design question to him, and an independent read against the script. **The prediction held on design and failed on accuracy**: 2 mismatches, 0 hidden behaviour changes and 0 idle layers, against 4, 2 and 2 for the family alone, which **failed by the card's own rule**. $0.0143 against $0.0101. The visitor arm **only skimmed** the skills (search excerpts except two reference files). *Worth jamming with* and the tier are his |
 | Software Engineer | Trail of Bits security skills | trailofbits/skills | tool-backed plugin | `149d7b21f4` | Important |  | not assessed | unvisited |
 | Software Architect | `mcp-builder` | anthropics/skills, `skills/mcp-builder` | bundles scripts | `e4bb5d960d` | Important |  | not assessed | unvisited |
 | Software Architect | `adr-skill` | skillrecordings/adr-skill, `skills/adr-skill` | bundles scripts | `2fc2269f83` | Critical | Three Node scripts, not read; no license visible; installs through npm | not assessed | unvisited |
@@ -65,20 +66,20 @@ in after the Composer has scored it.
 | User Researcher | `user-interview-synthesis` | mohitagw15856/pm-claude-skills, `skills/user-interview-synthesis` | instructions only | `90ec080d4e` (pinned by the visit) | Emerging |  | No: no method for synthesising what a user says | **Worth jamming with, for research synthesis.** Visited twice. First run 2026-11-30: family alone preferred, against the prediction, because the drafters were handed his words and not the existing world. **Rerun 2026-12-01 with the existing world packed first: preferred over GE alone** on research synthesis, 1 and 1 against 1 and 0 |
 
 **All twelve chairs have at least one row**; the Agile Facilitator and the Agile Auditor share one, and several skills
-serve two chairs. **Twenty rows: seven visited, thirteen unvisited.** The tiers say how much the Composer wants a chair to know a skill, not
+serve two chairs. **Twenty-one rows: eight visited, thirteen unvisited.** The tiers say how much the Composer wants a chair to know a skill, not
 how well it works.
 
-## Seven visits, read together
+## Eight visits, read together
 
 **The record is `GE-Workshop#397`**, where each visit is pinned: the task, the Library commit, the skill's files by hash, both
 transcripts and the cost of each run. Each visit ran the family's agent, boxed and on the same small model, once alone and
 once with the skill's files bound read-only into its box, and he scored the two drafts blind, without knowing which held
 the skill.
 
-**Four visitors won and three lost.** The rule the Workshop records, in his words of 2026-11-30 (`GE-Workshop#397`, comment 8219):
+**Five visitors won and three lost.** The rule the Workshop records, in his words of 2026-11-30 (`GE-Workshop#397`, comment 8219):
 **a family gains from a visitor where it has no clear, established method to act on the work or to expose its results.** The
 column *Family had its own method* is the Workshop's reading of each visit against that rule, and the Library carries it and does
-not own it. Five predictions were written before their runs; three held, one, on `user-interview-synthesis`, failed on the first run and held on the rerun, and one, on `ux-copy`, held on structure and failed on accuracy.
+not own it. Six predictions were written before their runs; three held, one, on `user-interview-synthesis`, failed on the first run and held on the rerun, and two, on `ux-copy` and on the code-architecture pair, held on structure or design and **failed on accuracy, the same way both times**.
 
 **Why the first run of that visitor failed, in his words (2026-11-30):** the drafters were handed what he said and *not the existing
 world*, so they wrote from a blank world. **The packaging rule that follows binds every visit: the existing world goes first**,
@@ -88,12 +89,12 @@ an explanatory mode loses to a family that does not, even when its method is bet
 
 **A standing ruling reads every row** (Composer, 2026-12-03, GE-KnowledgeCenter#303): a visitor is called for **method and presentation**, where the family has neither, and **its accuracy is never taken on trust**; every visit keeps an independent fact read beside his score. *Preferred* on a row therefore means preferred on how the result is built and shown, never that it is right. **The sixth visit is the case:** the preferred draft of `postmortem-writing` was the less accurate one. **The seventh is the other direction:** the preferred `ux-copy` draft was the more accurate, and both drafts still dropped the only working route, which only the fact read caught.
 
-**What the seven cannot say.** One run each, one scorer, one task per skill, and every agent is the same model family, so agreement between drafts is not corroboration. **Seven is a pattern and not a rate**, and a *visited* row is a finding about one task, not a
+**What the eight cannot say.** One run each, one scorer, one task per skill, and every agent is the same model family, so agreement between drafts is not corroboration. **Eight is a pattern and not a rate**, and a *visited* row is a finding about one task, not a
 rating of the skill.
 
 ## Form, and what a visit can measure
 
-**All seven visits were of instructions-only skills**, which the listing of 2026-12-03 and the folder read on 2026-12-08 confirm: none of the seven folders has a `scripts/` directory. **Nine of the twenty rows are of that form, six bundle scripts and five are tool-backed plugins**, so for eleven rows a visit would measure only their words. A result on a row therefore says how the instructions read to a model, never what the skill's code does, and **a skill whose value is its code (`a11y-audit`, `webapp-testing`) cannot be judged by the read-only box at all.** Visiting those needs a box that can run code, which is a decision of the Workshop and the tower (`GE-Workshop#440` names one case).
+**All eight visits were of instructions-only skills**, which the listing of 2026-12-03 and the folder read on 2026-12-08 confirm: none of the eight visited has a `scripts/` directory. **Ten of the twenty-one rows are of that form, six bundle scripts and five are tool-backed plugins**, so for eleven rows a visit would measure only their words. A result on a row therefore says how the instructions read to a model, never what the skill's code does, and **a skill whose value is its code (`a11y-audit`, `webapp-testing`) cannot be judged by the read-only box at all.** Visiting those needs a box that can run code, which is a decision of the Workshop and the tower (`GE-Workshop#440` names one case).
 
 ## How a row changes
 
