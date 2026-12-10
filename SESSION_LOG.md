@@ -3183,3 +3183,7 @@ He gave the `triage-issue` row its tier by button: **Emerging** (Composer, 2026-
 **Cards for what remains.** `#364` `check_okf.mjs` tests and defects (includes the lead-as-reader's two); `#375`, `#376`, `#377` the three unruled forks, his; `#378` behaviour-driven development from a primary source. Already open and dated: `#346` (2026-12-22), `#347` (after this weekend's forge upgrade); `#360` waits on `GE-Workshop#454`.
 
 **A correction on method.** The packaging finding of the ninth visit (an unpointed skill may not be read) was found late: **whether earlier visits' arms opened their skills was not checked here**, and the pages do not claim it.
+
+## 2026-12-11 — Organising the work of each chair (prepared overnight)
+
+On his order before sleeping. New `method/work-organisation-by-chair.md`: for all twelve chairs a shape to fill, the part a script could check, reading references and visitors, the Product Owner's epic, story, task and subtask cut included (`#380`). **Partial:** every reading address answered with its title on 2026-12-11 except two that refused a script fetch (INVEST, story mapping); **no source was read in full**, so the shapes are sketches to verify; no visitor was installed or visited. **His:** which chair's shape to try first (the Product Owner's is proposed).
