@@ -3147,3 +3147,7 @@ He ruled the eighth visit by button: **worth jamming with, for code design** (Co
 ## 2026-12-10 — The code-design tier
 
 He gave the `codebase-design` and `tdd` row its tier by button: **Critical** (Composer, 2026-12-10, untraced). The row is complete. Left of the day's subject: the four forks on `method/code-architecture.md`, unruled, and `#364`.
+
+## 2026-12-10 — The interface fork ruled, and the Jira triage visit written
+
+**Fork.** He ruled when the coding family adds an interface: **only when something varies** (Composer, 2026-12-10, untraced), written on `method/code-architecture.md`; the other three forks stay proposals. **Visit nine** (`GE-Workshop#449`, read before writing): `triage-issue` **lost**, the family alone preferred 1 and 1 against 1 and 0, while the visitor's draft was the more accurate. **It counts against his rule**: the family had no method to act on Jira and still won; the Workshop read it as consistent with a narrower reading, which the rule's own wording (act **or** expose) does not support, and that is said on the page. **Packaging finding:** unpointed, the visitor arm never opened the skill (first run void). Directory now twenty-two rows, nine visited; the row's verdict and tier are his.
