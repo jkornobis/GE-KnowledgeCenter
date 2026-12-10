@@ -65,6 +65,19 @@ Also listed, not read: `addyosmani/agent-skills` (`test-driven-development`, `ap
 
 **The test, written before any run.** Task: propose how to restructure `check_okf.mjs` so its rules can be tested, naming the seams and the first failing test. A: the coding family alone. B: the same family with `codebase-design` and `tdd` bound read-only. Blind scoring on the Composer's two scores, and an independent reader checking each proposal **against the script itself** (does the function it names exist, does the seam it proposes change behaviour). **Prediction:** the visitor wins on vocabulary and on naming a seam before a test; **a family that proposes layers and interfaces for a 263-line script has failed**, whichever arm it is.
 
+## The test was run, 2026-12-10
+
+The Workshop ran it (`GE-Workshop#455`) with one change from the card, under the Composer's rule that the judge matches the domain: he answered one blind design question, an independent reader checked each proposal against the script, and each proposed first test was run on the unchanged script.
+
+| | Visitor (`codebase-design`, `tdd`) | Coding family alone |
+|---|---|---|
+| His design question | **preferred, lightly** | |
+| First test fails for its stated reason | yes | yes |
+| Mismatches with the script | 2 | 4 |
+| Hidden behaviour changes · idle layers | **0 · 0** | 2 · 2, **failed by the card's own rule** |
+
+**What it says about the capability question: this run's answer is no, on the small model it used.** The family alone added layers with nothing varying behind them, against its own opening sentence. **One script, one run each, one model**: a finding and not a rate. The visitor arm only skimmed the skills (search excerpts, apart from two of the `tdd` reference files), so what won is **the skills as skimmed**. **Eight defects of the script that neither proposal found** are carried to `GE-KnowledgeCenter#364`.
+
 ## What this page does not do
 
 It does not rule the four forks: the defaults are proposals and **the choice is the Composer's**. It adds no row to `chairs/skill-directory.md` and gives no tier, which are his. It does not say any repository is correct.
