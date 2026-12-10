@@ -3175,3 +3175,11 @@ Read on `GE-KnowledgeCenter#303` before writing. **Replacement ruled** (Composer
 ## 2026-12-10 — The Jira row's tier
 
 He gave the `triage-issue` row its tier by button: **Emerging** (Composer, 2026-12-10, untraced). The row is complete. Of the day's visitor work, nothing waits on him; `#364` holds the script's defects.
+
+## 2026-12-10 — End Day GE
+
+**What the day produced.** `method/code-architecture.md` (shared rules, four forks, address list; PR 363), the test of the coding family on `check_okf.mjs` and its result (`GE-Workshop#455`, PR 365): **on that run the family alone added idle layers and failed by the card's own rule**. Ruled and written: the interface fork (only when something varies), `codebase-design` and `tdd` worth jamming with, tier Critical (PR 366, 367, 368). The ninth visit, `triage-issue`, lost: not needed here, tier Emerging (PR 368, 372, 374). **ADR-414 complete** on the visitor and building pages: direction, lead bar, quorum, replacement (PR 369, 370, 371, 373). No visitor meets the bar.
+
+**Cards for what remains.** `#364` `check_okf.mjs` tests and defects (includes the lead-as-reader's two); `#375`, `#376`, `#377` the three unruled forks, his; `#378` behaviour-driven development from a primary source. Already open and dated: `#346` (2026-12-22), `#347` (after this weekend's forge upgrade); `#360` waits on `GE-Workshop#454`.
+
+**A correction on method.** The packaging finding of the ninth visit (an unpointed skill may not be read) was found late: **whether earlier visits' arms opened their skills was not checked here**, and the pages do not claim it.
