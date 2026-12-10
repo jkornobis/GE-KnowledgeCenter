@@ -3131,3 +3131,7 @@ He gave the row its tier by button: **Important** (Composer, 2026-12-09, untrace
 ## 2026-12-09 — A withdrawal
 
 At his request the last sentence of the entry *The ux-copy tier* (the one about a talk he had asked about) is **withdrawn**: it records nothing the Library keeps, and no page, card or memory of it exists. The file is append-only, and that entry was the last one, so the sentence stays in this file's history and is withdrawn here.
+
+## 2026-12-10 — Code architecture for the coding chairs
+
+New day, on his order to strengthen the coding family. New `method/code-architecture.md`: four rules the read visitors share, four forks where they contradict (refactor in the loop; when to add an interface; how strict test-first; small or deep modules) with defaults **proposed, not ruled**, and an address list (Pocock's engineering skills, superpowers' TDD, wshobson's architecture patterns, ramziddin's solid). **Partial:** six skill files (four in full), no primary texts, BDD not covered (community listings only). **On "naturally capable":** not self-certifiable; a test is written on `check_okf.mjs`, which has no test file, like every script at this root. **His:** the four forks, and whether the test is run.
