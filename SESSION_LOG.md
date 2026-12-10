@@ -3167,3 +3167,7 @@ Ruled while the bar was being published, read on `GE-KnowledgeCenter#303` before
 ## 2026-12-10 — The Jira row's verdict
 
 He ruled the ninth visit by button: **visited, not needed where the family has a method** (Composer, 2026-12-10, untraced). Written on the `triage-issue` row. The row's own cell still says the Product Owner had no method to act, so the verdict's wording and the visit's finding differ, and both stand. **The tier is still his.**
+
+## 2026-12-10 — ADR-414 complete: replacement, and the quorum test
+
+Read on `GE-KnowledgeCenter#303` before writing. **Replacement ruled** (Composer, 2026-12-10, GE-KnowledgeCenter#303): three triggers open a review, only he replaces, a replaced lead returns to the directory with its record. **The test** (run by the Workshop): the lead as reader matched the plain reader on three visits and added its trade's standard, softer on a claim in its own trade's language. All four points of the direction are on the visitor method and building pages. Two more script defects reported by that test are added to `#364`.
