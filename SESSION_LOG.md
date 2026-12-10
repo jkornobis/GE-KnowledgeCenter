@@ -3155,3 +3155,7 @@ He gave the `codebase-design` and `tdd` row its tier by button: **Critical** (Co
 ## 2026-12-10 — A direction: a proven visitor can lead a chair (ADR-414)
 
 Read on `GE-KnowledgeCenter#303` before writing: his standing direction, the direction only (Composer, 2026-12-10, GE-KnowledgeCenter#303, ADR-414): a proven visitor becomes the lead occupant of an existing chair, never a thirteenth, and joins the quorum that checks work; its accuracy is still never trusted unchecked. Written on `method/when-to-call-a-visitor.md` and `method/the-building.md`; the earlier line *whether a visitor could ever become a seat is undecided* is replaced. **Open, his:** what earns the lead, what the quorum is, how a lead is replaced.
+
+## 2026-12-10 — ADR-414, what earns the lead
+
+His ruling the same day, read on `GE-KnowledgeCenter#303` before writing: a visitor is a **candidate** for a chair's lead after three scored visits in the chair's field on three different real tasks, preferred in two, never less accurate than the family; only his ruling promotes (Composer, 2026-12-10, GE-KnowledgeCenter#303). Written on the visitor method, building and directory pages. **No visitor meets it.** Open, his: the quorum, and how a lead is replaced.
