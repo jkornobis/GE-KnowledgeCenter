@@ -97,6 +97,10 @@ rating of the skill.
 
 **All nine visits were of instructions-only skills**, which the listing of 2026-12-03 and the folder read on 2026-12-08 confirm: none of the nine visited has a `scripts/` directory. **Eleven of the twenty-two rows are of that form, six bundle scripts and five are tool-backed plugins**, so for eleven rows a visit would measure only their words. A result on a row therefore says how the instructions read to a model, never what the skill's code does, and **a skill whose value is its code (`a11y-audit`, `webapp-testing`) cannot be judged by the read-only box at all.** Visiting those needs a box that can run code, which is a decision of the Workshop and the tower (`GE-Workshop#440` names one case).
 
+## Toward a chair's lead
+
+His bar for a **candidate** lead (Composer, 2026-12-10, GE-KnowledgeCenter#303): three scored visits in the chair's field on three different real tasks, preferred in two, never less accurate than the family in all three; only his ruling promotes. **Each visited row holds one real task so far, so none is near enough to be a candidate**; `user-interview-synthesis` ran twice on one task, which counts once. The full rule is `method/when-to-call-a-visitor.md`.
+
 ## How a row changes
 
 **Only a scored visit changes a jam result**, and a result comes with the visit's pinned record: the task file, the Library

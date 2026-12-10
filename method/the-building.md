@@ -78,7 +78,7 @@ what it is and how to use it (`GE-Workshop#397`, comment 8220). This page says G
 
 > *"The idea is that visitor give expertise on the domain, became part of quorum that check the work done is natural place for exemple, it's become a chair lead, helping GE progress each task in each chair to shape the common knowledge of the whole GE."* (Composer, 2026-12-10, GE-KnowledgeCenter#303, recorded as ADR-414 in the Workshop log)
 
-**In the building's terms:** a visitor proven by its visits can stop being only a guest and **lead one chair's work**, as that chair's occupant, and sit in **the quorum that checks work**. **It does not add a room or a chair**: the twelve stay twelve, and the lead is an occupant, which can be replaced. **Open, and his:** what earns the lead, what the quorum is, how a lead is replaced. The rule for calling and checking a visitor is `method/when-to-call-a-visitor.md`.
+**In the building's terms:** a visitor proven by its visits can stop being only a guest and **lead one chair's work**, as that chair's occupant, and sit in **the quorum that checks work**. **It does not add a room or a chair**: the twelve stay twelve, and the lead is an occupant, which can be replaced. **Ruled:** the bar for a candidate (`method/when-to-call-a-visitor.md`); only his ruling promotes one. **Open, and his:** what the quorum is, how a lead is replaced. The rule for calling and checking a visitor is `method/when-to-call-a-visitor.md`.
 
 ## What this page does not do
 
