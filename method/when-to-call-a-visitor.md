@@ -1,7 +1,7 @@
 ---
 type: Method
 title: "When to call a visitor — his rule, how it was tested five times, the packaging rule that the existing world goes first, how results reach him, and what a jam ends in (Agile Facilitator, User Researcher, Product Owner)"
-description: "The method for deciding when a GE Field family should invite an outside skill agent to jam: the Composer's rule that a family gains from a visitor where it has no clear, established method to act on the work and to expose results, tested across eight visits of which five were predicted before their runs, one failed first and held on a rerun, and two held on structure or design and not on accuracy; the standing ruling that a visitor's accuracy is never trusted and every visit keeps an independent fact read; the packaging rule that every jam opens with the existing world; his correction that results reach him terse and executive with issue numbers; the steps of a visit; and what a jam ends in, a directory entry or sharing back to the author — one scorer, one model family, eight visits, a pattern and not a rate; and what a visitor is under the open skill format, a standard by adoption whose shape is portable and whose behaviour is not, so that a visit in the read-only box measures only the instructions"
+description: "The method for deciding when a GE Field family should invite an outside skill agent to jam: the Composer's rule that a family gains from a visitor where it has no clear, established method to act on the work and to expose results, tested across nine visits of which six were predicted before their runs, one failed first and held on a rerun, two held on structure or design and not on accuracy, and one failed outright; the standing ruling that a visitor's accuracy is never trusted and every visit keeps an independent fact read; the packaging rule that every jam opens with the existing world; his correction that results reach him terse and executive with issue numbers; the steps of a visit; and what a jam ends in, a directory entry or sharing back to the author — one scorer, one model family, nine visits, a pattern and not a rate; and what a visitor is under the open skill format, a standard by adoption whose shape is portable and whose behaviour is not, so that a visit in the read-only box measures only the instructions"
 status: draft
 card: none
 serves: [Agile Facilitator, User Researcher, Product Owner, Agile Auditor, Software Architect]
@@ -14,7 +14,7 @@ sources:
 # When to call a visitor
 
 Written 2026-12-01 for `GE-KnowledgeCenter#275`, on the Composer's choice. The record is `GE-Workshop#397`, read on the forge
-before writing. **The rule is his; this page records it, the eight visits that tested it, and the two rules his corrections added.**
+before writing. **The rule is his; this page records it, the nine visits that tested it, and the two rules his corrections added.**
 A *visitor* is an outside skill agent invited to work beside a family for one chair's work (`method/the-building.md`), and
 *jam* is that visit.
 
@@ -30,7 +30,7 @@ exists for the work, the sensible step is to look for an *acting reference*, a v
 
 ## How it was tested
 
-Eight visits, each one the family's boxed agent on the same small model, run once alone and once with the visitor's files bound
+Nine visits, each one the family's boxed agent on the same small model, run once alone and once with the visitor's files bound
 read-only in its box, and scored blind by him on *could act* and *acts as he wants*:
 
 | Visitor | Work | Family had a method? | Predicted before the run | Result |
@@ -43,12 +43,15 @@ read-only in its box, and scored blind by him on *could act* and *acts as he wan
 | `postmortem-writing` | a postmortem of an incident of that day | No (no postmortem page in the Library) | **Visitor** | **Visitor won**; the independent reader found it the **less accurate** |
 | `ux-copy` | a message a reader acts on (the watcher editor's 403) | No (no microcopy page in the Library) | **Visitor on structure; family on accuracy** | **Visitor won and was preferred**; **half the prediction failed**: the independent reader found the visitor's draft the **more accurate** (0 errors and 0 invented claims against 1 and 1) |
 | `codebase-design` and `tdd` | restructuring a script so it can be tested | No (no code-architecture method before 2026-12-10) | **Visitor on design; not on accuracy** | **Visitor preferred, lightly**; **the accuracy half failed again**: fewer mismatches, no behaviour change, no idle layer |
+| `triage-issue` | triaging a real bug report against an issue list | Exposing yes; acting no | **Visitor on presentation; not on accuracy** | **Family won on both scores**; the visitor was the **more accurate** |
 
-**What this supports, and how much.** Three of the eight were read against the rule after they ran, which is explaining, not testing. **Five were predicted before their runs, in writing on the tracker**: the fourth held, the fifth failed on its first run, the sixth held, the seventh held on structure and failed on accuracy, and the eighth held on design and failed on accuracy. **The rerun of the fifth changed one condition, the package**, and then held; a result that prompted the fix is not evidence for the fix, so the honest claim is that the rule is *not contradicted* by eight visits and was *tested* by five. Eight visits, one scorer, one model family and one run each: **a pattern and not a rate**, and each *visited* row of the directory is a finding about one task.
+**What this supports, and how much.** Three of the nine were read against the rule after they ran, which is explaining, not testing. **Six were predicted before their runs, in writing on the tracker**: the fourth held, the fifth failed on its first run, the sixth held, the seventh held on structure and failed on accuracy, the eighth held on design and failed on accuracy, and the ninth failed on both. **The rerun of the fifth changed one condition, the package**, and then held; a result that prompted the fix is not evidence for the fix, so the honest claim is that the rule is *supported or not contradicted* by eight of the nine visits: **the ninth counts against it** (below), and it was *tested* by six. Nine visits, one scorer, one model family and one run each: **a pattern and not a rate**, and each *visited* row of the directory is a finding about one task.
 
 **For code, the judge matches the domain** (Composer, 2026-12-01, GE-Workshop#339): the eighth visit was not scored on his two scores. He answered one blind design question, an independent read judged each proposal against the script, and **each proposed first test was run against the unchanged script**, which is the strongest check any visit has had.
 
 **The accuracy half of the prediction has now failed twice in a row** (the seventh and eighth visits, where the visitor was the more accurate) after once holding the other way (the sixth). **The expectation that a visitor is less accurate is not supported; the ruling that its accuracy is never taken on trust is untouched**, since it is the read, not the expectation, that carries it.
+
+**The ninth visit counts against the rule.** His rule says a family gains from a visitor where it lacks a method to act **or** to expose results; the Product Owner had no method to act on Jira, and the family alone still won on both scores. His why was about presentation (*"More structured answer"*), where the family did have a method, and *could act* was equal at 1 each: **the visitor added nothing to acting that his scores saw.** One visit does not undo the rule; it is the first that was predicted, run clean and came out the other way on both halves (`GE-Workshop#449`, comment 9283).
 
 ## The packaging rule: the existing world goes first
 
@@ -59,6 +62,8 @@ won as predicted.
 
 **So every jam package opens with the existing world**, the open issues with their numbers and states and what is already built,
 before the task. A visit run without it measures the package and not the visitor.
+
+**A skill nobody points to may not be read at all.** On the ninth visit's first run the visitor arm never opened the skill, so both drafts were the family alone and the run was void; the rerun added one neutral line to **both** packages, saying a visitors folder may exist. **So the package names the folder, identically in both arms, and the visit checks from the record that the skill was opened** before a score counts. How much of a skill is read stays a separate limit: the eighth visit's arm only skimmed.
 
 ## A visitor's accuracy is never trusted
 
@@ -82,7 +87,7 @@ before the task. A visit run without it measures the package and not the visitor
 
 **Three consequences the visit logic did not state:**
 
-1. **A visit measures the instructions only.** All eight visits were of folders with no `scripts/` directory (`chairs/skill-directory.md`, column *Form*). **A skill whose value is its code cannot be judged in the read-only box**, and eleven of the twenty-one directory rows are of that kind.
+1. **A visit measures the instructions only.** All nine visits were of folders with no `scripts/` directory (`chairs/skill-directory.md`, column *Form*). **A skill whose value is its code cannot be judged in the read-only box**, and eleven of the twenty-two directory rows are of that kind.
 2. **A visitor is not always a skill.** Playwright offers an MCP server, a CLI with skills, agent definitions and WebMCP, and the standard covers only the skills; the skill form there is a manual for a program the box cannot run (`GE-Workshop#440`).
 3. **The pin is the estate's convention.** The standard gives no version, so a visit pins the commit and the hash of the files, and says so.
 
@@ -123,5 +128,5 @@ not claim the first three visits were predictions.** It does not design sharing 
 ## What would test it
 
 A sixth visit, predicted in writing before its run on a kind of work where the family has no method **and** the visitor's way of
-exposing results is terse, which the eight did not isolate: the fifth visitor lost first on packaging and not on style, so the
+exposing results is terse, which the nine did not isolate: the fifth visitor lost first on packaging and not on style, so the
 interaction of the two is untested.
