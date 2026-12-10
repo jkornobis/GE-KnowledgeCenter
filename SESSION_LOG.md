@@ -3143,3 +3143,7 @@ The Workshop ran `GE-Workshop#455` and closed it (comment 9262, read before writ
 ## 2026-12-10 — The code-design verdict
 
 He ruled the eighth visit by button: **worth jamming with, for code design** (Composer, 2026-12-10, untraced). Written on the `codebase-design` and `tdd` row; five visitors are now ruled worth jamming with and three not needed. **The tier is still his.** The four forks on `method/code-architecture.md` stay unruled.
+
+## 2026-12-10 — The code-design tier
+
+He gave the `codebase-design` and `tdd` row its tier by button: **Critical** (Composer, 2026-12-10, untraced). The row is complete. Left of the day's subject: the four forks on `method/code-architecture.md`, unruled, and `#364`.
