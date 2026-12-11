@@ -37,8 +37,8 @@ Written 2026-12-11 for `GE-KnowledgeCenter#380`, in the Composer's words: *organ
 
 | Level | It is | It carries |
 |---|---|---|
-| **Epic** | An outcome too big for one cycle | Why, and **the measure that would show it worked** |
-| **Story** | One thing a person can then do, usable on its own | Who, what, why (or marked *technical*), **acceptance criteria** |
+| **Epic** | An outcome too big for one cycle | Why, **the measure that would show it worked**, **the user** when its stories share one, and a **Definition of Done** for criteria they all share |
+| **Story** | One thing a person can then do, usable on its own | What and why, and who **unless inherited from the epic** (or marked *technical*), and **its own acceptance criteria** |
 | **Task** | One piece of work a story needs | What is done when it is done; about a day or less |
 | **Subtask** | A step inside a task | A checklist line; its own item only if someone else does it |
 
@@ -51,8 +51,8 @@ Written 2026-12-11 for `GE-KnowledgeCenter#380`, in the Composer's words: *organ
 | Every story has an epic as parent; every task has a story as parent | fails |
 | No orphan: no task without a parent | fails |
 | An epic states its measure | fails |
-| A story has at least one acceptance criterion | fails |
-| A story has who, what and why, **or** is marked technical | fails |
+| A story has at least one acceptance criterion of its own, beyond the epic's Definition of Done | fails |
+| A story has what and why, and a user stated on it **or inherited from its epic**, **or** is marked technical | fails |
 | No open child under a closed parent | fails |
 | A task estimated over one day | warns |
 | A story open longer than the agreed cycle | warns, **once a cycle length exists** |
@@ -65,7 +65,7 @@ Read from OpenProject's documentation: work items have a **type** (types are con
 
 ## The first trial, by hand, 2026-12-11
 
-The epic *each chair has a shape and checks* was written in this shape (`GE-KnowledgeCenter#383`) and the checks run by hand. **Parent links, measure and criteria passed. One check failed on honest work: *a story has who, what and why, or is marked technical***: the *who* was the same person in all twelve stories, so the story form became ritual. **The cycle check could not run**: no cycle length exists. **Two changes proposed, not made:** let an epic name its user once and stories inherit it; and put criteria shared by every story in a Definition of Done. One epic, written by the author of the shape, so it is a weak test.
+The epic *each chair has a shape and checks* was written in this shape (`GE-KnowledgeCenter#383`) and the checks run by hand. **Parent links, measure and criteria passed. One check failed on honest work: *a story has who, what and why, or is marked technical***: the *who* was the same person in all twelve stories, so the story form became ritual. **The cycle check could not run**: no cycle length exists. **Both changes were then made, on the Composer's choice** (Composer, 2026-12-11, untraced): an epic names its user once and stories inherit it, and criteria shared by every story go in the epic's Definition of Done. **Not re-tested** on a second epic. One epic, written by the author of the shape, so it is a weak test.
 
 ## The first test
 
