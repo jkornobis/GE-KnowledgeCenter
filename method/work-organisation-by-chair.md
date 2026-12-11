@@ -31,6 +31,8 @@ Prepared overnight on the Composer's order: *search the same notion on how to or
 
 ## Product Owner
 
+**Written properly since, 2026-12-11:** `method/scope-cut.md` replaces this block's sketch, from passages of its sources.
+
 - **Shape:** *epic* (an outcome, with the measure that would show it) → *story* (who, wants what, why; with acceptance criteria) → *task* (one piece of work a story needs) → *subtask* (a step one person finishes in a sitting). A **Definition of Done** applies to every item; acceptance criteria to one story. Split a story **vertically**, so each part is usable alone.
 - **A script can check:** each story has a user, a want, a reason and at least one acceptance criterion; each task points to a story and each story to an epic; no epic without a measure; no story left unsplit above an agreed size.
 - **Judgement:** whether the cut delivers value, and what comes first (`method/ranking.md`).
