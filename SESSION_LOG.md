@@ -3223,3 +3223,7 @@ He ruled by button: the library takes the 25-word limit **for new and edited pag
 **Cards for what remains.** `#391` enter that epic in OpenProject once `jkosvr-tower#117` gives the Library its access; `#390` trace 16 old rulings; `GE-Workshop#474` which chair check runs as a script first; `GE-Workshop#470` the decision log's four parts. Dated: `#346` (2026-12-22), `#347` (after this weekend's forge upgrade).
 
 **Not claimed.** Shapes are written; most are not used on real work; the component shape was not tried; nothing new runs as a script.
+
+## 2026-12-11 — A gift: Think Python, third edition
+
+He gave the Library a book as a Christmas gift. About 40 of 328 pages read; short own-words notes written on `method/code-architecture.md` with printed page numbers, no quotation, and a line that the copy (all rights reserved) is not kept. A weak third voice: interface and implementation, preconditions and postconditions, small tested steps, doctests, prototype-and-patch against design first; its development plan has refactoring inside the loop, which does not decide fork `#375`. Written with his choice of place, by button.

@@ -78,6 +78,20 @@ The Workshop ran it (`GE-Workshop#455`) with one change from the card, under the
 
 **What it says about the capability question: this run's answer is no, on the small model it used.** The family alone added layers with nothing varying behind them, against its own opening sentence. **One script, one run each, one model**: a finding and not a rate. The visitor arm only skimmed the skills (search excerpts, apart from two of the `tdd` reference files), so what won is **the skills as skimmed**. **Eight defects of the script that neither proposal found** are carried to `GE-KnowledgeCenter#364`.
 
+## A third voice: *Think Python*, third edition
+
+A book given to the Library by the Composer on 2026-12-11 (Allen B. Downey, O'Reilly, 2024; **the copy says all rights reserved and is not kept here**). **About 40 of its 328 pages were read** (the preface and four chapters' method sections); what follows is in the library's own words, with the book's printed page numbers, and quotes nothing. It is a beginners' book and **not a test-driven or architecture text**, so it counts as a weak third voice.
+
+- **A function is an interface plus an implementation** (p. 47). Refactoring changes the second and keeps the first, and may be a sign that something was learned (p. 46).
+- **A docstring says what the function does, what each parameter does and its type**; a function hard to explain may have a bad interface (p. 48).
+- **Preconditions and postconditions** split the blame when something fails: a broken precondition is the caller's bug, a broken postcondition with the preconditions met is the function's (p. 49).
+- **Grow code in small tested steps**, with a known right answer to compare, temporary prints as scaffolding, then remove the scaffolding (pp. 77–80).
+- **A test can sit in the docstring as an example**: silence is a pass, a failure shows what was expected and what came back (pp. 99–100).
+- **Prefer functions without side effects** unless there is a compelling advantage (p. 214).
+- **Prototype and patch against design first** (pp. 215–218): patching piles up special cases and is hard to trust; one insight about the problem's shape gave shorter, more reliable code, and *making a problem more general can make it easier*.
+
+**On the forks:** the book's development plan has **refactoring as its last step, inside the loop** (p. 47), which is the side of the first fork that `tdd` rejects; it is a development plan and not a test-first rule, so it does not decide the fork. It agrees with the ruled one: structure is added where the problem shows it.
+
 ## What this page does not do
 
 It rules nothing itself: **one fork is ruled by the Composer and the other three are proposals** until he chooses. It adds no row to `chairs/skill-directory.md` and gives no tier, which are his. It does not say any repository is correct.
