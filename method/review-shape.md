@@ -1,0 +1,39 @@
+---
+type: Method
+title: "The review shape — contributing causes and no person, one action with an owner, and every ruling with its trace (Agile Auditor)"
+description: "The review shape — contributing causes and no person, one action with an owner, and every ruling with its trace, written for the Agile Auditor from passages of its sources, with the checks a script can run, what no script can say, and what a first trial on this library's own material found or why none was possible"
+status: draft
+serves: [Agile Auditor, Reliability Engineer]
+card: none
+generated: { by: agent:ge-knowledgecenter, at: 2026-12-11T18:00:00+01:00 }
+sources:
+  - resource: https://postmortems.pagerduty.com/culture/blameless/
+    title: "PagerDuty, the blameless postmortem, passages read on 2026-12-11"
+---
+
+# The review shape
+
+Audited 2026-12-11 by User Researcher against https://postmortems.pagerduty.com/culture/blameless/ (**partial**: passages found by search and read, not whole documents; nothing installed).
+
+Re-audit: 90 days — default, not measured
+
+Written 2026-12-11 on the Composer's order to finish the chairs unattended, for the Agile Auditor. **A proposal; the sketch in `method/work-organisation-by-chair.md` is replaced for this chair.**
+
+## The shape
+
+A **blameless review** keeps the analysis on systems and not individuals: blaming a careless person discourages the sharing needed to prevent the next failure. A finding is reported as **pattern, count, one action** (`method/agile_auditor_catalog.md`). A ruling carries its trace (`method/tracing-a-ruling.md`).
+
+## What a script can check
+
+| Check | Fails or warns |
+|---|---|
+| A review names contributing causes | fails |
+| A review names a person as the cause | warns: **a script finds names, not blame** |
+| Each action has an owner | fails |
+| Each ruling ends in an address or *untraced* | fails |
+
+**What no script can say:** whether a pattern is real, and whether the action closes it. **A check that fails on honest work is changed or removed.**
+
+## First trial
+
+**This library, 2026-12-11:** of **61 rulings** written as a parenthesis with the Composer's name and a date, **45 end in an address or `untraced` and 16 do not.** The Workshop's gate checks only newly added lines, so older ones were never held to it.

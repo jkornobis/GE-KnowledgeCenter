@@ -3207,3 +3207,7 @@ On his order to do the next chair properly. New `method/reliability-shape.md`: o
 ## 2026-12-11 — The decision record shape, and OpenProject handed to the Workshop
 
 **Software Architect**, his choice of next chair: new `method/decision-record-shape.md` (Nygard's four parts, MADR's additions, checks), **run once on a real log of 416 records**: a template-heading check fails all of them, a keyword check says nothing, and the log's own four headings are present together in 3 of the latest 38. **OpenProject**, at his word (*the Workshop is in charge of the epics concerning GE; yours are Knowledge Library*): what the Library read of it, and a starting story list for the Library's epic, filed as `GE-Workshop#469`.
+
+## 2026-12-11 — The eight remaining chair shapes, unattended
+
+On his choice. Eight pages, one per chair: test, accessibility audit, design brief, component, content, research, workflow and review shapes, from passages of their sources, each with the checks a script can run and a first trial on this library's own material. **All twelve chairs now have a shape written from sources** (Software Engineer's are the agent-rules and code-architecture pages). **Trials:** 23 root scripts and no test file; 38 per cent of method-page sentences over GOV.UK's 25 words; 16 of 61 rulings without an address or `untraced`; 15 of 34 open cards say when they are done; no definition of workflow exists; the component shape was not tried. **Partial:** passages only; no check is a running script. **His:** whether the library takes the 25-word limit as its own.
