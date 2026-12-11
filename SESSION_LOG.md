@@ -3187,3 +3187,7 @@ He gave the `triage-issue` row its tier by button: **Emerging** (Composer, 2026-
 ## 2026-12-11 — Organising the work of each chair (prepared overnight)
 
 On his order before sleeping. New `method/work-organisation-by-chair.md`: for all twelve chairs a shape to fill, the part a script could check, reading references and visitors, the Product Owner's epic, story, task and subtask cut included (`#380`). **Partial:** every reading address answered with its title on 2026-12-11 except two that refused a script fetch (INVEST, story mapping); **no source was read in full**, so the shapes are sketches to verify; no visitor was installed or visited. **His:** which chair's shape to try first (the Product Owner's is proposed).
+
+## 2026-12-11 — Cutting scope, the Product Owner's shape from its sources (#380)
+
+New `method/scope-cut.md`: epic, story, task, subtask, with the checks a script can run split from the judgement it cannot, and the mapping onto a tracker with parent and child items. **Found:** the Scrum Guide names none of the four levels; the story form's own source says not to make it a ritual, so the check accepts a story marked technical. **Partial:** passages read, not whole pages; the splitting guide refused the fetch. Writing the checks as a script is not done. **His:** the cycle length, and whether to try one real epic.
