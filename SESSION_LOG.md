@@ -3195,3 +3195,7 @@ New `method/scope-cut.md`: epic, story, task, subtask, with the checks a script 
 ## 2026-12-11 — Two first trials written
 
 **Scope shape** (`#383`, the epic *each chair has a shape and checks*, chosen by him): checks run by hand; the story form's *who* failed on honest work, being the same person in all twelve stories, and the cycle check could not run; two changes proposed on `method/scope-cut.md`, not made. **Agent rules** (`GE-Workshop#450`, run by the Workshop, read on the card): eight rules, six with a runnable check, two without, and one enforcer red for three months unseen (`GE-Workshop#464`); written on `method/agent-rules-per-language.md`.
+
+## 2026-12-11 — The scope shape, two changes ruled
+
+He chose by button to apply both changes the first trial suggested (Composer, 2026-12-11, untraced): an epic names its user once and stories inherit it; criteria shared by all stories go in the epic's Definition of Done, and each story keeps at least one of its own. Written on `method/scope-cut.md`. Not re-tested on a second epic.
