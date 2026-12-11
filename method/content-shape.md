@@ -35,4 +35,4 @@ GOV.UK's rule: **a sentence longer than 25 words is broken up**, or, if it canno
 
 ## First trial
 
-**This library's 64 method pages, 2026-12-11, by a crude sentence split that leaves out tables, headings and code:** **38 per cent of 2,708 sentences are over 25 words.** The check as written would warn on more than a third of the library: either the library changes how it writes, or this limit is not its own. **That is the Composer's to say.**
+**This library's 64 method pages, 2026-12-11, by a crude sentence split that leaves out tables, headings and code:** **38 per cent of 2,708 sentences are over 25 words.** The check as written would warn on more than a third of the library: either the library changes how it writes, or this limit is not its own. **He ruled it the same day:** **A sentence in a new or edited page is 25 words at most** (Composer, 2026-12-11, untraced). A longer one is broken up, or kept in plain words if it cannot be. Old pages are not rewritten for it: a page comes under the limit when someone edits it. It warns and does not block: no gate runs it.
