@@ -92,6 +92,28 @@ A book given to the Library by the Composer on 2026-12-11 (Allen B. Downey, O'Re
 
 **On the forks:** the book's development plan has **refactoring as its last step, inside the loop** (p. 47), which is the side of the first fork that `tdd` rejects; it is a development plan and not a test-first rule, so it does not decide the fork. It agrees with the ruled one: structure is added where the problem shows it.
 
+## A fourth voice: *Test-Driven Development with Python*, third edition
+
+A second book from the Composer, the same day (Harry Percival, O'Reilly, 2025; **the copy says all rights reserved and is not kept here**). **About 35 of its 713 pages were read**: the preface on TDD in the age of AI, the contents, chapter 4 on refactoring and the process, one page of chapter 5, the opening of chapter 7 and chapter 27 in full. In the library's own words, with the book's printed page numbers, quoting nothing. **It is a practical book built on one web application, and the only one of the four voices written about testing and architecture together.**
+
+**The process (pp. 62–63).** Write a test, watch it fail, write minimal code until it passes, then **look for refactoring in the code and then in the tests**, under two rules: *test behaviour, not implementation*, and *do not test constants*. A feature is driven by an **outer loop** (a failing test of what the user does) around an **inner loop** of unit tests.
+
+**Refactoring** (pp. 56–59, 79). Checking that a particular template was used is still testing implementation: ask what the user wants. **Change the code or the tests when refactoring, not both**, keep refactoring and behaviour changes separate, and **commit before a refactor**. **Three strikes and refactor** (p. 79): copy once, and remove the duplication when the third copy appears, not before.
+
+**Design** (pp. 115–117). *Not big design up front*: a little thinking helps, then **don't write code you do not need** (YAGNI).
+
+**What a good test is, as a checklist** (p. 626, credited to Kent Beck and Kelly Sutton): **isolated, composable, deterministic, fast, writable, readable, behavioural, structure-agnostic, automated, specific, predictive, inspiring**. It is the nearest thing found to a list a script could be written from, **and most items are judgement, not a check**.
+
+**Speed and the pyramid** (pp. 627–631). The book's own "unit" tests ran against a real database and were integration tests all along; such suites slow as a project grows (a company's functional suite took at least twelve hours; another's, forty-five minutes on heavy parallel hardware). **A slow suite loses the flow state.** The usual pyramid has most tests as isolated unit tests, fewer integration tests and fewest end-to-end ones.
+
+**Mocks** (p. 631). They make tests harder to read, **couple them to implementation, impede refactoring**, and can end in mocks testing mocks; not never, but **not the main way to decouple from dependencies**.
+
+**The architectural answer** (pp. 632–636). Integration tests belong **at the boundaries**; the core of business rules needs none. **Decouple the core from its dependencies** behind interfaces and swap fakes in at test time: *ports and adapters*, also called hexagonal, clean or onion architecture, **all the same trick**. A stricter form, **functional core with an imperative shell**, tests the core without any mocks or fakes. **It admits the cost**: the extra indirection adds complexity, and a famous objection called it test-induced design damage. **The hardest part is knowing when to switch**; the pain arrives gradually, so **draw a line before it does**, for instance *if the suite ever takes more than ten seconds locally, rethink the architecture* (p. 636). The number is an example.
+
+**On working with an assistant** (preface, pp. xxvi–xxvii). The practices said to mitigate an assistant's weaknesses **look like TDD**: small well-defined pieces with stated success criteria, frequent checks, and a human reviewing at the refactor step. In the author's experience an assistant writes tests well **when a good first test exists to copy** and is weak at the design that the first test carries; on ambiguous requirements it loops, and **small steps with the requirement written as a test** bring it back. *We must stand by the code and be accountable for it, whatever tools wrote it.*
+
+**On the forks.** **Refactoring is inside the loop here too** (p. 62), the side that `tdd` rejects, so two of the four voices put it inside and two do not say: the first fork **stays a proposal**. The book's *small design when necessary* and its admission that boundary interfaces cost something **agree with the ruled fork** (an interface only when something varies), with one addition the library had not stated: **choose the red line while the tests are still fast.**
+
 ## What this page does not do
 
 It rules nothing itself: **one fork is ruled by the Composer and the other three are proposals** until he chooses. It adds no row to `chairs/skill-directory.md` and gives no tier, which are his. It does not say any repository is correct.
