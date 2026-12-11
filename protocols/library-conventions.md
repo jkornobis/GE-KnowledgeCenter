@@ -568,3 +568,7 @@ that must hold *before* a number is written cannot be fetched after it.
 backward over it (13 additions re-examined, 2026-07-04). The only gap these rules close is
 de-listing a whole page. Prior art for the shape: library **weeding** (CREW), **RFC 2026**'s
 Historic status, and the ADR **Superseded** state.
+
+## Sentence length
+
+**A sentence in a new or edited page is 25 words at most** (Composer, 2026-12-11, untraced). A longer one is broken up, or kept in plain words if it cannot be. Old pages are not rewritten for it: a page comes under the limit when someone edits it. It warns and does not block: no gate runs it.
