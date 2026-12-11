@@ -3227,3 +3227,7 @@ He ruled by button: the library takes the 25-word limit **for new and edited pag
 ## 2026-12-11 — A gift: Think Python, third edition
 
 He gave the Library a book as a Christmas gift. About 40 of 328 pages read; short own-words notes written on `method/code-architecture.md` with printed page numbers, no quotation, and a line that the copy (all rights reserved) is not kept. A weak third voice: interface and implementation, preconditions and postconditions, small tested steps, doctests, prototype-and-patch against design first; its development plan has refactoring inside the loop, which does not decide fork `#375`. Written with his choice of place, by button.
+
+## 2026-12-11 — A second gift: Test-Driven Development with Python
+
+A second book, minutes after the first. About 35 of 713 pages read; notes in the library's own words on `method/code-architecture.md` with printed page numbers and no quotation; the copy (all rights reserved) is not kept. **Found:** the book is the only voice on testing and architecture together; refactoring sits inside its loop (so fork `#375` stays a proposal); its test checklist is mostly judgement; mocks are not the main way to decouple (ports and adapters, or a functional core, are); and a **red line chosen early** is the answer to when to add the architecture: a sentence the library had not stated. The AI preface says the practices that help an assistant look like TDD.
