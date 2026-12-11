@@ -3191,3 +3191,7 @@ On his order before sleeping. New `method/work-organisation-by-chair.md`: for al
 ## 2026-12-11 — Cutting scope, the Product Owner's shape from its sources (#380)
 
 New `method/scope-cut.md`: epic, story, task, subtask, with the checks a script can run split from the judgement it cannot, and the mapping onto a tracker with parent and child items. **Found:** the Scrum Guide names none of the four levels; the story form's own source says not to make it a ritual, so the check accepts a story marked technical. **Partial:** passages read, not whole pages; the splitting guide refused the fetch. Writing the checks as a script is not done. **His:** the cycle length, and whether to try one real epic.
+
+## 2026-12-11 — Two first trials written
+
+**Scope shape** (`#383`, the epic *each chair has a shape and checks*, chosen by him): checks run by hand; the story form's *who* failed on honest work, being the same person in all twelve stories, and the cycle check could not run; two changes proposed on `method/scope-cut.md`, not made. **Agent rules** (`GE-Workshop#450`, run by the Workshop, read on the card): eight rules, six with a runnable check, two without, and one enforcer red for three months unseen (`GE-Workshop#464`); written on `method/agent-rules-per-language.md`.
