@@ -111,6 +111,8 @@ Prepared overnight on the Composer's order: *search the same notion on how to or
 
 ## Software Architect
 
+**Written properly since, 2026-12-11:** `method/decision-record-shape.md` replaces the decision-record part of this sketch.
+
 - **Shape:** an **arc42** outline for the system, **C4** diagrams for views, one **decision record** per decision, a few quality scenarios.
 - **A script can check:** a decision record has context, decision and consequences; a quality goal has a scenario with a measure; dependency rules between layers.
 - **Judgement:** which quality matters most.
