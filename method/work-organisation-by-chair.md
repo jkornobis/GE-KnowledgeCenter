@@ -119,6 +119,8 @@ Prepared overnight on the Composer's order: *search the same notion on how to or
 
 ## Reliability Engineer
 
+**Written properly since, 2026-12-11:** `method/reliability-shape.md` replaces this block's sketch, from passages of its sources.
+
 - **Shape:** an **objective** per service with an **error budget** and what happens when it is spent; a runbook per alert; a blameless postmortem.
 - **A script can check:** each alert links a runbook; each objective has a window and a number; a postmortem has causes and actions with owners.
 - **Judgement:** which objective the users feel.

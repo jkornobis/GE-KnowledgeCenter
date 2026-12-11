@@ -3199,3 +3199,7 @@ New `method/scope-cut.md`: epic, story, task, subtask, with the checks a script 
 ## 2026-12-11 — The scope shape, two changes ruled
 
 He chose by button to apply both changes the first trial suggested (Composer, 2026-12-11, untraced): an epic names its user once and stories inherit it; criteria shared by all stories go in the epic's Definition of Done, and each story keeps at least one of its own. Written on `method/scope-cut.md`. Not re-tested on a second epic.
+
+## 2026-12-11 — The reliability shape, from its sources
+
+On his order to do the next chair properly. New `method/reliability-shape.md`: objective and indicator, error budget and policy, actionable pages with playbooks, blameless postmortem on triggers decided before, and the checks a script can run on each. **Partial:** passages of Google's SRE book and workbook, one company's practice; **no trial run**, since the Library runs no service.
