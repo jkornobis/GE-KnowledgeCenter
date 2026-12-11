@@ -63,6 +63,10 @@ Written 2026-12-11 for `GE-KnowledgeCenter#380`, in the Composer's words: *organ
 
 Read from OpenProject's documentation: work items have a **type** (types are configurable), **parent and child** links that form a hierarchy, and separate **relations** (follows, blocks, related to). In the API, `subject` and `type` are required, `parent` can be written and `children` read, a parent's dates and estimates are **derived from its children**, extra fields are custom fields named by number and read from a schema, and writes use a `lockVersion`. **No acceptance-criteria property appears** in the API page, so criteria would live in the description under a fixed heading or in a custom field, and a script must know which. **Not read:** which types an installed instance has, and anything about a running one.
 
+## The first trial, by hand, 2026-12-11
+
+The epic *each chair has a shape and checks* was written in this shape (`GE-KnowledgeCenter#383`) and the checks run by hand. **Parent links, measure and criteria passed. One check failed on honest work: *a story has who, what and why, or is marked technical***: the *who* was the same person in all twelve stories, so the story form became ritual. **The cycle check could not run**: no cycle length exists. **Two changes proposed, not made:** let an epic name its user once and stories inherit it; and put criteria shared by every story in a Definition of Done. One epic, written by the author of the shape, so it is a weak test.
+
 ## The first test
 
 Write **one real epic** in this shape, in whatever tracker is chosen, and run the checks by hand before anyone scripts them. **Count which checks fail on honest work.** Not decided here: the cycle length, whether subtasks are items at all, and who runs the checks.

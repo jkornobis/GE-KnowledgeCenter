@@ -110,6 +110,10 @@ Read from the tracked files of four local clones on 2026-12-08, by extension (th
 
 **A project's agent file stays the project's.** The library holds the method and the per-language table; each repository keeps its own rules and enforcers, as this one's does.
 
+## The test was run, 2026-12-11
+
+The Workshop ran it on its own documentation site (`GE-Workshop#450`, comment 9403, read on the card; the site was not built or checked here). **Eight rules were written as rule-then-enforcer and each run once. Six name a runnable check; two do not**: a deployment target, and formatting and linting, for which no tool is configured. **One rule that does have an enforcer had been failing for three months unseen**, because no gate runs it (`GE-Workshop#464`). **The shape held** (two of eight is *a few*, so the stated weakening is not met), and it adds one thing the study had only argued: **an enforcer nobody runs enforces nothing.** One repository, one run.
+
 ## What this does not do
 
 It rules nothing and ranks no tool. **It does not table the estate's languages beyond counting them**: Astro, shell and Markdown have counts and no row yet. It does not say a count is a choice, and it did not install or run any tool.
