@@ -3203,3 +3203,7 @@ He chose by button to apply both changes the first trial suggested (Composer, 20
 ## 2026-12-11 — The reliability shape, from its sources
 
 On his order to do the next chair properly. New `method/reliability-shape.md`: objective and indicator, error budget and policy, actionable pages with playbooks, blameless postmortem on triggers decided before, and the checks a script can run on each. **Partial:** passages of Google's SRE book and workbook, one company's practice; **no trial run**, since the Library runs no service.
+
+## 2026-12-11 — The decision record shape, and OpenProject handed to the Workshop
+
+**Software Architect**, his choice of next chair: new `method/decision-record-shape.md` (Nygard's four parts, MADR's additions, checks), **run once on a real log of 416 records**: a template-heading check fails all of them, a keyword check says nothing, and the log's own four headings are present together in 3 of the latest 38. **OpenProject**, at his word (*the Workshop is in charge of the epics concerning GE; yours are Knowledge Library*): what the Library read of it, and a starting story list for the Library's epic, filed as `GE-Workshop#469`.
