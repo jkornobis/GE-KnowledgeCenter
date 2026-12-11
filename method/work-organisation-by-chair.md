@@ -41,6 +41,8 @@ Prepared overnight on the Composer's order: *search the same notion on how to or
 
 ## Agile Facilitator
 
+**Written properly since, 2026-12-11:** `method/workflow-shape.md` replaces this block's sketch, from passages of its sources.
+
 - **Shape:** a **definition of workflow** (states, what lets an item move, limit on work in progress), one close-out format, a retrospective with one action.
 - **A script can check:** no item in a state that does not exist; work-in-progress limit not exceeded; each retrospective has an owner and an action; the turn's ending (`protocols/endings.md`).
 - **Judgement:** whether the right thing is being limited.
@@ -48,6 +50,8 @@ Prepared overnight on the Composer's order: *search the same notion on how to or
 - **Visitors:** `sprint-planning` and `standup` in knowledge-work-plugins.
 
 ## Agile Auditor
+
+**Written properly since, 2026-12-11:** `method/review-shape.md` replaces this block's sketch, from passages of its sources.
 
 - **Shape:** a **premortem** before (*it failed: why?*), a **blameless review** after, and a catalogue of patterns with one action each.
 - **A script can check:** a ruling carries its trace; a finding has a count and an action; a review names contributing causes and no person.
@@ -57,6 +61,8 @@ Prepared overnight on the Composer's order: *search the same notion on how to or
 
 ## UX Designer
 
+**Written properly since, 2026-12-11:** `method/design-brief-shape.md` replaces this block's sketch, from passages of its sources.
+
 - **Shape:** the **double diamond** (discover, define, develop, deliver), a problem statement before a solution, a journey map, a heuristic pass.
 - **A script can check:** a design brief has a problem, a user and a success measure before options; options are numbered with their difference.
 - **Judgement:** everything visual, which is the Composer's.
@@ -64,6 +70,8 @@ Prepared overnight on the Composer's order: *search the same notion on how to or
 - **Visitors:** [Owl-Listener/designer-skills](https://github.com/Owl-Listener/designer-skills) (folders for research, strategy, interaction and critique); `design-critique` in knowledge-work-plugins.
 
 ## Design Engineer
+
+**Written properly since, 2026-12-11:** `method/component-shape.md` replaces this block's sketch, from passages of its sources.
 
 - **Shape:** a **component definition of done**: anatomy, states, tokens only, keyboard use, documentation, tests; tokens in the community-group format.
 - **A script can check:** no raw colour or size where a token exists; each state has a story; the token file validates.
@@ -73,6 +81,8 @@ Prepared overnight on the Composer's order: *search the same notion on how to or
 
 ## Content Designer
 
+**Written properly since, 2026-12-11:** `method/content-shape.md` replaces this block's sketch, from passages of its sources.
+
 - **Shape:** a style guide with a terminology list; for a message, *what happened, why, what to do*.
 - **A script can check:** banned and preferred words, sentence length, one term per concept (a prose linter).
 - **Judgement:** tone, and whether it helps the reader.
@@ -80,6 +90,8 @@ Prepared overnight on the Composer's order: *search the same notion on how to or
 - **Visitors:** `ux-copy` (visited, worth jamming with); Vale's agent tools (`chairs/tool-gaps.md`).
 
 ## User Researcher
+
+**Written properly since, 2026-12-11:** `method/research-shape.md` replaces this block's sketch, from passages of its sources.
 
 - **Shape:** a **research plan** (question, participants, method, when, what changes), then *observation → finding → recommendation*, each finding linked to its evidence.
 - **A script can check:** a plan has a question and a decision it serves; no finding without a source.
@@ -89,6 +101,8 @@ Prepared overnight on the Composer's order: *search the same notion on how to or
 
 ## QA Engineer
 
+**Written properly since, 2026-12-11:** `method/test-shape.md` replaces this block's sketch, from passages of its sources.
+
 - **Shape:** a **test strategy** (what is tested at which level, and what is not), many small tests and few end-to-end, **exploratory charters** (*explore X with Y to find Z*).
 - **A script can check:** each story's acceptance criteria has a test; no test skipped without a reason; the level mix.
 - **Judgement:** which risk is worth testing.
@@ -96,6 +110,8 @@ Prepared overnight on the Composer's order: *search the same notion on how to or
 - **Visitors:** `testing-strategy` in knowledge-work-plugins; `tdd` (`chairs/skill-directory.md`).
 
 ## Accessibility Specialist
+
+**Written properly since, 2026-12-11:** `method/accessibility-audit-shape.md` replaces this block's sketch, from passages of its sources.
 
 - **Shape:** **WCAG-EM**: scope, explore, sample, evaluate, report.
 - **A script can check:** the automatable rules (ACT, axe-core), **a minority of the criteria**; that a report states its scope and sample.
