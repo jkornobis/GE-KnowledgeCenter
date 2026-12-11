@@ -3215,3 +3215,11 @@ On his choice. Eight pages, one per chair: test, accessibility audit, design bri
 ## 2026-12-11 — The sentence limit
 
 He ruled by button: the library takes the 25-word limit **for new and edited pages** (Composer, 2026-12-11, untraced). Old pages are not rewritten; it warns and no gate runs it. Written on `protocols/library-conventions.md` and `method/content-shape.md`.
+
+## 2026-12-11 — End Day GE
+
+**What the day produced.** Chair shapes with checks, all twelve written from sources (`method/scope-cut`, `reliability-shape`, `decision-record-shape` and eight more; PRs 381 to 388), his epic trial (`#383`) with two changes applied, the agent-rules test result from the Workshop, OpenProject handed over (`GE-Workshop#469`), and the 25-word rule for new and edited pages (PR 389). **His split:** the Workshop is in charge of GE's epics; the Library's is *Knowledge Library*.
+
+**Cards for what remains.** `#391` enter that epic in OpenProject once `jkosvr-tower#117` gives the Library its access; `#390` trace 16 old rulings; `GE-Workshop#474` which chair check runs as a script first; `GE-Workshop#470` the decision log's four parts. Dated: `#346` (2026-12-22), `#347` (after this weekend's forge upgrade).
+
+**Not claimed.** Shapes are written; most are not used on real work; the component shape was not tried; nothing new runs as a script.
