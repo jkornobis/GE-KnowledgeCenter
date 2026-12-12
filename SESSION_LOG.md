@@ -3243,3 +3243,7 @@ He asked to read more of one book without naming it; I took the data-quality cha
 ## 2026-12-12 — Chapter 2 of the causal-inference book, read more fully
 
 He asked for more reading without naming it; I took the chapter on randomised experiments, the nearest to how visits are run. Added to `method/build-measure-learn.md`: randomising assignment makes the groups comparable; the perfect experiment as a benchmark; and what a perfect experiment for a visitor would be (many tasks, chance assignment, several scorers) against what the visits have (the same task in both arms, masked and shuffled labels, an independent fact read).
+
+## 2026-12-12 — The deeper common score, and a second code visit planned
+
+**His conviction, recorded:** a chair's best practice, with its technical detail removed, applies to every other chair; the deeper level of the common score (his words, untraced); `method/deeper-common-score.md`, with five readings made the same day, two of which already hold as rules here (three strikes is the Auditor's third recurrence; test behaviour, not implementation is his two scores), and a way to test it. **Second task for the visitor** (his choice by button): a visit planned on `GE-Workshop#476` for `codebase-design` and `tdd` on `check_forecasts.mjs`, different in kind from the first (a behaviour question, not a restructure), with the skills required to be opened and checked from the record. It would be the second of the three his bar asks for.
