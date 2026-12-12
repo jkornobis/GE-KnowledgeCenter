@@ -97,6 +97,10 @@ The Composer gave this book on 2026-12-12 (Matheus Facure Alves, O'Reilly, 2023;
 - **Two steps** (p. 38). First identify what would show the effect, then estimate it from data. Random assignment is the strongest way to identify. A small sample then limits the estimate.
 - **Uncertainty falls with the square root of the sample size** (p. 38). The book calls this the most dangerous equation to ignore.
 
+**Chapter 2, read more fully** (pp. 31–37). Randomising who gets the treatment ties the assignment to a known random mechanism, such as a coin. The coin need not be fair. Then the treated and untreated groups are comparable, and a difference in outcome is attributed to the treatment. The book calls the randomised trial the benchmark. Even when one is not possible, ask what the perfect experiment would be. That question often shows how to get the answer another way.
+
+**The perfect experiment for a visitor, as a benchmark.** Many different tasks, each with its two arms assigned by chance. Several independent scorers. The result read as an effect with its uncertainty. **What the visits have:** both arms run on the same task, labels shuffled and masked, and an independent fact read. **What they lack:** several tasks per skill, repeated runs, and more than one scorer. That is why every row says one run, one task, one scorer.
+
 **Against this library's visits.** Each visit is one task, one run each and one scorer. That is a sample of one, so the standard error is large. **A result is a finding, never a rate**, and the pages say so. The guard against fitting also fits the book: the case that prompted a fix proves nothing for the fix.
 
 ## What this page does not do
