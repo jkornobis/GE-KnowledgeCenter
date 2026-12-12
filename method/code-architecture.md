@@ -130,6 +130,16 @@ Four more books arrived. Their notes sit on the pages they inform, so they are n
 - *Causal Inference in Python*: notes on `method/build-measure-learn.md`.
 - *Python in a Nutshell*, fourth edition (2023): a reference for Python 3.10 and 3.11. It was opened for its contents only and not read. It is a lookup to check a Python claim against, not a text to learn from.
 
+## One practice from the Python reference
+
+*Python in a Nutshell*, fourth edition, was opened at its testing chapter (pp. 514–515). It is a reference, and what follows is in the library's own words.
+
+- **Never fix a bug before adding a unit test that would have shown it.** The authors recommend this without reservation. It is cheap insurance against the bug returning.
+- **The order matters.** A failure found in system testing may reveal a gap in the unit tests. Strengthen the unit tests first, and see them fail. Then fix the code. Rerun the unit tests, then the system tests.
+- **Test-driven development makes you decide what a unit should do before how.** The book also names behaviour-driven development as a later step in the same line, and does not teach it there.
+
+**For this library.** The card for the gate script's defects asks for exactly this order: each defect reproduced by a failing test, then fixed.
+
 ## What this page does not do
 
 It rules nothing itself: **one fork is ruled by the Composer and the other three are proposals** until he chooses. It adds no row to `chairs/skill-directory.md` and gives no tier, which are his. It does not say any repository is correct.

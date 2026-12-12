@@ -3255,3 +3255,7 @@ At his choice, one code rule was stripped of its tool and applied to another kin
 ## 2026-12-12 — More of the TDD book, read while the forge was down
 
 At his word (*you can continue to read other parts of the books until it comes back*): chapters 21 and 24 of the testing book, about 14 pages, added to `method/code-architecture.md` in short own-words sentences with page numbers. Count tests by coupling (a car factory: painting depends on car type, not engine); a layer's tests should not repeat the layer below; mocks may check the implementation when the interface choice is itself the decision; work outside-in. Agrees with the ruled interface fork. **Held locally**: committed on a branch stacked on the open pull request 400, not pushed, since the forge was upgrading.
+
+## 2026-12-12 — One practice from the Python reference
+
+The Python reference's testing chapter, read while the forge was down: never fix a bug before adding a unit test that would have shown it; strengthen unit tests first when a system test finds a gap. Added to `method/code-architecture.md`. It is the order the card for the gate script's defects already asks for. **Held locally** with the earlier branch: not pushed.
