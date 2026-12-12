@@ -47,6 +47,26 @@ Written 2026-12-12 on the Composer's words. **The conviction is his; the reading
 
 Take one rule from a chair and strip its tool. Apply it to a second chair's real work. **If a check emerges that fails on honest work, the pattern is real for that pair.** If nothing emerges, say so on this page. The scope shape (`method/scope-cut.md`) is one such attempt, from the code chairs' planning habits to the Product Owner. Its first trial found one check that failed and was changed.
 
+## A first test, run the same day
+
+**The rule, from the code chairs.** A test whose expected value is computed the way the code computes it passes by construction. It can never disagree with the code (`tdd`, read in full).
+
+**Stripped of its tool.** A check is worth what its expected value comes from. If that is the same source as the thing checked, it can detect drift but not error.
+
+**Applied to another kind of work: this library's own checks.**
+
+| Check | Where its expected value comes from | It can find |
+|---|---|---|
+| Forecast check | The calendar | A wrong claim |
+| Link check | The files on disk | A wrong claim |
+| Structure check | The library's own conventions | Nonconformity |
+| Index row equals the page's description | The page itself | Drift only |
+| Corpus count against the graph copy | The copy this repository ships | Drift only |
+| Manifest matches the files | The files it was built from | Drift only |
+| The first trial of the scope shape | The shape's own author | A weak test |
+
+**Result.** A check emerged: **name where each check's expected value comes from.** It did not fail on honest work. It confirms a limit the floor already states for the count check. It adds the manifest and the index-description check. **A caveat:** one reader, one run, and the table is the Library's reading of its own gates.
+
 ## What this page does not do
 
 It does not add a rule or a gate. It does not claim that every practice transfers: **a rule that survives removing its tool is the only kind this page is about.**
