@@ -112,6 +112,13 @@ The Composer gave this book on 2026-12-11 (Harry Percival, O'Reilly, 2025). The 
 
 **Working with an assistant** (pp. xxvi–xxvii). The practices that limit an assistant's weaknesses look like TDD. They are small, well-defined pieces, stated success criteria, frequent checks and a human at the refactor step. The author finds an assistant writes tests well when a good first test exists to copy. It is weak at the design that the first test carries. On ambiguous requirements it loops. Small steps, with the requirement written as a test, bring it back. The author's line: stand by the code, whatever tools wrote it.
 
+**Read later the same day, while the forge was down** (chapters 21 and 24, about 14 pages). They add four points.
+
+- **Count tests by coupling** (pp. 500–503). A car factory has three car types, three engines and three colours. Testing every combination needs 27 tests. Painting depends on the car type but not on the engine. So test painting once per car type, not per engine. Ask which parts need to know about which.
+- **A layer's tests should not repeat the layer below.** Writing view tests that redo the authentication tests is the same explosion in another form.
+- **Mocks may check the implementation when it matters** (p. 504). If using one specific interface is itself a decision worth documenting, a mock can verify it. Then the implementation is the behaviour.
+- **Work outside-in** (pp. 557–558). Start at what the user sees and move inward. Working inside-out guesses what the inner layers need. It can build parts more general than needed, with an interface that suits the part and not its callers. Outside-in lets each layer imagine the most convenient interface from the layer below.
+
 **On the forks.** Refactoring is inside the loop here too (p. 62), the side `tdd` rejects. Two of the four voices put it inside, and two do not say. So the first fork stays a proposal. The book's *small design when necessary* agrees with the ruled fork: an interface only when something varies. It also admits that boundary interfaces cost something. It adds one thing the library had not stated: choose the red line while the tests are still fast.
 
 ## Also given on 2026-12-12
@@ -122,6 +129,16 @@ Four more books arrived. Their notes sit on the pages they inform, so they are n
 - *Practical Python Data Wrangling and Data Quality*: notes on `method/research-shape.md`.
 - *Causal Inference in Python*: notes on `method/build-measure-learn.md`.
 - *Python in a Nutshell*, fourth edition (2023): a reference for Python 3.10 and 3.11. It was opened for its contents only and not read. It is a lookup to check a Python claim against, not a text to learn from.
+
+## One practice from the Python reference
+
+*Python in a Nutshell*, fourth edition, was opened at its testing chapter (pp. 514–515). It is a reference, and what follows is in the library's own words.
+
+- **Never fix a bug before adding a unit test that would have shown it.** The authors recommend this without reservation. It is cheap insurance against the bug returning.
+- **The order matters.** A failure found in system testing may reveal a gap in the unit tests. Strengthen the unit tests first, and see them fail. Then fix the code. Rerun the unit tests, then the system tests.
+- **Test-driven development decides what a unit should do before how.** The book also names behaviour-driven development as a later step in that line. It does not teach it there.
+
+**For this library.** The card for the gate script's defects asks for exactly this order: each defect reproduced by a failing test, then fixed.
 
 ## What this page does not do
 
