@@ -136,7 +136,7 @@ Four more books arrived. Their notes sit on the pages they inform, so they are n
 
 - **Never fix a bug before adding a unit test that would have shown it.** The authors recommend this without reservation. It is cheap insurance against the bug returning.
 - **The order matters.** A failure found in system testing may reveal a gap in the unit tests. Strengthen the unit tests first, and see them fail. Then fix the code. Rerun the unit tests, then the system tests.
-- **Test-driven development makes you decide what a unit should do before how.** The book also names behaviour-driven development as a later step in the same line, and does not teach it there.
+- **Test-driven development decides what a unit should do before how.** The book also names behaviour-driven development as a later step in that line. It does not teach it there.
 
 **For this library.** The card for the gate script's defects asks for exactly this order: each defect reproduced by a failing test, then fixed.
 
