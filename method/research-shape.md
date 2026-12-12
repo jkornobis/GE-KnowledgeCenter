@@ -36,6 +36,17 @@ Written 2026-12-11 on the Composer's order to finish the chairs unattended, for 
 
 **What no script can say:** whether the sample supports the claim, and whether a note records what was seen or what was wanted. **A check that fails on honest work is changed or removed.**
 
+## A voice from data work: *Practical Python Data Wrangling and Data Quality*
+
+The Composer gave this book on 2026-12-12 (Susan E. McGregor, O'Reilly, 2022; all rights reserved, so the copy is not kept). Chapters 1, 3 and 6 were read in part. The notes are in the library's own words, with page numbers, and quote nothing.
+
+- **Quality has two parts** (pp. 71–72). Data is high quality only if it is fit for its purpose and has high internal integrity. Fit comes first and is not optional.
+- **Fit is a judgement, not a formula** (p. 73). It asks whether the data represents the thing being studied. The book's example is a thermometer: where it stood, and when it was read, change what the numbers mean.
+- **A stand-in measure drifts** (p. 5). Using data about one thing to answer a question about a related thing can distort the conclusion. The gap grows with the scale of the system.
+- **Integrity is a list** (p. 80). Necessary: known provenance and good annotation. Important: timely, complete, plentiful, many variables, atomic. Achievable: consistent, clear, structured in dimensions.
+
+**Against this library.** Provenance is the `sources` field, and annotation is the audit line. **Fit is the gap in the library's own counts.** A download count is real data. It answers how often something is installed, not what people chose. The agent-rules study says so. A check on a count could ask for its date, its source and its stated limit.
+
 ## First trial
 
 **This library, 2026-12-11:** **47 of 64 method pages name sources**, and **10 carry a dated audit line**. Some pages hold only the Composer's rulings, where a source list is not the right check: **the third check needs to know which pages make outside claims.**

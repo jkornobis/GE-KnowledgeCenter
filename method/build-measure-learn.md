@@ -88,6 +88,17 @@ On `GE-Workshop#397` the fifth visitor lost on its first run and won on the reru
 (`method/when-to-call-a-visitor.md`). The same guard applies: the result that prompted the fix is the rerun's own condition, so the page
 there claims the rule *not contradicted* by five visits and *tested* by two, and not confirmed.
 
+## A voice on small numbers: *Causal Inference in Python*
+
+The Composer gave this book on 2026-12-12 (Matheus Facure Alves, O'Reilly, 2023; all rights reserved, so the copy is not kept). Chapters 1 and 2 were read in part. The notes are in the library's own words, with page numbers, and quote nothing.
+
+- **The fundamental problem** (p. 8). One unit cannot be seen both with and without the treatment. So the effect is never observed directly, and something must stand in for the missing side.
+- **Association is not cause** (p. 8). A group that did something can differ from the rest in other ways. Larger businesses sell more and also run sales, so a sale seems to help more than it does.
+- **Two steps** (p. 38). First identify what would show the effect, then estimate it from data. Random assignment is the strongest way to identify. A small sample then limits the estimate.
+- **Uncertainty falls with the square root of the sample size** (p. 38). The book calls this the most dangerous equation to ignore.
+
+**Against this library's visits.** Each visit is one task, one run each and one scorer. That is a sample of one, so the standard error is large. **A result is a finding, never a rate**, and the pages say so. The guard against fitting also fits the book: the case that prompted a fix proves nothing for the fix.
+
 ## What this page does not do
 
 **It does not make the clause mandatory or change any card.** One case on one rule is a finding, not a pattern, and the Composer
