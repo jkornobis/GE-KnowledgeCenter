@@ -3251,3 +3251,7 @@ He asked for more reading without naming it; I took the chapter on randomised ex
 ## 2026-12-12 — A first test of the deeper common score
 
 At his choice, one code rule was stripped of its tool and applied to another kind of work. **Rule:** a test whose expected value is computed the way the code computes it passes by construction. **Applied to the library's own checks:** forecast, link and structure checks have independent or self-defined expectations; the index-description match, the count against the graph copy and the manifest are drift detectors, and so was the first trial of the scope shape. **Result:** a check emerged (name where each expected value comes from), it did not fail on honest work, and it confirms a limit the floor already states. One reader, one run. Written on `method/deeper-common-score.md`.
+
+## 2026-12-12 — More of the TDD book, read while the forge was down
+
+At his word (*you can continue to read other parts of the books until it comes back*): chapters 21 and 24 of the testing book, about 14 pages, added to `method/code-architecture.md` in short own-words sentences with page numbers. Count tests by coupling (a car factory: painting depends on car type, not engine); a layer's tests should not repeat the layer below; mocks may check the implementation when the interface choice is itself the decision; work outside-in. Agrees with the ruled interface fork. **Held locally**: committed on a branch stacked on the open pull request 400, not pushed, since the forge was upgrading.
