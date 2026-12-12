@@ -3239,3 +3239,7 @@ He sent four books he chose from a bundle: *Python for DevOps*, *Practical Pytho
 ## 2026-12-12 — Chapter 6 of the data-quality book, read more fully
 
 He asked to read more of one book without naming it; I took the data-quality chapter on assessing quality, the nearest to his question about linters. Added to `method/research-shape.md`: fit judged by validity, reliability (accuracy and stability) and representativeness, and the denominator problem. **For the library:** a count of how many repositories carry an agent file has no denominator beyond the top-starred ones; and pinning a version, as the directory does, is the book's advice to archive each release yourself.
+
+## 2026-12-12 — Chapter 2 of the causal-inference book, read more fully
+
+He asked for more reading without naming it; I took the chapter on randomised experiments, the nearest to how visits are run. Added to `method/build-measure-learn.md`: randomising assignment makes the groups comparable; the perfect experiment as a benchmark; and what a perfect experiment for a visitor would be (many tasks, chance assignment, several scorers) against what the visits have (the same task in both arms, masked and shuffled labels, an independent fact read).
