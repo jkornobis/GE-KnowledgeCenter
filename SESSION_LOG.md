@@ -3259,3 +3259,7 @@ At his word (*you can continue to read other parts of the books until it comes b
 ## 2026-12-12 — One practice from the Python reference
 
 The Python reference's testing chapter, read while the forge was down: never fix a bug before adding a unit test that would have shown it; strengthen unit tests first when a system test finds a gap. Added to `method/code-architecture.md`. It is the order the card for the gate script's defects already asks for. **Held locally** with the earlier branch: not pushed.
+
+## 2026-12-12 — Fork 377 ruled: deep modules first
+
+He ruled by button, on the evidence of four voices: **deep first, split when two reasons to change actually appear** (Composer, 2026-12-12, untraced). Written on `method/code-architecture.md`; two forks are now ruled (an interface only when something varies; deep modules first) and two stay proposals (refactoring inside the loop; how strict test-first). Card `#377` closed.
