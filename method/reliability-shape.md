@@ -53,6 +53,18 @@ Written 2026-12-11 on the Composer's order to do the next chair properly. **A pr
 
 **The sources assume teams and pagers.** The smallest honest version is one objective for the one thing that must work, a playbook for each alert that exists, and a postmortem when something breaks that the owner noticed. **This reduction is the Library's reading, not the sources'.**
 
+## A voice from practice: *Python for DevOps*
+
+The Composer gave this book on 2026-12-12 (Gift, Behrman, Deza and Gheorghiu, O'Reilly, 2020; all rights reserved, so the copy is not kept). Passages of two chapters were read: chapter 7 on monitoring and logging, and the opening of chapter 8 on pytest. The notes are in the library's own words, with the book's page numbers. They quote nothing.
+
+- **Do not rely on people to deploy** (pp. 163–164). The book calls manual changes in a crisis the first antipattern. It says building, testing and deploying must be fully automated, and that setting up continuous integration and delivery has the largest first effect.
+- **Log centrally and by level** (pp. 164–165). Send exceptions to one place. Keep debug output in the code behind a log level, instead of print statements, so it can be switched on in production.
+- **Design for the failure.** Ask what removes the manual work when a service goes down (p. 166). The book's example is a service built to keep running with a full disk, not to prevent the full disk.
+- **Build or buy.** Ask whether the thing is a core competency of the business (p. 166). The book argues that running one's own mail server is a poor use of effort for a company that sells something else.
+- **A pipeline is full of checks** (p. 193). A download that fails should fail the build step. The chapter then teaches pytest, with a plug-in that tests a server's real state.
+
+**Against this library.** The first rule matches a Workshop finding. A site had not built for three months, because no gate built it. **A check that nobody runs enforces nothing.**
+
 ## Not tried
 
 **No trial was run**: this library runs no service, and it carries nothing about any estate's. The test: take one existing alert, write its playbook in the shape, and see which check fails on honest work.

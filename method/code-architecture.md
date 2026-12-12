@@ -80,39 +80,48 @@ The Workshop ran it (`GE-Workshop#455`) with one change from the card, under the
 
 ## A third voice: *Think Python*, third edition
 
-A book given to the Library by the Composer on 2026-12-11 (Allen B. Downey, O'Reilly, 2024; **the copy says all rights reserved and is not kept here**). **About 40 of its 328 pages were read** (the preface and four chapters' method sections); what follows is in the library's own words, with the book's printed page numbers, and quotes nothing. It is a beginners' book and **not a test-driven or architecture text**, so it counts as a weak third voice.
+The Composer gave this book on 2026-12-11 (Allen B. Downey, O'Reilly, 2024). The copy says all rights reserved, so it is not kept here. About 40 of its 328 pages were read: the preface and the method sections of four chapters. The notes are in the library's own words, with the book's printed page numbers. They quote nothing. It is a beginners' book, not a text on test-driven development or architecture. So it is a weak third voice.
 
-- **A function is an interface plus an implementation** (p. 47). Refactoring changes the second and keeps the first, and may be a sign that something was learned (p. 46).
-- **A docstring says what the function does, what each parameter does and its type**; a function hard to explain may have a bad interface (p. 48).
-- **Preconditions and postconditions** split the blame when something fails: a broken precondition is the caller's bug, a broken postcondition with the preconditions met is the function's (p. 49).
-- **Grow code in small tested steps**, with a known right answer to compare, temporary prints as scaffolding, then remove the scaffolding (pp. 77–80).
-- **A test can sit in the docstring as an example**: silence is a pass, a failure shows what was expected and what came back (pp. 99–100).
-- **Prefer functions without side effects** unless there is a compelling advantage (p. 214).
-- **Prototype and patch against design first** (pp. 215–218): patching piles up special cases and is hard to trust; one insight about the problem's shape gave shorter, more reliable code, and *making a problem more general can make it easier*.
+- **A function is an interface plus an implementation** (p. 47). Refactoring changes the second and keeps the first. It may show that something was learned (p. 46).
+- **A docstring says what the function does.** It also says what each parameter does, and its type (p. 48). A function that is hard to explain may have a bad interface.
+- **Preconditions and postconditions split the blame** (p. 49). A broken precondition is the caller's bug. A broken postcondition, with the preconditions met, is the function's bug.
+- **Grow code in small tested steps** (pp. 77–80). Compare against a known right answer. Use temporary prints as scaffolding, then remove them.
+- **A test can sit in the docstring as an example** (pp. 99–100). Silence is a pass. A failure shows what was expected and what came back.
+- **Prefer functions without side effects**, unless there is a compelling advantage (p. 214).
+- **Prototype and patch, against design first** (pp. 215–218). Patching piles up special cases and is hard to trust. One insight into the problem's shape gave shorter, more reliable code. Making a problem more general can make it easier.
 
-**On the forks:** the book's development plan has **refactoring as its last step, inside the loop** (p. 47), which is the side of the first fork that `tdd` rejects; it is a development plan and not a test-first rule, so it does not decide the fork. It agrees with the ruled one: structure is added where the problem shows it.
+**On the forks.** The book's development plan puts refactoring last, inside the loop (p. 47). That is the side `tdd` rejects. But it is a development plan, not a test-first rule, so it does not decide the fork. It agrees with the ruled fork: structure is added where the problem shows it.
 
 ## A fourth voice: *Test-Driven Development with Python*, third edition
 
-A second book from the Composer, the same day (Harry Percival, O'Reilly, 2025; **the copy says all rights reserved and is not kept here**). **About 35 of its 713 pages were read**: the preface on TDD in the age of AI, the contents, chapter 4 on refactoring and the process, one page of chapter 5, the opening of chapter 7 and chapter 27 in full. In the library's own words, with the book's printed page numbers, quoting nothing. **It is a practical book built on one web application, and the only one of the four voices written about testing and architecture together.**
+The Composer gave this book on 2026-12-11 (Harry Percival, O'Reilly, 2025). The copy says all rights reserved, so it is not kept here. About 35 of its 713 pages were read. They were the preface on TDD in the age of AI, the contents and chapter 4. Also one page of chapter 5, the opening of chapter 7 and all of chapter 27. The notes are in the library's own words, with printed page numbers, and quote nothing. It is the only one of the four voices that treats testing and architecture together.
 
-**The process (pp. 62–63).** Write a test, watch it fail, write minimal code until it passes, then **look for refactoring in the code and then in the tests**, under two rules: *test behaviour, not implementation*, and *do not test constants*. A feature is driven by an **outer loop** (a failing test of what the user does) around an **inner loop** of unit tests.
+**The process** (pp. 62–63). Write a test and watch it fail. Write minimal code until it passes. Then look for refactoring in the code, and then in the tests. Two rules apply: test behaviour, not implementation, and do not test constants. An outer loop, a failing test of what the user does, wraps an inner loop of unit tests.
 
-**Refactoring** (pp. 56–59, 79). Checking that a particular template was used is still testing implementation: ask what the user wants. **Change the code or the tests when refactoring, not both**, keep refactoring and behaviour changes separate, and **commit before a refactor**. **Three strikes and refactor** (p. 79): copy once, and remove the duplication when the third copy appears, not before.
+**Refactoring** (pp. 56–59, 79). Checking which template was used still tests implementation. Ask what the user wants. Change the code or the tests when refactoring, not both. Keep refactoring and behaviour changes apart, and commit before a refactor. **Three strikes and refactor** (p. 79): copy once, and remove the duplication at the third copy, not before.
 
-**Design** (pp. 115–117). *Not big design up front*: a little thinking helps, then **don't write code you do not need** (YAGNI).
+**Design** (pp. 115–117). The book rejects big design up front. A little thinking helps. Then write no code you do not need.
 
-**What a good test is, as a checklist** (p. 626, credited to Kent Beck and Kelly Sutton): **isolated, composable, deterministic, fast, writable, readable, behavioural, structure-agnostic, automated, specific, predictive, inspiring**. It is the nearest thing found to a list a script could be written from, **and most items are judgement, not a check**.
+**A checklist for a good test** (p. 626, credited to Kent Beck and Kelly Sutton). Isolated, composable, deterministic, fast, writable, readable, behavioural, structure-agnostic, automated, specific, predictive, inspiring. It is the nearest thing found to a list a script could use. But most items are judgement, not a check.
 
-**Speed and the pyramid** (pp. 627–631). The book's own "unit" tests ran against a real database and were integration tests all along; such suites slow as a project grows (a company's functional suite took at least twelve hours; another's, forty-five minutes on heavy parallel hardware). **A slow suite loses the flow state.** The usual pyramid has most tests as isolated unit tests, fewer integration tests and fewest end-to-end ones.
+**Speed and the pyramid** (pp. 627–631). The book's own "unit" tests used a real database, so they were integration tests all along. Such suites slow down as a project grows. One company's functional suite took at least twelve hours. A slow suite loses the flow state. The usual pyramid has many isolated unit tests, fewer integration tests and fewest end-to-end tests.
 
-**Mocks** (p. 631). They make tests harder to read, **couple them to implementation, impede refactoring**, and can end in mocks testing mocks; not never, but **not the main way to decouple from dependencies**.
+**Mocks** (p. 631). They make tests harder to read. They couple tests to implementation and impede refactoring. They can end up as mocks testing mocks. They are not forbidden, but they are not the main way to decouple from dependencies.
 
-**The architectural answer** (pp. 632–636). Integration tests belong **at the boundaries**; the core of business rules needs none. **Decouple the core from its dependencies** behind interfaces and swap fakes in at test time: *ports and adapters*, also called hexagonal, clean or onion architecture, **all the same trick**. A stricter form, **functional core with an imperative shell**, tests the core without any mocks or fakes. **It admits the cost**: the extra indirection adds complexity, and a famous objection called it test-induced design damage. **The hardest part is knowing when to switch**; the pain arrives gradually, so **draw a line before it does**, for instance *if the suite ever takes more than ten seconds locally, rethink the architecture* (p. 636). The number is an example.
+**The architectural answer** (pp. 632–636). Integration tests belong at the boundaries. The core of business rules needs none. Decouple the core from its dependencies behind interfaces, and swap fakes in at test time. This is ports and adapters, also called hexagonal, clean or onion architecture. They are all the same trick. A stricter form is a functional core with an imperative shell. It tests the core with no mocks or fakes. The book admits the cost: extra indirection adds complexity. **The hardest part is knowing when to switch.** The pain arrives gradually, so draw a line before it does. The book's example is ten seconds for a local run (p. 636). The number is only an example.
 
-**On working with an assistant** (preface, pp. xxvi–xxvii). The practices said to mitigate an assistant's weaknesses **look like TDD**: small well-defined pieces with stated success criteria, frequent checks, and a human reviewing at the refactor step. In the author's experience an assistant writes tests well **when a good first test exists to copy** and is weak at the design that the first test carries; on ambiguous requirements it loops, and **small steps with the requirement written as a test** bring it back. *We must stand by the code and be accountable for it, whatever tools wrote it.*
+**Working with an assistant** (pp. xxvi–xxvii). The practices that limit an assistant's weaknesses look like TDD. They are small, well-defined pieces, stated success criteria, frequent checks and a human at the refactor step. The author finds an assistant writes tests well when a good first test exists to copy. It is weak at the design that the first test carries. On ambiguous requirements it loops. Small steps, with the requirement written as a test, bring it back. The author's line: stand by the code, whatever tools wrote it.
 
-**On the forks.** **Refactoring is inside the loop here too** (p. 62), the side that `tdd` rejects, so two of the four voices put it inside and two do not say: the first fork **stays a proposal**. The book's *small design when necessary* and its admission that boundary interfaces cost something **agree with the ruled fork** (an interface only when something varies), with one addition the library had not stated: **choose the red line while the tests are still fast.**
+**On the forks.** Refactoring is inside the loop here too (p. 62), the side `tdd` rejects. Two of the four voices put it inside, and two do not say. So the first fork stays a proposal. The book's *small design when necessary* agrees with the ruled fork: an interface only when something varies. It also admits that boundary interfaces cost something. It adds one thing the library had not stated: choose the red line while the tests are still fast.
+
+## Also given on 2026-12-12
+
+Four more books arrived. Their notes sit on the pages they inform, so they are not repeated here.
+
+- *Python for DevOps*: notes on `method/reliability-shape.md`.
+- *Practical Python Data Wrangling and Data Quality*: notes on `method/research-shape.md`.
+- *Causal Inference in Python*: notes on `method/build-measure-learn.md`.
+- *Python in a Nutshell*, fourth edition (2023): a reference for Python 3.10 and 3.11. It was opened for its contents only and not read. It is a lookup to check a Python claim against, not a text to learn from.
 
 ## What this page does not do
 
