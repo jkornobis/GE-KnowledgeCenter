@@ -45,6 +45,10 @@ The Composer gave this book on 2026-12-12 (Susan E. McGregor, O'Reilly, 2022; al
 - **A stand-in measure drifts** (p. 5). Using data about one thing to answer a question about a related thing can distort the conclusion. The gap grows with the scale of the system.
 - **Integrity is a list** (p. 80). Necessary: known provenance and good annotation. Important: timely, complete, plentiful, many variables, atomic. Achievable: consistent, clear, structured in dimensions.
 
+**Chapter 6, read more fully** (pp. 215–221). Fit is judged on three tests. **Validity** asks whether the data measures what it is supposed to. **Reliability** asks about accuracy and stability: will the picture change over time? **Representativeness** asks whether the data covers everyone it should. The book's worked example finds a public loan dataset sound but unstable. Cancelled loans are removed between releases, and old versions may not stay available. Its advice is to download and archive each release yourself.
+
+**The denominator problem** (p. 221). You may know how many got something, but not how many applied. The comparison you need was often never collected. Then a count cannot be read as a rate.
+
 **Against this library.** Provenance is the `sources` field, and annotation is the audit line. **Fit is the gap in the library's own counts.** A download count is real data. It answers how often something is installed, not what people chose. The agent-rules study says so. A check on a count could ask for its date, its source and its stated limit.
 
 ## First trial
